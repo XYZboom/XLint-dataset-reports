@@ -1,0 +1,77 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-17T21:19:46.667777506+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0134-A01/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "2",
+      "fileNumber": "1",
+      "functionNumber": "72",
+      "lineNumber": "1324",
+      "propertyNumber": "97"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 1,
+      "Complex Kotlin Function": 4,
+      "Uncertain Nullable Platform Caller": 4,
+      "Uncertain Nullable Platform Expression Usage": 7,
+      "Unused Import": 1,
+      "Use When Instead Of Cascade If": 2,
+      "Non-Null Assertion On Nullable Type": 6,
+      "Non JVM Field Companion Value": 1
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/os/Looper", "propertyName": "mainLooper", "startLine": 671, "upperBound": "android/os/Looper?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"], "propertyType": "local"}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 541, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 459, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ],
+    "Non JVM Field Companion Value": [
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "com.drake.brv.BindingAdapter.Companion.modelId", "startLine": 85, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 1119, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 1108, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(context)", "smartCastedActualType": "no smart cast", "startLine": 177, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.resources", "smartCastedActualType": "no smart cast", "startLine": 1145, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ],
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.drake.brv.BindingAdapter.addModels(models,animation,index)", "layer": "MEMBER", "startLine": 755, "valueParamList": ["models", "animation", "index"], "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.drake.brv.BindingAdapter.setChecked(position,checked)", "layer": "MEMBER", "startLine": 950, "valueParamList": ["position", "checked"], "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 12, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.drake.brv.BindingAdapter.BindingViewHolder.expand(scrollTop,depth)", "layer": "MEMBER", "startLine": 1178, "valueParamList": ["scrollTop", "depth"], "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.drake.brv.BindingAdapter.flat(models,expand,depth)", "layer": "MEMBER", "startLine": 690, "valueParamList": ["models", "expand", "depth"], "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.drake.brv.utils.setDifferModels", "android.util.NoSuchPropertyException", "android.os.Handler", "java.util.concurrent.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "V!", "expectType": "V", "smartCastedActualType": "no smart cast", "startLine": 1165, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "android/view/View", "smartCastedActualType": "no smart cast", "startLine": 1117, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "android/view/View", "smartCastedActualType": "no smart cast", "startLine": 1105, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any", "expectType": "M", "smartCastedActualType": "M", "startLine": 1170, "confidenceLevel": "LOW", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "android/view/View", "smartCastedActualType": "no smart cast", "startLine": 177, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/LayoutInflater!", "expectType": "@EnhancedNullability android/view/LayoutInflater", "smartCastedActualType": "no smart cast", "startLine": 159, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "startLine": 966, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 871, "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 623, "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 750, "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 874, "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 1129, "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 1091, "affectedFiles": ["/brv/src/main/java/com/drake/brv/BindingAdapter.kt"]}
+    ]
+  }
+}
