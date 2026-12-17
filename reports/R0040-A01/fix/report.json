@@ -1,0 +1,57 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-17T20:21:08.608666412+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0040-A01/fix/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "8",
+      "lineNumber": "284",
+      "propertyNumber": "24"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 10,
+      "Non-Null Assertion On Nullable Type": 1,
+      "Implicit Single Expression Function": 1,
+      "Incomprehensible Java Facade Name": 1
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "rememberCall.valueArguments", "smartCastedActualType": "no smart cast", "startLine": 80, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parentUElements", "smartCastedActualType": "no smart cast", "startLine": 197, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 281, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "visitor.parentUElements()", "smartCastedActualType": "no smart cast", "startLine": 71, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 75, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 107, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameterTypes", "smartCastedActualType": "no smart cast", "startLine": 84, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 74, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "boundaryElement", "smartCastedActualType": "no smart cast", "startLine": 73, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "type", "smartCastedActualType": "no smart cast", "startLine": 268, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]}
+    ],
+    "Incomprehensible Java Facade Name": [
+      {"issueName": "Incomprehensible Java Facade Name", "severity": "suggestion", "hasTopLevelFunction": true, "hasTopLevelProperty": true, "javaFacadeName": "ComposableUtilsKt", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 151, "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.compose.lint.ComposableBodyVisitor.parentUElements()", "layer": "MEMBER", "startLine": 203, "valueParamList": [], "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "parentUElements", "startLine": 240, "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"], "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "boundaryUElement", "startLine": 208, "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/compose/lint/common/src/main/java/androidx/compose/lint/ComposableUtils.kt"], "propertyType": "member"}
+    ]
+  }
+}

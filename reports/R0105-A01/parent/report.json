@@ -1,0 +1,41 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-17T20:54:58.680477714+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0105-A01/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "3",
+      "lineNumber": "40",
+      "propertyNumber": "4"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Caller": 2,
+      "Unused Import": 1,
+      "Kotlin Inherit Java Nullability Inconsistency": 2
+    }
+  },
+  "Issues": {
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ThreadPoolExecutor", "java.util.concurrent.LinkedBlockingQueue"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/rileylink/src/main/java/info/nightscout/androidaps/plugins/pump/common/hw/rileylink/service/tasks/ServiceTaskExecutor.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "startLine": 29, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/rileylink/src/main/java/info/nightscout/androidaps/plugins/pump/common/hw/rileylink/service/tasks/ServiceTaskExecutor.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "startLine": 37, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/rileylink/src/main/java/info/nightscout/androidaps/plugins/pump/common/hw/rileylink/service/tasks/ServiceTaskExecutor.kt"]}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.pump.common.hw.rileylink.service.tasks.ServiceTaskExecutor", "functionName": "afterExecute", "parameterIndices": [0, 1], "returnTypeInconsistent": false, "startLine": 33, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/rileylink/src/main/java/info/nightscout/androidaps/plugins/pump/common/hw/rileylink/service/tasks/ServiceTaskExecutor.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.pump.common.hw.rileylink.service.tasks.ServiceTaskExecutor", "functionName": "beforeExecute", "parameterIndices": [0, 1], "returnTypeInconsistent": false, "startLine": 26, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/rileylink/src/main/java/info/nightscout/androidaps/plugins/pump/common/hw/rileylink/service/tasks/ServiceTaskExecutor.kt"]}
+    ]
+  }
+}

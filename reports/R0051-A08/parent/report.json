@@ -1,0 +1,39 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-17T20:28:36.711376961+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0051-A08/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "functionNumber": "0",
+      "lineNumber": "0",
+      "propertyNumber": "0"
+    },
+    "JavaStatistics": {
+      "classNumber": "2",
+      "fileNumber": "1",
+      "lineNumber": "793",
+      "methodNumber": "64"
+    },
+    "IssueStatistics": {
+      "Excessive Parameters": 1,
+      "Missing Nullability Annotation On Java": 5
+    }
+  },
+  "Issues": {
+    "Missing Nullability Annotation On Java": [
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.fragment.app.FragmentActivity", "functionName": "markState", "startLine": 768, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentActivity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.fragment.app.FragmentActivity", "functionName": "startIntentSenderFromFragment", "startLine": 534, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentActivity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.fragment.app.FragmentActivity.HostCallbacks", "functionName": "onGetHost", "startLine": 628, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentActivity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.fragment.app.FragmentActivity", "functionName": "startActivityFromFragment", "startLine": 508, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentActivity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.fragment.app.FragmentActivity", "functionName": "startActivityFromFragment", "startLine": 493, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentActivity.java"]}
+    ],
+    "Excessive Parameters": [
+      {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 8, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "startIntentSenderFromFragment(@NonNull Fragment fragment,@SuppressLint(\"UnknownNullness\") IntentSender intent,int requestCode,@Nullable Intent fillInIntent,int flagsMask,int flagsValues,int extraFlags,@Nullable Bundle options)", "layer": "MEMBER", "startLine": 534, "valueParamList": ["@NonNull Fragment fragment", "@SuppressLint(\"UnknownNullness\") IntentSender intent", "int requestCode", "@Nullable Intent fillInIntent", "int flagsMask", "int flagsValues", "int extraFlags", "@Nullable Bundle options"], "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentActivity.java"]}
+    ]
+  }
+}

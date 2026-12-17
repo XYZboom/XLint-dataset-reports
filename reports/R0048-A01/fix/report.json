@@ -1,0 +1,50 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-17T20:24:57.664110742+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0048-A01/fix/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "12",
+      "lineNumber": "297",
+      "propertyNumber": "5"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 1,
+      "Uncertain Nullable Platform Caller": 8,
+      "Uncertain Nullable Platform Expression Usage": 1,
+      "Unused Import": 1
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 131, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 112, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "android.credentials", "smartCastedActualType": "no smart cast", "startLine": 141, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 157, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 105, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 137, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "android", "smartCastedActualType": "no smart cast", "startLine": 141, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 162, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for BeginCreateCredentialRequest", "expectType": "ERROR CLASS: Symbol not found for BeginCreateCredentialRequest", "smartCastedActualType": "no smart cast", "startLine": 146, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.provider.utils.BeginCreateCredentialUtil", "androidx.credentials.provider.utils.BeginGetCredentialUtil"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Symbol not found for BeginGetCredentialRequest", "propertyName": "structuredRequest", "startLine": 101, "upperBound": "ERROR CLASS: Symbol not found for BeginGetCredentialRequest", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"], "propertyType": "local"}
+    ]
+  }
+}
