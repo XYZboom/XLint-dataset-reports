@@ -1,0 +1,42 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T13:22:07.353132405+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-s2_l5oz3/R0246-A01/parent/checkout/wire-runtime/src/jvmMain/kotlin"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "9",
+      "lineNumber": "118",
+      "propertyNumber": "17"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Expression Usage": 2,
+      "Uncertain Nullable Platform Caller": 2
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: keyAdapter", "propertyName": "keyAdapterString", "startLine": 36, "upperBound": "ERROR CLASS: Unresolved name: keyAdapter", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/com/squareup/wire/internal/FieldBinding.kt"], "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: adapter", "propertyName": "adapterString", "startLine": 37, "upperBound": "ERROR CLASS: Unresolved name: adapter", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/com/squareup/wire/internal/FieldBinding.kt"], "propertyType": "member"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 107, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 107, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/squareup/wire/internal/FieldBinding.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "keyAdapterString", "smartCastedActualType": "no smart cast", "startLine": 48, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "keyAdapterString", "smartCastedActualType": "no smart cast", "startLine": 94, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/squareup/wire/internal/FieldBinding.kt"]}
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:55:25.360292861+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-4l7xs417/R0269-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T10:33:16.170936589+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-t_8kpzbr/R0269-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,40 +20,33 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 2,
-      "Uncertain Nullable Platform Caller": 4,
+      "Uncertain Nullable Platform Caller": 2,
       "Uncertain Nullable Platform Expression Usage": 1,
       "Unused Import": 1,
-      "Non-Null Assertion On Platform Type": 5,
-      "Implicit Single Expression Function": 1
+      "Implicit Single Expression Function": 1,
+      "Non-Null Assertion On Nullable Type": 5
     }
   },
   "Issues": {
-    "Non-Null Assertion On Platform Type": [
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 70, "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 67, "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 66, "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 69, "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 68, "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.time.DateTime"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/util/regex/Pattern", "propertyName": "MATCHER", "startLine": 44, "upperBound": "java/util/regex/Pattern?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "startLine": 57, "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"], "propertyType": "local"}
-    ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.todoroo.astrid.backup.BackupConstants.isBackupFile(name)", "layer": "MEMBER", "startLine": 46, "valueParamList": ["name"], "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.todoroo.astrid.backup.BackupConstants.isBackupFile(name)", "layer": "MEMBER", "startLine": 46, "valueParamList": ["name"], "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MATCHER", "smartCastedActualType": "no smart cast", "startLine": 46, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.modifiedTime", "smartCastedActualType": "no smart cast", "startLine": 53, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 63, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MATCHER.matcher(it)", "smartCastedActualType": "no smart cast", "startLine": 46, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.modifiedTime", "smartCastedActualType": "no smart cast", "startLine": 53, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 63, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 66, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 67, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 69, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 70, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.time.DateTime"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 49, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/com/todoroo/astrid/backup/BackupConstants.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 53, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ]
   }
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:56:21.132678603+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0279-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T13:33:14.382818916+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-gsbhkpqu/R0279-A01/fix/checkout/data/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,22 +20,20 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 4,
-      "Uncertain Nullable Platform Caller": 4
+      "Uncertain Nullable Platform Expression Usage": 9
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "listOfClientId", "smartCastedActualType": "no smart cast", "startLine": 97, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "listOfClientId", "smartCastedActualType": "no smart cast", "startLine": 75, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "listOfClientId", "smartCastedActualType": "no smart cast", "startLine": 87, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "megaChatCall.duration", "smartCastedActualType": "no smart cast", "startLine": 35, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: next", "propertyName": "i", "startLine": 75, "upperBound": "ERROR CLASS: Unresolved name: next", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: next", "propertyName": "i", "startLine": 97, "upperBound": "ERROR CLASS: Unresolved name: next", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: next", "propertyName": "i", "startLine": 87, "upperBound": "ERROR CLASS: Unresolved name: next", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "megaChatSession", "startLine": 77, "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"], "propertyType": "local"}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 86, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 74, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 67, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 51, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 54, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 68, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 69, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 47, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "nz/mega/sdk/MegaHandleList!", "expectType": "nz/mega/sdk/MegaHandleList", "smartCastedActualType": "no smart cast", "startLine": 96, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/mega/privacy/android/data/mapper/meeting/ChatCallMapper.kt"]}
     ]
   }
 }

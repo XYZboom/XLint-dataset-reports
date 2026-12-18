@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:49:38.413483184+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-4l7xs417/R0120-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T10:16:23.220536367+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-a_2mexfe/R0120-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,21 +20,22 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 6
+      "Uncertain Nullable Platform Caller": 2,
+      "Unused Import": 1,
+      "Kotlin Inherit Java Nullability Inconsistency": 2
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "startLine": 48, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Schedulers", "smartCastedActualType": "no smart cast", "startLine": 38, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Service", "smartCastedActualType": "no smart cast", "startLine": 56, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "startLine": 47, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "startLine": 36, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "startLine": 40, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "startLine": 47, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "startLine": 40, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: CompositeDisposable", "propertyName": "disposable", "startLine": 27, "upperBound": "ERROR CLASS: Unresolved name: CompositeDisposable", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"], "propertyType": "member"}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.persistentNotification.DummyService", "functionName": "onStartCommand", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 53, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.persistentNotification.DummyService", "functionName": "onBind", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 29, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.reactivex.disposables.CompositeDisposable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/persistentNotification/DummyService.kt"]}
     ]
   }
 }

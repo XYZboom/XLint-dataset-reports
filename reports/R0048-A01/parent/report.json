@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:48:04.408869410+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-s6bv6wed/R0048-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T10:01:26.145551518+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-b3jrpnd0/R0048-A01/parent/checkout/credentials/credentials/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,31 +20,24 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 8,
-      "Uncertain Nullable Platform Expression Usage": 1,
-      "Unused Import": 1
+      "Unused Import": 1,
+      "Nullable Passed To Platform Parameter": 2,
+      "Kotlin Inherit Java Nullability Inconsistency": 4
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 105, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 137, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 131, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 162, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "android.credentials", "smartCastedActualType": "no smart cast", "startLine": 141, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 112, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "android", "smartCastedActualType": "no smart cast", "startLine": 141, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 157, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 156, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onBeginGetCredential", "parameterIndices": [2], "returnTypeInconsistent": false, "startLine": 95, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onBeginCreateCredential", "parameterIndices": [2], "returnTypeInconsistent": false, "startLine": 121, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onClearCredentialState", "parameterIndices": [2], "returnTypeInconsistent": false, "startLine": 150, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Symbol not found for BeginGetCredentialRequest", "propertyName": "structuredRequest", "startLine": 101, "upperBound": "ERROR CLASS: Symbol not found for BeginGetCredentialRequest", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"], "propertyType": "local"}
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-b3jrpnd0/R0048-A01/prebuilts/fullsdk-linux/platforms/android-34/android.jar!/android/os/OutcomeReceiver.class", "calledFunctionName": "onResult", "calledFunctionStartLine": 0, "parameterIndex": 0, "startLine": 107, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-b3jrpnd0/R0048-A01/prebuilts/fullsdk-linux/platforms/android-34/android.jar!/android/os/OutcomeReceiver.class", "calledFunctionName": "onResult", "calledFunctionStartLine": 0, "parameterIndex": 0, "startLine": 134, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
     ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.provider.utils.BeginCreateCredentialUtil", "androidx.credentials.provider.utils.BeginGetCredentialUtil"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for BeginCreateCredentialRequest", "expectType": "ERROR CLASS: Symbol not found for BeginCreateCredentialRequest", "smartCastedActualType": "no smart cast", "startLine": 146, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/credentials/credentials/src/main/java/androidx/credentials/provider/CredentialProviderService.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.PendingIntent", "androidx.credentials.provider.utils.BeginGetCredentialUtil", "android.service.credentials.CredentialProviderService", "androidx.credentials.provider.utils.BeginCreateCredentialUtil", "android.service.credentials.CredentialEntry", "android.app.Activity"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
     ]
   }
 }

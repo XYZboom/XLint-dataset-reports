@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:52:33.458355312+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-ppsi7yf6/R0231-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T12:11:37.694587078+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-9g736sit/R0231-A01/parent/checkout/src/main"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,36 +20,22 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 2,
-      "Uncertain Nullable Platform Caller": 12,
-      "Unused Import": 1,
+      "Uncertain Nullable Platform Expression Usage": 1,
+      "Uncertain Nullable Platform Caller": 3,
       "Use When Instead Of Cascade If": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "current.subBlocks", "smartCastedActualType": "no smart cast", "startLine": 70, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mySubBlocks[0].textRange", "smartCastedActualType": "no smart cast", "startLine": 16, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mySubBlocks[mySubBlocks.size - 1]", "smartCastedActualType": "no smart cast", "startLine": 16, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "subBlocks", "smartCastedActualType": "no smart cast", "startLine": 38, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "block", "smartCastedActualType": "no smart cast", "startLine": 62, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "current", "smartCastedActualType": "no smart cast", "startLine": 70, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "subBlocks", "smartCastedActualType": "no smart cast", "startLine": 81, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mySubBlocks[0]", "smartCastedActualType": "no smart cast", "startLine": 16, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mySubBlocks[mySubBlocks.size - 1].textRange", "smartCastedActualType": "no smart cast", "startLine": 16, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "subBlocks", "smartCastedActualType": "no smart cast", "startLine": 80, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "block", "smartCastedActualType": "no smart cast", "startLine": 47, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "block.node", "smartCastedActualType": "no smart cast", "startLine": 89, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Symbol not found for Block", "propertyName": "block", "startLine": 60, "upperBound": "ERROR CLASS: Symbol not found for Block", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: minus, [kotlin/collections/minus, kotlin/collections/minus, kotlin/collections/minus, kotlin/sequences/minus]", "propertyName": "lastIndex", "startLine": 81, "upperBound": "ERROR CLASS: Ambiguity: minus, [kotlin/collections/minus, kotlin/collections/minus, kotlin/collections/minus, kotlin/sequences/minus]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"], "propertyType": "local"}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.intellij.formatting.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/intellij/formatting/Block!", "expectType": "com/intellij/formatting/Block", "smartCastedActualType": "no smart cast", "startLine": 71, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 45, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 45, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PowerShellTypes", "smartCastedActualType": "no smart cast", "startLine": 74, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PowerShellTypes", "smartCastedActualType": "no smart cast", "startLine": 89, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "block.node", "smartCastedActualType": "no smart cast", "startLine": 89, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/ide/editor/formatting/SyntheticPowerShellCodeBlock.kt"]}
     ]
   }
 }

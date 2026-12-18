@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:57:36.412317080+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-apvfbult/R0036-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T12:40:48.653688238+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-73ob2d5g/R0036-A01/fix/checkout/room/room-runtime/src/jvmAndroidMain/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,24 +20,12 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 5,
-      "Uncertain Nullable Platform Expression Usage": 1,
-      "Non-Null Assertion On Platform Type": 1
+      "Non-Null Assertion On Nullable Type": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 39, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 18, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 18, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "aClass.getDeclaredConstructor()", "smartCastedActualType": "no smart cast", "startLine": 54, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 39, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/Class<*>!", "expectType": "java/lang/Class<T>", "smartCastedActualType": "no smart cast", "startLine": 53, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]}
-    ],
-    "Non-Null Assertion On Platform Type": [
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 42, "affectedFiles": ["/room/room-runtime/src/jvmAndroidMain/kotlin/androidx/room/util/KClassUtil.jvmAndroid.kt"]}
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 42, "affectedFiles": ["/androidx/room/util/KClassUtil.jvmAndroid.kt"]}
     ]
   }
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:52:20.914703316+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-4l7xs417/R0222-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T10:20:17.506402857+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-o3f2re06/R0222-A01/parent/checkout/examples/stub/src/main/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,19 +20,18 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 8
+      "Uncertain Nullable Platform Caller": 7
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getResourceAsStream(\"route_guide_db.json\")", "smartCastedActualType": "no smart cast", "startLine": 23, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonFormat", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonFormat.parser()", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getResourceAsStream(\"route_guide_db.json\").use {\n            FeatureDatabase.newBuilder().apply {\n                JsonFormat.parser().merge(it.reader(), this)\n            }\n        }", "smartCastedActualType": "no smart cast", "startLine": 23, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FeatureDatabase", "smartCastedActualType": "no smart cast", "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FeatureDatabase.newBuilder()", "smartCastedActualType": "no smart cast", "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getResourceAsStream(\"route_guide_db.json\").use {\n            FeatureDatabase.newBuilder().apply {\n                JsonFormat.parser().merge(it.reader(), this)\n            }\n        }.build()", "smartCastedActualType": "no smart cast", "startLine": 23, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/examples/stub/src/main/kotlin/io/grpc/examples/routeguide/Database.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getResourceAsStream(\"route_guide_db.json\").use {\n            FeatureDatabase.newBuilder().apply {\n                JsonFormat.parser().merge(it.reader(), this)\n            }\n        }", "smartCastedActualType": "no smart cast", "startLine": 23, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FeatureDatabase", "smartCastedActualType": "no smart cast", "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FeatureDatabase.newBuilder()", "smartCastedActualType": "no smart cast", "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getResourceAsStream(\"route_guide_db.json\").use {\n            FeatureDatabase.newBuilder().apply {\n                JsonFormat.parser().merge(it.reader(), this)\n            }\n        }.build()", "smartCastedActualType": "no smart cast", "startLine": 23, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonFormat.parser()", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getResourceAsStream(\"route_guide_db.json\")", "smartCastedActualType": "no smart cast", "startLine": 23, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]}
     ]
   }
 }

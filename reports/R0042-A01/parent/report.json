@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:47:33.338729428+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0042-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T11:17:20.130898811+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-nhe0atdu/R0042-A01/parent/checkout/bluetooth/bluetooth/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,44 +20,30 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 29
+      "Uncertain Nullable Platform Expression Usage": 4,
+      "Uncertain Nullable Platform Caller": 3,
+      "Unused Import": 1,
+      "Kotlin Inherit Java Nullability Inconsistency": 2
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 161, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 229, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ScanSettings.Builder()", "smartCastedActualType": "no smart cast", "startLine": 146, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 229, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AdvertiseCallback", "smartCastedActualType": "no smart cast", "startLine": 71, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AdvertiseCallback", "smartCastedActualType": "no smart cast", "startLine": 77, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bleAdvertiser", "smartCastedActualType": "no smart cast", "startLine": 115, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 83, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 161, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AdvertiseCallback", "smartCastedActualType": "no smart cast", "startLine": 74, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 242, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AdvertiseSettings", "smartCastedActualType": "no smart cast", "startLine": 92, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 308, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bluetoothManager", "smartCastedActualType": "no smart cast", "startLine": 89, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AdvertiseData", "smartCastedActualType": "no smart cast", "startLine": 100, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 118, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AdvertiseCallback", "smartCastedActualType": "no smart cast", "startLine": 68, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ScanSettings", "smartCastedActualType": "no smart cast", "startLine": 146, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 308, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bluetoothAdapter", "smartCastedActualType": "no smart cast", "startLine": 90, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 65, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 242, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 114, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bluetoothManager", "smartCastedActualType": "no smart cast", "startLine": 144, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo", "smartCastedActualType": "no smart cast", "startLine": 274, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bleAdvertiser", "smartCastedActualType": "no smart cast", "startLine": 119, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Context", "smartCastedActualType": "no smart cast", "startLine": 50, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 151, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RestrictTo.Scope", "smartCastedActualType": "no smart cast", "startLine": 274, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 106, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 109, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 103, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/bluetooth/BluetoothManager", "smartCastedActualType": "no smart cast", "startLine": 50, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Symbol not found for BluetoothManager", "propertyName": "bluetoothManager", "startLine": 49, "upperBound": "ERROR CLASS: Symbol not found for BluetoothManager", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/bluetooth/bluetooth/src/main/java/androidx/bluetooth/BluetoothLe.kt"], "propertyType": "member"}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bleAdvertiser", "smartCastedActualType": "no smart cast", "startLine": 119, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bluetoothAdapter", "smartCastedActualType": "no smart cast", "startLine": 90, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bleAdvertiser", "smartCastedActualType": "no smart cast", "startLine": 115, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.ParcelUuid", "android.bluetooth.le.ScanCallback"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.bluetooth.BluetoothLe", "functionName": "onScanResult", "parameterIndices": [1], "returnTypeInconsistent": false, "startLine": 134, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.bluetooth.BluetoothLe", "functionName": "onStartSuccess", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 82, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
     ]
   }
 }
