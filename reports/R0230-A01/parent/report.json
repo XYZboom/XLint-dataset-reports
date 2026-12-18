@@ -1,0 +1,56 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:52:26.856935540+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-s6bv6wed/R0230-A01/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "2",
+      "fileNumber": "1",
+      "functionNumber": "13",
+      "lineNumber": "129",
+      "propertyNumber": "15"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 11,
+      "Unused Import": 1,
+      "Non JVM Static Companion Function": 3
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "startLine": 90, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationManager.getApplication()", "smartCastedActualType": "no smart cast", "startLine": 87, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationManager.getApplication()", "smartCastedActualType": "no smart cast", "startLine": 81, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EditorFactory", "smartCastedActualType": "no smart cast", "startLine": 119, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EditorFactory.getInstance()", "smartCastedActualType": "no smart cast", "startLine": 119, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "lspMain", "smartCastedActualType": "no smart cast", "startLine": 82, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PsiDocumentManager.getInstance(project)", "smartCastedActualType": "no smart cast", "startLine": 85, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "VfsUtil", "smartCastedActualType": "no smart cast", "startLine": 103, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PsiDocumentManager.getInstance(project)", "smartCastedActualType": "no smart cast", "startLine": 100, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "startLine": 113, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "startLine": 86, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.editorOpened(unknown parameter name)", "layer": "MEMBER", "startLine": 80, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.editorClosed(unknown parameter name)", "layer": "MEMBER", "startLine": 98, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.getServerWithConsoleProcess(unknown parameter name)", "layer": "MEMBER", "startLine": 58, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: project", "propertyName": "project", "startLine": 99, "upperBound": "ERROR CLASS: Unresolved name: project", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: project", "propertyName": "project", "startLine": 84, "upperBound": "ERROR CLASS: Unresolved name: project", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "propertyType": "local"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.intellij.plugin.powershell.lang.lsp.languagehost.EditorServicesLanguageHostStarter", "com.intellij.plugin.powershell.lang.lsp.languagehost.terminal.PowerShellConsoleTerminalRunner"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
+    ]
+  }
+}

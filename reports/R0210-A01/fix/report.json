@@ -1,0 +1,55 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:51:53.167651400+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0210-A01/fix/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "3",
+      "fileNumber": "1",
+      "functionNumber": "23",
+      "lineNumber": "212",
+      "propertyNumber": "17"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 1,
+      "Uncertain Nullable Platform Caller": 10,
+      "Unused Import": 1,
+      "Non-Null Assertion On Nullable Type": 4
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LocationEngineRequest", "smartCastedActualType": "no smart cast", "startLine": 85, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LocationEngineProvider", "smartCastedActualType": "no smart cast", "startLine": 84, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LocationEngineRequest", "smartCastedActualType": "no smart cast", "startLine": 87, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "location.bearing", "smartCastedActualType": "no smart cast", "startLine": 48, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Looper", "smartCastedActualType": "no smart cast", "startLine": 124, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "startLine": 171, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "consumer", "smartCastedActualType": "no smart cast", "startLine": 49, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PermissionsManager", "smartCastedActualType": "no smart cast", "startLine": 110, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Point", "smartCastedActualType": "no smart cast", "startLine": 46, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "consumer", "smartCastedActualType": "no smart cast", "startLine": 47, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 190, "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 122, "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 76, "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 204, "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "startLine": 56, "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"], "propertyType": "local"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.ArrayList"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/location/LocationManager.kt"]}
+    ]
+  }
+}

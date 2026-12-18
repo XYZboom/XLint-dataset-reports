@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-17T20:53:44.447885880+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0102-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T05:31:42.625162640+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-dutfb6oe/R0102-A01/parent/checkout/core/ui/src/main/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,8 +20,8 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
       "Complex Kotlin Function": 1,
+      "Uncertain Nullable Platform Type In Property": 1,
       "Use When Instead Of Cascade If": 4,
       "Non JVM Field Companion Value": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 1,
@@ -29,27 +29,27 @@
     }
   },
   "Issues": {
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name)", "layer": "MEMBER", "startLine": 132, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "startLine": 120, "valueParamList": ["unknown parameter name", "unknown parameter name"], "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 59, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 64, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 78, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 79, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 23, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.filter(source,start,end,dest,dstart,dend)", "layer": "MEMBER", "startLine": 36, "valueParamList": ["source", "start", "end", "dest", "dstart", "dend"], "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/CharSequence", "propertyName": "out", "startLine": 43, "upperBound": "kotlin/CharSequence?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/CharSequence", "propertyName": "out", "startLine": 43, "upperBound": "kotlin/CharSequence?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "propertyType": "local"}
     ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndices": [0, 3], "returnTypeInconsistent": true, "startLine": 36, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 64, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 59, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 79, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 78, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
     ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 23, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.filter(source,start,end,dest,dstart,dend)", "layer": "MEMBER", "startLine": 36, "valueParamList": ["source", "start", "end", "dest", "dstart", "dend"], "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name)", "layer": "MEMBER", "startLine": 132, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "startLine": 120, "valueParamList": ["unknown parameter name", "unknown parameter name"], "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
     ],
     "Non JVM Field Companion Value": [
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.instance", "startLine": 114, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/core/ui/src/main/kotlin/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.instance", "startLine": 114, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndices": [0, 3], "returnTypeInconsistent": true, "startLine": 36, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
     ]
   }
 }

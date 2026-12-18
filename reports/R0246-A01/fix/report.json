@@ -1,0 +1,57 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:58:14.232580288+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-apvfbult/R0246-A01/fix/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "9",
+      "lineNumber": "128",
+      "propertyNumber": "19"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 6,
+      "Uncertain Nullable Platform Expression Usage": 8,
+      "Nullable Passed To Platform Parameter": 2
+    }
+  },
+  "Issues": {
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/lang/reflect/Method.class", "calledFunctionName": "invoke", "calledFunctionStartLine": 0, "parameterIndex": 1, "startLine": 117, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/lang/reflect/Field.class", "calledFunctionName": "set", "calledFunctionStartLine": 0, "parameterIndex": 1, "startLine": 119, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ProtoAdapter", "smartCastedActualType": "no smart cast", "startLine": 67, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "keyAdapterString", "smartCastedActualType": "no smart cast", "startLine": 94, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "singleAdapter()", "smartCastedActualType": "no smart cast", "startLine": 84, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ProtoAdapter", "smartCastedActualType": "no smart cast", "startLine": 71, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "keyAdapterString", "smartCastedActualType": "no smart cast", "startLine": 48, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ProtoAdapter", "smartCastedActualType": "no smart cast", "startLine": 80, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for ProtoAdapter", "expectType": "ERROR CLASS: Symbol not found for ProtoAdapter<kotlin/Any>", "smartCastedActualType": "no smart cast", "startLine": 78, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for ProtoAdapter", "expectType": "ERROR CLASS: Symbol not found for ProtoAdapter<kotlin/Any>", "smartCastedActualType": "no smart cast", "startLine": 79, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 117, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 117, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 34, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/Class<*>!", "expectType": "java/lang/Class<*>", "smartCastedActualType": "no smart cast", "startLine": 40, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/reflect/Method!", "expectType": "java/lang/reflect/Method", "smartCastedActualType": "no smart cast", "startLine": 60, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/reflect/Field!", "expectType": "java/lang/reflect/Field", "smartCastedActualType": "no smart cast", "startLine": 52, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: adapter", "propertyName": "adapterString", "startLine": 37, "upperBound": "ERROR CLASS: Unresolved name: adapter", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"], "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: keyAdapter", "propertyName": "keyAdapterString", "startLine": 36, "upperBound": "ERROR CLASS: Unresolved name: keyAdapter", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/wire-runtime/src/jvmMain/kotlin/com/squareup/wire/internal/FieldBinding.kt"], "propertyType": "member"}
+    ]
+  }
+}

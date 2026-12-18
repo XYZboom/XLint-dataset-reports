@@ -1,0 +1,79 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:53:33.610449500+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-s6bv6wed/R0249-A01/fix/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "69",
+      "lineNumber": "522",
+      "propertyNumber": "11"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 3,
+      "Uncertain Nullable Platform Caller": 10,
+      "Uncertain Nullable Platform Expression Usage": 11,
+      "Unused Import": 1,
+      "Non-Null Assertion On Nullable Type": 1,
+      "Implicit Single Expression Function": 3,
+      "Nullable Passed To Platform Parameter": 2
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.session", "smartCastedActualType": "no smart cast", "startLine": 353, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.inputStream", "smartCastedActualType": "no smart cast", "startLine": 89, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.session", "smartCastedActualType": "no smart cast", "startLine": 342, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.session", "smartCastedActualType": "no smart cast", "startLine": 348, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.attributeNames", "smartCastedActualType": "no smart cast", "startLine": 215, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.session.attributeNames", "smartCastedActualType": "no smart cast", "startLine": 353, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.headerNames", "smartCastedActualType": "no smart cast", "startLine": 245, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "servletRequest.requestURL", "smartCastedActualType": "no smart cast", "startLine": 358, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 230, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 235, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 245, "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.Context.result(resultString)", "layer": "MEMBER", "startLine": 378, "valueParamList": ["resultString"], "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.Context.matchedPath()", "layer": "MEMBER", "startLine": 267, "valueParamList": [], "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.Context.responseCharset()", "layer": "MEMBER", "startLine": 369, "valueParamList": [], "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "it", "startLine": 353, "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"], "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "it", "startLine": 245, "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"], "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "it", "startLine": 215, "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"], "propertyType": "local"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 294, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 336, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/nio/charset/Charset!", "expectType": "java/nio/charset/Charset", "smartCastedActualType": "no smart cast", "startLine": 77, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 255, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<kotlin/String!>, kotlin/collections/List<kotlin/String!>?>", "expectType": "kotlin/collections/List<kotlin/String>", "smartCastedActualType": "no smart cast", "startLine": 173, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "T", "smartCastedActualType": "T", "startLine": 198, "confidenceLevel": "LOW", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 284, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/nio/charset/Charset!", "expectType": "java/nio/charset/Charset", "smartCastedActualType": "no smart cast", "startLine": 388, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 279, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/nio/charset/Charset!", "expectType": "java/nio/charset/Charset", "smartCastedActualType": "no smart cast", "startLine": 382, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/String!>, kotlin/collections/Map<kotlin/String!, kotlin/String!>?>", "expectType": "kotlin/collections/Map<kotlin/String, kotlin/String>", "smartCastedActualType": "no smart cast", "startLine": 160, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.javalin.cookie.CookieStore"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.m2/repository/javax/servlet/javax.servlet-api/3.1.0/javax.servlet-api-3.1.0.jar!/javax/servlet/http/HttpSession.class", "calledFunctionName": "setAttribute", "calledFunctionStartLine": 0, "parameterIndex": 1, "startLine": 342, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.m2/repository/javax/servlet/javax.servlet-api/3.1.0/javax.servlet-api-3.1.0.jar!/javax/servlet/ServletRequest.class", "calledFunctionName": "setAttribute", "calledFunctionStartLine": 0, "parameterIndex": 1, "startLine": 204, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/Context.kt"]}
+    ]
+  }
+}

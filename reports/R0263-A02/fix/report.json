@@ -1,0 +1,51 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:54:50.868866848+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0263-A02/fix/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "2",
+      "lineNumber": "48",
+      "propertyNumber": "8"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 3,
+      "Uncertain Nullable Platform Caller": 11,
+      "Non JVM Static Companion Function": 1
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "seaCreature[\"chat_message\"]", "smartCastedActualType": "no smart cast", "startLine": 21, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "seaCreature[\"fishing_experience\"]", "smartCastedActualType": "no smart cast", "startLine": 22, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "data.entrySet()", "smartCastedActualType": "no smart cast", "startLine": 17, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.value", "smartCastedActualType": "no smart cast", "startLine": 17, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "variant[\"chat_color\"]", "smartCastedActualType": "no smart cast", "startLine": 18, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "seaCreature[\"rare\"]", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "variant[\"sea_creatures\"].asJsonObject", "smartCastedActualType": "no smart cast", "startLine": 19, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "value", "smartCastedActualType": "no smart cast", "startLine": 20, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "seaCreature", "smartCastedActualType": "no smart cast", "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 17, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "variant[\"sea_creatures\"]", "smartCastedActualType": "no smart cast", "startLine": 19, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "displayName", "startLine": 19, "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"], "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "chatColor", "startLine": 18, "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"], "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "chatMessage", "startLine": 21, "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"], "propertyType": "local"}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.fishing.SeaCreatureManager.Companion.getSeaCreature(unknown parameter name)", "layer": "MEMBER", "startLine": 43, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/fishing/SeaCreatureManager.kt"]}
+    ]
+  }
+}

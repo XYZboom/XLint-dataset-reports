@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-17T20:45:22.998289834+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0085-A03/fix/analysis-src"
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:41:02.895463804+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-t4q4fl6x/R0085-A03/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,15 +21,28 @@
     },
     "IssueStatistics": {
       "Excessive Parameters": 1,
-      "Missing Nullability Annotation On Java": 1
+      "Missing Nullability Annotation On Java": 14
     }
   },
   "Issues": {
+    "Missing Nullability Annotation On Java": [
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.Builder", "functionName": "mHandler", "startLine": 158, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mHeifEncoder", "startLine": 99, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mHandler", "startLine": 86, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mMuxer", "startLine": 97, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mExifList", "startLine": 107, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mResultWaiter", "startLine": 95, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.Builder", "functionName": "mFd", "startLine": 149, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mMuxerStarted", "startLine": 100, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.ResultWaiter", "functionName": "mLock", "startLine": 670, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.ResultWaiter", "functionName": "mException", "startLine": 673, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "mTrackIndexArray", "startLine": 101, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.Builder", "functionName": "mPath", "startLine": 148, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter", "functionName": "TAG", "startLine": 81, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.Builder", "functionName": "Builder", "startLine": 188, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]}
+    ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "HeifWriter(@Nullable String path,@Nullable FileDescriptor fd,int width,int height,int rotation,boolean gridEnabled,int quality,int maxImages,int primaryIndex,@InputMode int inputMode,@Nullable Handler handler)", "layer": "MEMBER", "startLine": 309, "valueParamList": ["@Nullable String path", "@Nullable FileDescriptor fd", "int width", "int height", "int rotation", "boolean gridEnabled", "int quality", "int maxImages", "int primaryIndex", "@InputMode int inputMode", "@Nullable Handler handler"], "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]}
-    ],
-    "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.heifwriter.HeifWriter.Builder", "functionName": "Builder", "startLine": 188, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/heifwriter/heifwriter/src/main/java/androidx/heifwriter/HeifWriter.java"]}
     ]
   }
 }

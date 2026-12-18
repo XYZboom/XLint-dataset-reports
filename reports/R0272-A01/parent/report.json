@@ -1,0 +1,47 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:55:45.998157382+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0272-A01/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "0",
+      "fileNumber": "1",
+      "functionNumber": "1",
+      "lineNumber": "42",
+      "propertyNumber": "7"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 3,
+      "Uncertain Nullable Platform Caller": 3,
+      "Unused Import": 1,
+      "Nullable Passed To Platform Parameter": 1
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "query", "smartCastedActualType": "no smart cast", "startLine": 30, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TaskListQuery.FIELDS", "smartCastedActualType": "no smart cast", "startLine": 25, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "query", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"]}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0272-A01/parent/analysis-src/app/src/main/java/com/todoroo/andlib/data/Property.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 106, "parameterIndex": 0, "startLine": 21, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/data/Property.StringProperty", "propertyName": "TAGS", "startLine": 20, "upperBound": "com/todoroo/andlib/data/Property.StringProperty?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"], "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: toTypedArray", "propertyName": "FIELDS", "startLine": 25, "upperBound": "ERROR CLASS: Unresolved name: toTypedArray", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"], "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/Criterion", "propertyName": "JOIN_TAGS", "startLine": 15, "upperBound": "com/todoroo/andlib/sql/Criterion?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"], "propertyType": "member"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.todoroo.andlib.data.Property.StringProperty", "com.todoroo.astrid.data.Task", "com.todoroo.astrid.activity.TaskListFragment", "com.todoroo.andlib.data.Property.StringProperty"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/app/src/main/java/org/tasks/data/TaskListQueryNonRecursive.kt"]}
+    ]
+  }
+}

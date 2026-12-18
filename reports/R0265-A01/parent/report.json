@@ -1,0 +1,72 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:55:09.514238945+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-ppsi7yf6/R0265-A01/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "14",
+      "fileNumber": "1",
+      "functionNumber": "2",
+      "lineNumber": "203",
+      "propertyNumber": "31"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Expression Usage": 3,
+      "Uncertain Nullable Platform Caller": 16,
+      "Unused Import": 1,
+      "Use When Instead Of Cascade If": 4,
+      "Non-Null Assertion On Nullable Type": 2,
+      "Incomprehensible Java Facade Name": 1
+    }
+  },
+  "Issues": {
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.data.HypixelData", "at.hannibal2.skyhanni.data.ActionBarStatsData", "at.hannibal2.skyhanni.data.ScoreboardData", "at.hannibal2.skyhanni.SkyHanniMod"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 5, "startLine": 142, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 160, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "startLine": 59, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "startLine": 135, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]}
+    ],
+    "Incomprehensible Java Facade Name": [
+      {"issueName": "Incomprehensible Java Facade Name", "severity": "suggestion", "hasTopLevelFunction": false, "hasTopLevelProperty": true, "javaFacadeName": "DiscordStatusKt", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 137, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 137, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 136, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc.discordRPC.auto", "smartCastedActualType": "no smart cast", "startLine": 165, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.displayName", "smartCastedActualType": "no smart cast", "startLine": 97, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc.discordRPC", "smartCastedActualType": "no smart cast", "startLine": 165, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "startLine": 150, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 97, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "startLine": 165, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc.discordRPC", "smartCastedActualType": "no smart cast", "startLine": 150, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc.discordRPC.customText", "smartCastedActualType": "no smart cast", "startLine": 150, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyBlockTime", "smartCastedActualType": "no smart cast", "startLine": 115, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "slayerRegex", "smartCastedActualType": "no smart cast", "startLine": 134, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyBlockTime", "smartCastedActualType": "no smart cast", "startLine": 118, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "match", "smartCastedActualType": "no smart cast", "startLine": 135, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getCurrentPet()", "smartCastedActualType": "no smart cast", "startLine": 188, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getCurrentPet().petLevel", "smartCastedActualType": "no smart cast", "startLine": 188, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "match", "smartCastedActualType": "no smart cast", "startLine": 137, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "match", "smartCastedActualType": "no smart cast", "startLine": 136, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 154, "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 156, "affectedFiles": ["/src/main/java/at/hannibal2/skyhanni/features/misc/discordrpc/DiscordStatus.kt"]}
+    ]
+  }
+}

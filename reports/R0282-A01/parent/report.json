@@ -1,0 +1,44 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:56:31.880517646+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-2frcsm9m/R0282-A01/parent/analysis-src"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "6",
+      "lineNumber": "87",
+      "propertyNumber": "3"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 5,
+      "Excessive Parameters": 1
+    }
+  },
+  "Issues": {
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: toMutablePreferences", "propertyName": "newPreferences", "startLine": 23, "upperBound": "ERROR CLASS: Unresolved name: toMutablePreferences", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"], "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: PasscodeDataStore, [mega/privacy/android/data/preferences/security/PasscodeDataStore.PasscodeDataStore, mega/privacy/android/data/preferences/security/PasscodeDataStore.PasscodeDataStore]", "propertyName": "store", "startLine": 24, "upperBound": "ERROR CLASS: Ambiguity: PasscodeDataStore, [mega/privacy/android/data/preferences/security/PasscodeDataStore.PasscodeDataStore, mega/privacy/android/data/preferences/security/PasscodeDataStore.PasscodeDataStore]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"], "propertyType": "local"}
+    ],
+    "Excessive Parameters": [
+      {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 8, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "mega.privacy.android.data.preferences.security.PasscodeDatastoreMigration.setValues(enabled,attempts,passcode,state,timeOutMilliseconds,backgroundUTC,passcodeType,biometricsEnabled)", "layer": "MEMBER", "startLine": 65, "valueParamList": ["enabled", "attempts", "passcode", "state", "timeOutMilliseconds", "backgroundUTC", "passcodeType", "biometricsEnabled"], "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentData.asMap().keys", "smartCastedActualType": "no smart cast", "startLine": 19, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockRequireTime", "smartCastedActualType": "no smart cast", "startLine": 58, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockEnabled", "smartCastedActualType": "no smart cast", "startLine": 54, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentData.asMap()", "smartCastedActualType": "no smart cast", "startLine": 19, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockEnabled", "smartCastedActualType": "no smart cast", "startLine": 57, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/data/src/main/java/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]}
+    ]
+  }
+}

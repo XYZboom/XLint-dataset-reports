@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-17T19:45:49.307154389+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0012-A02/parent/analysis-src"
+    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T02:08:56.796461420+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-s0t7sh64/R0012-A02/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,29 +21,25 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 5,
       "Uncertain Nullable Platform Expression Usage": 3,
+      "Uncertain Nullable Platform Caller": 1,
       "Nullable Passed To Platform Parameter": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/util/Currency", "propertyName": "currency", "startLine": 25, "upperBound": "java/util/Currency?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"], "propertyType": "local"}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StripeApi.Validation.supportedCurrencyCodes", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StripeApi", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currency", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BehaviorSubject", "smartCastedActualType": "no smart cast", "startLine": 20, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StripeApi.Validation", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/Currency!", "expectType": "java/util/Currency", "smartCastedActualType": "no smart cast", "startLine": 34, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/CharSequence", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/Currency!", "expectType": "java/util/Currency", "smartCastedActualType": "no smart cast", "startLine": 34, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/Currency!", "expectType": "java/util/Currency", "smartCastedActualType": "no smart cast", "startLine": 34, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/Currency!", "expectType": "java/util/Currency", "smartCastedActualType": "no smart cast", "startLine": 34, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0012-A02/parent/analysis-src/app/src/main/java/org/thoughtcrime/securesms/keyvalue/SignalStoreValues.java", "calledFunctionName": "getString", "calledFunctionStartLine": 23, "parameterIndex": 1, "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/app/src/main/java/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-s0t7sh64/R0012-A02/parent/checkout/app/src/main/java/org/thoughtcrime/securesms/keyvalue/SignalStoreValues.java", "calledFunctionName": "getString", "calledFunctionStartLine": 23, "parameterIndex": 1, "startLine": 24, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/util/Currency", "propertyName": "currency", "startLine": 25, "upperBound": "java/util/Currency?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"], "propertyType": "local"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currency", "smartCastedActualType": "no smart cast", "startLine": 31, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/keyvalue/DonationsValues.kt"]}
     ]
   }
 }

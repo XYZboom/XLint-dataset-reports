@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T19:08:18.697677432+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-17T20:29:23.943163717+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-_jsocrq5/R0051-A10/fix/analysis-src"
+    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T08:36:52.595618888+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-t4q4fl6x/R0051-A10/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,12 +20,16 @@
       "methodNumber": "20"
     },
     "IssueStatistics": {
-      "Excessive Parameters": 1
+      "Excessive Parameters": 1,
+      "Missing Nullability Annotation On Java": 1
     }
   },
   "Issues": {
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 8, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "onStartIntentSenderFromFragment(@NonNull Fragment fragment,@NonNull IntentSender intent,int requestCode,@Nullable Intent fillInIntent,int flagsMask,int flagsValues,int extraFlags,@Nullable Bundle options)", "layer": "MEMBER", "startLine": 169, "valueParamList": ["@NonNull Fragment fragment", "@NonNull IntentSender intent", "int requestCode", "@Nullable Intent fillInIntent", "int flagsMask", "int flagsValues", "int extraFlags", "@Nullable Bundle options"], "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentHostCallback.java"]}
+    ],
+    "Missing Nullability Annotation On Java": [
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.fragment.app.FragmentHostCallback", "functionName": "mFragmentManager", "startLine": 81, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/fragment/fragment/src/main/java/androidx/fragment/app/FragmentHostCallback.java"]}
     ]
   }
 }
