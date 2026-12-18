@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T05:38:01.449085882+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-h2syessl/R0143-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T23:24:03.196240073+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-ogd_kspg/R0143-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,40 +20,39 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Expression Usage": 2,
       "Uncertain Nullable Platform Caller": 1,
+      "Uncertain Nullable Platform Expression Usage": 1,
       "Non-Null Assertion On Nullable Type": 13,
       "Kotlin Inherit Java Nullability Inconsistency": 4
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 160, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 160, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onPageFailure", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 191, "startColumn": 9, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "getError", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 158, "startColumn": 30, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageSuccess", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 200, "startColumn": 48, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageFailure", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 204, "startColumn": 48, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 211, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 118, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 47, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 88, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 154, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 38, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 32, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 96, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 160, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 65, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 104, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 136, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "getError", "parameterIndices": [], "returnTypeInconsistent": true, "startLine": 158, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageSuccess", "parameterIndices": [1], "returnTypeInconsistent": false, "startLine": 200, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageFailure", "parameterIndices": [1], "returnTypeInconsistent": false, "startLine": 204, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onPageFailure", "parameterIndices": [1], "returnTypeInconsistent": false, "startLine": 189, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 88, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 154, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 136, "startColumn": 34, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 211, "startColumn": 48, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 47, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 65, "startColumn": 29, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 104, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 32, "startColumn": 9, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 160, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 118, "startColumn": 34, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SimpleHandler.getInstance()", "smartCastedActualType": "no smart cast", "startLine": 40, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SimpleHandler.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
     ]
   }
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T10:21:41.843412462+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-pk3kzbdy/R0218-A03/parent/checkout/main/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:03:08.969674161+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-yldljthv/R0218-A01/parent/checkout/main/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,8 +20,8 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
+      "Uncertain Nullable Platform Caller": 7,
       "Uncertain Nullable Platform Expression Usage": 3,
-      "Uncertain Nullable Platform Caller": 6,
       "Unused Import": 1,
       "Non-Null Assertion On Nullable Type": 3,
       "Nullable Passed To Platform Parameter": 2,
@@ -30,38 +30,39 @@
     }
   },
   "Issues": {
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 64, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 88, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "startLine": 154, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "startLine": 157, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/app/ActivityManager", "smartCastedActualType": "no smart cast", "startLine": 88, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.graphics.Canvas"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 22, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.render.MuzeiRendererFragment.Companion.createInstance(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "startLine": 46, "valueParamList": ["unknown parameter name", "unknown parameter name"], "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-27/android.jar!/android/widget/ImageView.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "startLine": 100, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Data/XLintEvalTools/gradle-home-legacy/caches/modules-2/files-2.1/com.squareup.picasso/picasso/2.5.2/7446d06ec8d4f7ffcc53f1da37c95f200dcb9387/picasso-2.5.2.jar!/com/squareup/picasso/Picasso.class", "calledFunctionName": "with", "calledFunctionStartLine": 0, "parameterIndex": 0, "startLine": 103, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.render.MuzeiRendererFragment.Companion.createInstance(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 46, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "startLine": 97, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "startLine": 92, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "startLine": 93, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ImageBlurrer", "smartCastedActualType": "no smart cast", "startLine": 95, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MathUtil", "smartCastedActualType": "no smart cast", "startLine": 95, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MathUtil", "smartCastedActualType": "no smart cast", "startLine": 96, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 32, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ImageBlurrer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 52, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 26, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "dm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 48, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MathUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MathUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 32, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 154, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/app/ActivityManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 88, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "startColumn": 35, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 64, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/modules-2/files-2.1/com.squareup.picasso/picasso/2.5.2/7446d06ec8d4f7ffcc53f1da37c95f200dcb9387/picasso-2.5.2.jar!/com/squareup/picasso/Picasso.class", "calledFunctionName": "with", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 26, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-27/android.jar!/android/widget/ImageView.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.render.MuzeiRendererFragment", "functionName": "onPrepareLoad", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 77, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.render.MuzeiRendererFragment", "functionName": "onBitmapFailed", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 75, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.render.MuzeiRendererFragment", "functionName": "onBitmapLoaded", "parameterIndices": [1], "returnTypeInconsistent": false, "startLine": 62, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.graphics.Canvas"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.render.MuzeiRendererFragment", "functionName": "onBitmapLoaded", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 62, "startColumn": 54, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.render.MuzeiRendererFragment", "functionName": "onBitmapFailed", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 75, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.render.MuzeiRendererFragment", "functionName": "onPrepareLoad", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/render/MuzeiRendererFragment.kt"]}
     ]
   }
 }

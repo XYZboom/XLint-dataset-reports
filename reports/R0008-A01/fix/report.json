@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T02:07:57.118149011+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-e6oatwbx/R0008-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T20:36:29.328131375+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kq8mt76i/R0008-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -27,20 +27,20 @@
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "startLine": 109, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "startLine": 114, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "startLine": 105, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "startLine": 106, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.conversation.mutiselect.MultiselectItemAnimator.animateChange(oldHolder,newHolder,preLayoutInfo,postLayoutInfo)", "layer": "MEMBER", "valueParamList": ["oldHolder", "newHolder", "preLayoutInfo", "postLayoutInfo"], "startLine": 55, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "startLine": 78, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 78, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
     ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.conversation.mutiselect.MultiselectItemAnimator.animateChange(oldHolder,newHolder,preLayoutInfo,postLayoutInfo)", "layer": "MEMBER", "startLine": 55, "valueParamList": ["oldHolder", "newHolder", "preLayoutInfo", "postLayoutInfo"], "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/animation/ValueAnimator", "propertyName": "animator", "startLine": 103, "upperBound": "android/animation/ValueAnimator?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/animation/ValueAnimator", "propertyName": "animator", "upperBound": "android/animation/ValueAnimator?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 103, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "propertyType": "local"}
     ]
   }
 }

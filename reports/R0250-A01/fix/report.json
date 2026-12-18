@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T00:29:51.448398996+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T08:53:49.450970084+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-ppsi7yf6/R0250-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:15:45.018982886+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kq8mt76i/R0250-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,36 +21,38 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 3,
       "Uncertain Nullable Platform Expression Usage": 3,
-      "Unused Import": 1,
+      "Uncertain Nullable Platform Caller": 4,
+      "Unused Import": 2,
       "Implicit Single Expression Function": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 1
     }
   },
   "Issues": {
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.staticfiles.JettyResourceHandler.WebjarHandler.getResource(path)", "layer": "MEMBER", "startLine": 40, "valueParamList": ["path"], "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.staticfiles.JettyResourceHandler.welcomeFilePath(target)", "layer": "MEMBER", "startLine": 84, "valueParamList": ["target"], "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "io.javalin.staticfiles.JettyResourceHandler.WebjarHandler", "functionName": "getResource", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 40, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/slf4j/Logger", "propertyName": "log", "startLine": 25, "upperBound": "org/slf4j/Logger?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"], "propertyType": "member"}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 59, "startColumn": 22, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/eclipse/jetty/server/Handler!", "expectType": "org/eclipse/jetty/server/handler/ResourceHandler", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 40, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "org/eclipse/jetty/server/Request", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 27, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "startLine": 34, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resource", "smartCastedActualType": "no smart cast", "startLine": 65, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "startLine": 73, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 17, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resource", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 65, "startColumn": 42, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 34, "startColumn": 17, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resource", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 65, "startColumn": 21, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 59, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "org/eclipse/jetty/server/Request", "smartCastedActualType": "no smart cast", "startLine": 60, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/eclipse/jetty/server/Handler!", "expectType": "org/eclipse/jetty/server/handler/ResourceHandler", "smartCastedActualType": "no smart cast", "startLine": 63, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/slf4j/Logger", "propertyName": "log", "upperBound": "org/slf4j/Logger?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 25, "startColumn": 5, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"], "propertyType": "member"}
     ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.File", "org.eclipse.jetty.server.handler.gzip.GzipHandler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.File"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 16, "startColumn": 1, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.eclipse.jetty.server.handler.gzip.GzipHandler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 13, "startColumn": 1, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.staticfiles.JettyResourceHandler.WebjarHandler.getResource(path)", "layer": "MEMBER", "valueParamList": ["path"], "startLine": 40, "startColumn": 9, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.javalin.staticfiles.JettyResourceHandler.welcomeFilePath(target)", "layer": "MEMBER", "valueParamList": ["target"], "startLine": 84, "startColumn": 5, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "io.javalin.staticfiles.JettyResourceHandler.WebjarHandler", "functionName": "getResource", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 34, "affectedFiles": ["/src/main/java/io/javalin/staticfiles/JettyResourceHandler.kt"]}
     ]
   }
 }

@@ -1,17 +1,17 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T06:34:39.897089073+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-dutfb6oe/R0266-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:21:33.832091529+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kq8mt76i/R0266-A01/parent/checkout/app/src/googleplay/java"
   },
   "Statistics": {
     "KotlinStatistics": {
-      "classNumber": "0",
-      "fileNumber": "0",
-      "functionNumber": "0",
-      "lineNumber": "0",
-      "propertyNumber": "0"
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "4",
+      "lineNumber": "77",
+      "propertyNumber": "1"
     },
     "JavaStatistics": {
       "classNumber": "0",
@@ -19,8 +19,30 @@
       "lineNumber": "0",
       "methodNumber": "0"
     },
-    "IssueStatistics": {}
+    "IssueStatistics": {
+      "Uncertain Nullable Platform Caller": 5,
+      "Uncertain Nullable Platform Expression Usage": 2,
+      "Unused Import": 1,
+      "Non-Null Assertion On Platform Type": 1
+    }
   },
   "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 33, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 69, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 82, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "place.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 41, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "geofence.radius", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 75, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
+    ],
+    "Non-Null Assertion On Platform Type": [
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 71, "startColumn": 31, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/app/PendingIntent!", "expectType": "@EnhancedNullability android/app/PendingIntent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 43, "startColumn": 17, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Cannot infer argument for type parameter R", "expectType": "kotlin/Result<ERROR CLASS: Cannot infer argument for type parameter T>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 33, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
+    ]
   }
 }

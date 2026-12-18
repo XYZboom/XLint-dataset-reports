@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T02:07:28.187262390+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-eno85fcs/R0010-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:30:29.408832852+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-pg7p7u6l/R0010-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,42 +20,41 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 7,
-      "Unused Import": 1,
+      "Uncertain Nullable Platform Caller": 5,
+      "Unused Import": 4,
       "Non-Null Assertion On Nullable Type": 1,
-      "Kotlin Inherit Java Nullability Inconsistency": 3,
+      "Kotlin Inherit Java Nullability Inconsistency": 5,
       "Non JVM Static Companion Function": 3
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "messageRecord.individualRecipient", "smartCastedActualType": "no smart cast", "startLine": 86, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StoryTextPost", "smartCastedActualType": "no smart cast", "startLine": 72, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "view.drawToBitmap()", "smartCastedActualType": "no smart cast", "startLine": 128, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TypefaceCache.get(\n        ApplicationDependencies.getApplication(),\n        TextFont.fromStyle(source.storyTextPost.style),\n        TextToScript.guessScript(source.storyTextPost.body)\n      )", "smartCastedActualType": "no smart cast", "startLine": 111, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources", "smartCastedActualType": "no smart cast", "startLine": 117, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources.displayMetrics", "smartCastedActualType": "no smart cast", "startLine": 117, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StoryTextPost", "smartCastedActualType": "no smart cast", "startLine": 93, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.database.SignalDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.fonts.TextFont"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.graphics.drawable.ColorDrawable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.bumptech.glide.load.resource.SimpleResource"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 16, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: blockingGet", "propertyName": "typeface", "startLine": 111, "upperBound": "ERROR CLASS: Unresolved name: blockingGet", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "propertyType": "local"}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StoryTextPost", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources.displayMetrics", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StoryTextPost", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "messageRecord.individualRecipient", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 64, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "writeToParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 57, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "newArray", "parameterIndices": [], "returnTypeInconsistent": true, "startLine": 78, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "parameterIndices": [0], "returnTypeInconsistent": true, "startLine": 68, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.database.SignalDatabase", "android.graphics.drawable.ColorDrawable", "org.thoughtcrime.securesms.fonts.TextFont"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "newArray", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 78, "startColumn": 39, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel.Decoder", "functionName": "decode", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 108, "startColumn": 97, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 52, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "writeToParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 30, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 35, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.newArray(unknown parameter name)", "layer": "MEMBER", "startLine": 78, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.parseFrom(unknown parameter name)", "layer": "MEMBER", "startLine": 82, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.createFromParcel(unknown parameter name)", "layer": "MEMBER", "startLine": 68, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.parseFrom(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 82, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.createFromParcel(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 68, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.newArray(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 78, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 74, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
     ]
   }
 }

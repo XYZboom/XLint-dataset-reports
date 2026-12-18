@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T10:34:20.304545675+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-t_8kpzbr/R0269-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:23:34.088481729+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-v2nu82aq/R0269-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,29 +23,29 @@
       "Uncertain Nullable Platform Expression Usage": 1,
       "Uncertain Nullable Platform Caller": 1,
       "Unused Import": 1,
-      "Implicit Single Expression Function": 1,
-      "Non-Null Assertion On Nullable Type": 5
+      "Non-Null Assertion On Nullable Type": 5,
+      "Implicit Single Expression Function": 1
     }
   },
   "Issues": {
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.time.DateTime"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 69, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 67, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 70, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 66, "startColumn": 36, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "startLine": 53, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
-    ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.todoroo.astrid.backup.BackupConstants.isBackupFile(name)", "layer": "MEMBER", "startLine": 46, "valueParamList": ["name"], "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 41, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "startLine": 63, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 70, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 66, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 67, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 69, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.time.DateTime"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.todoroo.astrid.backup.BackupConstants.isBackupFile(name)", "layer": "MEMBER", "valueParamList": ["name"], "startLine": 46, "startColumn": 5, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ]
   }
 }

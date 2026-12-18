@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T06:04:17.583243398+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-og74nkxr/R0211-A01/fix/checkout/main/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:07:38.057490120+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kq8mt76i/R0211-A01/fix/checkout/main/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,7 +20,7 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 1,
+      "Uncertain Nullable Platform Caller": 3,
       "Uncertain Nullable Platform Expression Usage": 1,
       "Implicit Single Expression Function": 1,
       "Non JVM Static Companion Function": 2
@@ -28,17 +28,19 @@
   },
   "Issues": {
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.MuzeiApplication.Companion.getAlwaysDark(context)", "layer": "MEMBER", "startLine": 44, "valueParamList": ["context"], "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.MuzeiApplication.Companion.getAlwaysDark(context)", "layer": "MEMBER", "valueParamList": ["context"], "startLine": 44, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "startLine": 62, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Firebase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Firebase.crashlytics", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 21, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "startLine": 40, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.MuzeiApplication.Companion.setAlwaysDark(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "startLine": 38, "valueParamList": ["unknown parameter name", "unknown parameter name"], "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.MuzeiApplication.Companion.getAlwaysDark(unknown parameter name)", "layer": "MEMBER", "startLine": 44, "valueParamList": ["unknown parameter name"], "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.MuzeiApplication.Companion.setAlwaysDark(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 38, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.MuzeiApplication.Companion.getAlwaysDark(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 44, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/MuzeiApplication.kt"]}
     ]
   }
 }

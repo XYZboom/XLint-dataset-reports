@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-17T23:08:46.990414394+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T10:45:09.830268217+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-hqkkihiw/R0050-A01/parent/checkout/credentials/credentials/src/main/java"
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-18T22:34:22.165477244+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-pg7p7u6l/R0050-A01/parent/checkout/credentials/credentials/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,23 +20,31 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Expression Usage": 2,
-      "Unused Import": 1,
+      "Uncertain Nullable Platform Expression Usage": 1,
+      "Unused Import": 10,
       "Kotlin Inherit Java Nullability Inconsistency": 3
     }
   },
   "Issues": {
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.ClearCredentialUnknownException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.GetCredentialUnknownException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.GetCredentialCancellationException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 33, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.NoCredentialException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 37, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.CreateCredentialInterruptedException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 31, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.internal.FrameworkImplHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 38, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.CreateCredentialCancellationException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 29, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.CreateCredentialUnknownException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.GetCredentialInterruptedException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 35, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Bundle"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 22, "startColumn": 1, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]}
+    ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.CredentialProviderFrameworkImpl", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 202, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.CredentialProviderFrameworkImpl", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 64, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.CredentialProviderFrameworkImpl", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "startLine": 95, "confidenceLevel": "LOW", "layer": "MEMBER", "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.CredentialProviderFrameworkImpl", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 202, "startColumn": 35, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.CredentialProviderFrameworkImpl", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 95, "startColumn": 35, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.CredentialProviderFrameworkImpl", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 64, "startColumn": 35, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/credentials/CredentialManager", "smartCastedActualType": "no smart cast", "startLine": 51, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/credentials/CredentialManager", "smartCastedActualType": "no smart cast", "startLine": 51, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.exceptions.CreateCredentialUnknownException", "androidx.credentials.internal.FrameworkImplHelper", "androidx.credentials.exceptions.ClearCredentialUnknownException", "androidx.credentials.exceptions.NoCredentialException", "androidx.credentials.exceptions.GetCredentialCancellationException", "androidx.credentials.exceptions.GetCredentialUnknownException", "androidx.credentials.exceptions.CreateCredentialInterruptedException", "androidx.credentials.exceptions.GetCredentialInterruptedException", "androidx.credentials.exceptions.CreateCredentialCancellationException", "android.os.Bundle"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/credentials/CredentialManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 9, "affectedFiles": ["/androidx/credentials/CredentialProviderFrameworkImpl.kt"]}
     ]
   }
 }
