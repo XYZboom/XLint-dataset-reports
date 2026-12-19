@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T21:42:25.925469753+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-yldljthv/R0115-A01/parent/checkout/app/src/main/java"
+    "Report Time": "2026-12-19T10:52:37.213975310+08:00[Asia/Shanghai]",
+    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-v95zr6fw/R0115-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -19,8 +19,17 @@
       "lineNumber": "0",
       "methodNumber": "0"
     },
-    "IssueStatistics": {}
+    "IssueStatistics": {
+      "Unused Import": 1,
+      "Kotlin Inherit Java Nullability Inconsistency": 1
+    }
   },
   "Issues": {
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["dagger.android.DaggerIntentService"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 4, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/overview/notifications/DismissNotificationService.kt"]}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.overview.notifications.DismissNotificationService", "functionName": "onHandleIntent", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/overview/notifications/DismissNotificationService.kt"]}
+    ]
   }
 }
