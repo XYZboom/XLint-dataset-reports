@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T23:23:15.375299100+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-oiq0wbrf/R0150-A01/parent/checkout/facebook-common/src/main/java"
+    "Report Time": "2026-12-19T17:50:18.897871820+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-j8fl14vo/R0150-A01/parent/checkout/facebook-common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,29 +20,19 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 7,
       "Uncertain Nullable Platform Expression Usage": 2,
       "Unused Import": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 2
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 11, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Utility", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 9, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 17, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 22, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FacebookSdk", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 45, "startColumn": 58, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Validate", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 43, "startColumn": 5, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 17, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 46, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 28, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "Enhanced for warning(android/os/Parcelable?) android/os/Parcelable!", "expectType": "ERROR CLASS: Symbol not found for AuthenticationToken", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 13, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "Enhanced for warning(android/os/Parcelable?) android/os/Parcelable!", "expectType": "ERROR CLASS: Symbol not found for AuthenticationToken", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 28, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 46, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "Enhanced for warning(android/os/Parcelable?) android/os/Parcelable!", "expectType": "com/facebook/AuthenticationToken", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 13, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "Enhanced for warning(android/os/Parcelable?) android/os/Parcelable!", "expectType": "com/facebook/AuthenticationToken", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.IntentFilter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 26, "startColumn": 1, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}

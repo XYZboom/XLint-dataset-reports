@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T21:59:12.826977486+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-v2nu82aq/R0208-A01/parent/checkout/sample-kotlin/src/main/java"
+    "Report Time": "2026-12-19T17:49:11.418319771+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-_4bsijz1/R0208-A01/parent/checkout/sample-kotlin/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,42 +21,31 @@
     },
     "IssueStatistics": {
       "Complex Kotlin Function": 1,
-      "Uncertain Nullable Platform Caller": 20,
-      "Unused Import": 1,
-      "Non-Null Assertion On Nullable Type": 1
+      "Unused Import": 3,
+      "Non-Null Assertion On Nullable Type": 1,
+      "Kotlin Inherit Java Nullability Inconsistency": 7
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentsLogger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentsLogger.LogLevel", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentsLogger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 41, "startColumn": 13, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 47, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 98, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FrameworkLogEvents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 17, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentsLogger.LogLevel", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 41, "startColumn": 13, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "emitMessage", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 47, "startColumn": 30, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "logPerfEvent", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 32, "startColumn": 31, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "emitMessage", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 30, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "emitMessage", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 47, "startColumn": 64, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "emitMessage", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 64, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "getExtraAnnotations", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 53, "startColumn": 62, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.fblitho.lithoktsample.logging.SampleComponentsLogger", "functionName": "isTracing", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 28, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]}
     ],
     "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.facebook.litho.annotations.Event"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.facebook.litho.BaseComponentsLogger"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 15, "startColumn": 1, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.Arrays"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 21, "startColumn": 1, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 59, "startColumn": 28, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 17, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.fblitho.lithoktsample.logging.SampleComponentsLogger.getEventNameById(markerId)", "layer": "MEMBER", "valueParamList": ["markerId"], "startLine": 90, "startColumn": 5, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 59, "startColumn": 28, "affectedFiles": ["/com/fblitho/lithoktsample/logging/SampleComponentsLogger.kt"]}
     ]
   }
 }

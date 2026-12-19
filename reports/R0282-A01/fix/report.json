@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T22:26:24.409318332+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-yldljthv/R0281-A01/parent/checkout/data/src/main/java"
+    "Report Time": "2026-12-19T18:38:40.521013326+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-rt2q3p4m/R0281-A01/parent/checkout/data/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -25,19 +25,19 @@
     }
   },
   "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 52, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.path", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 27, "startColumn": 25, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 47, "startColumn": 45, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 50, "startColumn": 17, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.parentPath", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 28, "startColumn": 26, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockEnabled", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 57, "startColumn": 21, "affectedFiles": ["/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 49, "startColumn": 59, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.appData", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 45, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockEnabled", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 23, "affectedFiles": ["/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]}
+    ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 8, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "mega.privacy.android.data.preferences.security.PasscodeDatastoreMigration.setValues(enabled,attempts,passcode,state,timeOutMilliseconds,backgroundUTC,passcodeType,biometricsEnabled)", "layer": "MEMBER", "valueParamList": ["enabled", "attempts", "passcode", "state", "timeOutMilliseconds", "backgroundUTC", "passcodeType", "biometricsEnabled"], "startLine": 65, "startColumn": 5, "affectedFiles": ["/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockEnabled", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 23, "affectedFiles": ["/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 49, "startColumn": 59, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.path", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 27, "startColumn": 25, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "oldPreferences.passcodeLockEnabled", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 57, "startColumn": 21, "affectedFiles": ["/mega/privacy/android/data/preferences/security/PasscodeDatastoreMigration.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 47, "startColumn": 45, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.parentPath", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 28, "startColumn": 26, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 50, "startColumn": 17, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.appData", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 45, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TransferStage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 52, "affectedFiles": ["/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]}
     ]
   }
 }

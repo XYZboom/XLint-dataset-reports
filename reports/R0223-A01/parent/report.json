@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T21:40:42.525255940+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-yy02myo3/R0223-A01/parent/checkout/stub/src/main/java"
+    "Report Time": "2026-12-19T20:59:25.451267309+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-bveh8u54/R0223-A01/parent/checkout/stub/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,41 +20,41 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Complex Kotlin Function": 1,
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 2,
+      "Complex Kotlin Function": 1,
       "Uncertain Nullable Platform Expression Usage": 2,
+      "Uncertain Nullable Platform Caller": 2,
       "Unused Import": 4,
       "Ignored Exception": 1,
       "Nullable Passed To Platform Parameter": 1
     }
   },
   "Issues": {
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.grpc.Metadata as GrpcMetadata"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 41, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.grpc.StatusException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["kotlinx.coroutines.flow.flow"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 37, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicBoolean"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 39, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
+    ],
     "Ignored Exception": [
       {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "io.grpc.StatusException!", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 271, "startColumn": 15, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "call.methodDescriptor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 24, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Status.CANCELLED", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 37, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicBoolean"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 39, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["kotlinx.coroutines.flow.flow"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 37, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.grpc.Metadata as GrpcMetadata"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 41, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.grpc.StatusException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/grpc/ServerMethodDefinition<RequestT!, ResponseT!>!", "expectType": "io/grpc/ServerMethodDefinition<RequestT, ResponseT>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 5, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/grpc/StatusException!", "expectType": "kotlin/Throwable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 271, "startColumn": 21, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
-    ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.grpc.kotlin.ServerCalls.serverCallListener(context,call,implementation)", "layer": "MEMBER", "valueParamList": ["context", "call", "implementation"], "startLine": 205, "startColumn": 3, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
     ],
     "Nullable Passed To Platform Parameter": [
       {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/modules-2/files-2.1/io.grpc/grpc-api/1.28.0/7f429195b2c7b5249594dc62751d6c4228c767b5/grpc-api-1.28.0.jar!/io/grpc/Status.class", "calledFunctionName": "trailersFromThrowable", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 256, "startColumn": 51, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
     ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/grpc/StatusException!", "expectType": "kotlin/Throwable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 271, "startColumn": 21, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/grpc/ServerMethodDefinition<RequestT!, ResponseT!>!", "expectType": "io/grpc/ServerMethodDefinition<RequestT, ResponseT>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 5, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
+    ],
     "Uncertain Nullable Platform Type In Property": [
       {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "io/grpc/ServerCall<RequestT!, ResponseT!>", "propertyName": "call", "upperBound": "io/grpc/ServerCall<RequestT!, ResponseT!>?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 198, "startColumn": 7, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"], "propertyType": "local"}
+    ],
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "io.grpc.kotlin.ServerCalls.serverCallListener(context,call,implementation)", "layer": "MEMBER", "valueParamList": ["context", "call", "implementation"], "startLine": 205, "startColumn": 3, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Status.CANCELLED", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 37, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "call.methodDescriptor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 24, "affectedFiles": ["/io/grpc/kotlin/ServerCalls.kt"]}
     ]
   }
 }

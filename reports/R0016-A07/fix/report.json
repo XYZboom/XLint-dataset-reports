@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T20:35:48.425047449+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-v2nu82aq/R0016-A01/fix/checkout/app/src/main/java"
+    "Report Time": "2026-12-19T13:24:02.266303782+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-fsqd6phm/R0016-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,39 +20,30 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 13,
-      "Optional In Kotlin": 8
+      "Uncertain Nullable Platform Expression Usage": 3,
+      "Nullable Passed To Platform Parameter": 1,
+      "Optional In Kotlin": 9
     }
   },
   "Issues": {
     "Optional In Kotlin": [
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "localId.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 64, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "recipient.serviceId.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 66, "startColumn": 11, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "propertyName": "localId", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 62, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "property", "propertyType": "local"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "classFqName": "anonymous kotlin class", "functionName": "fetchAciForUsername", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 59, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "return"},
       {"issueName": "Optional In Kotlin", "severity": "code smell", "classFqName": "anonymous kotlin class", "functionName": "fetchAciForUsernameHash", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 93, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "return"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "classFqName": "anonymous kotlin class", "functionName": "fetchAciForUsername", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 59, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "return"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "localId.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 64, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "Optional.ofNullable(aci)", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 98, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "recipient.serviceId.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 66, "startColumn": 11, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
       {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "Optional.empty()", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 101, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "localId.get()", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 65, "startColumn": 42, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "Optional.empty()", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 80, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"}
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "Optional.empty()", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 80, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "propertyName": "localId", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 62, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "property", "propertyType": "local"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "localId.get()", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 65, "startColumn": 42, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "position": "expression"}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: tag", "propertyName": "TAG", "upperBound": "ERROR CLASS: Unresolved name: tag", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 22, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"], "propertyType": "member"}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 12, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/ByteArray!", "expectType": "kotlin/ByteArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]}
     ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "UuidUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 30, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "components.serverId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 52, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Username", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 52, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 21, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Base64UrlSafe", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 18, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Base64UrlSafe", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Username", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 71, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Base64UrlSafe", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 12, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Base64UrlSafe", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]}
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/transforms-3/35658256a9ab568cbe1ca576eaa4dfc8/transformed/jetified-libsignal-client-0.31.0.jar!/org/signal/libsignal/usernames/Username.class", "calledFunctionName": "hash", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 66, "affectedFiles": ["/org/thoughtcrime/securesms/util/UsernameUtil.kt"]}
     ]
   }
 }

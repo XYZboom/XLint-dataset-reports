@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T20:51:19.935958763+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kq8mt76i/R0032-A01/parent/checkout/glance/glance-appwidget/src/main/java"
+    "Report Time": "2026-12-19T19:22:22.399553041+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-mn9y2j0h/R0032-A01/parent/checkout/glance/glance-appwidget/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -26,17 +26,17 @@
     }
   },
   "Issues": {
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.glance.appwidget.UnmanagedSessionReceiver", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 28, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.glance.appwidget.UnmanagedSessionReceiver", "functionName": "onReceive", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 46, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
+    ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.registerSession(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.getSession(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.getSession(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.registerSession(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.BroadcastReceiver"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.lang.IllegalStateException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.glance.appwidget.UnmanagedSessionReceiver", "functionName": "onReceive", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 46, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.glance.appwidget.UnmanagedSessionReceiver", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 28, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
     ]
   }
 }

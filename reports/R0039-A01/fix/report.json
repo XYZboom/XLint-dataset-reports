@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T22:31:59.625449996+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kej3cxau/R0039-A01/fix/checkout/activity/activity/src/main/java"
+    "Report Time": "2026-12-19T15:22:09.696076713+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0039-A01/fix/checkout/activity/activity/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,35 +21,35 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Expression Usage": 2,
       "Uncertain Nullable Platform Caller": 3,
+      "Uncertain Nullable Platform Expression Usage": 2,
       "Unused Import": 1,
       "Ignored Exception": 2,
       "Use When Instead Of Cascade If": 1
     }
   },
   "Issues": {
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.Activity"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
+    "Ignored Exception": [
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 140, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 202, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "@EnhancedNullability kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 23, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "@EnhancedNullability kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 31, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "key", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 299, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "propertyType": "local"}
     ],
     "Uncertain Nullable Platform Caller": [
       {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 33, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
       {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 37, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
       {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 29, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
     ],
-    "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 202, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 140, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "@EnhancedNullability kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 31, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "@EnhancedNullability kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 23, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
     ],
     "Use When Instead Of Cascade If": [
       {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 101, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "key", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 299, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "propertyType": "local"}
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.Activity"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
     ]
   }
 }

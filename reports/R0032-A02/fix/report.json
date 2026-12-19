@@ -1,0 +1,37 @@
+{
+  "MetaInfo": {
+    "XLintVersion": "1.0-SNAPSHOT",
+    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-19T16:22:40.665033503+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-dc8w0prx/R0032-A01/fix/checkout/glance/glance-appwidget/src/main/java"
+  },
+  "Statistics": {
+    "KotlinStatistics": {
+      "classNumber": "2",
+      "fileNumber": "1",
+      "functionNumber": "3",
+      "lineNumber": "103",
+      "propertyNumber": "3"
+    },
+    "JavaStatistics": {
+      "classNumber": "0",
+      "fileNumber": "0",
+      "lineNumber": "0",
+      "methodNumber": "0"
+    },
+    "IssueStatistics": {
+      "Unused Import": 2,
+      "Non JVM Static Companion Function": 2
+    }
+  },
+  "Issues": {
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.BroadcastReceiver"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.lang.IllegalStateException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.registerSession(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.getSession(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
+    ]
+  }
+}

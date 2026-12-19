@@ -2,8 +2,8 @@
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
     "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-18T21:28:19.636901093+08:00[Asia/Shanghai]",
-    "Source Base Path": "/home/xyzboom/.hermes/profiles/bot3/cache/scratch/xlint-dataset-eval-kq8mt76i/R0040-A01/parent/checkout/compose/lint/common/src/main/java"
+    "Report Time": "2026-12-19T19:29:54.413332741+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-mn9y2j0h/R0040-A01/parent/checkout/compose/lint/common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,12 +21,15 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Caller": 2,
-      "Non-Null Assertion On Nullable Type": 2,
       "Implicit Single Expression Function": 1,
+      "Non-Null Assertion On Nullable Type": 2,
       "Incomprehensible Java Facade Name": 1
     }
   },
   "Issues": {
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.compose.lint.ComposableBodyVisitor.parentUElements()", "layer": "MEMBER", "valueParamList": [], "startLine": 203, "startColumn": 5, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
+    ],
     "Non-Null Assertion On Nullable Type": [
       {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 162, "startColumn": 17, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]},
       {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 151, "startColumn": 30, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
@@ -35,11 +38,8 @@
       {"issueName": "Incomprehensible Java Facade Name", "severity": "suggestion", "hasTopLevelFunction": true, "hasTopLevelProperty": true, "javaFacadeName": "ComposableUtilsKt", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 31, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 281, "startColumn": 10, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
-    ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.compose.lint.ComposableBodyVisitor.parentUElements()", "layer": "MEMBER", "valueParamList": [], "startLine": 203, "startColumn": 5, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 281, "startColumn": 10, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 31, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
     ]
   }
 }
