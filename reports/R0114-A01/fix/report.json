@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:17:49.999864612+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0114-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:41:54.272167672+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0114-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,154 +20,2019 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 5,
+      "Uncertain Nullable Platform Type In Property": 7,
       "Complex Kotlin Function": 1,
-      "Uncertain Nullable Platform Caller": 103,
+      "Uncertain Nullable Platform Caller": 145,
       "Uncertain Nullable Platform Expression Usage": 3,
-      "Unused Import": 3,
+      "Unused Import": 1,
       "Non-Null Assertion On Nullable Type": 1,
-      "Nullable Passed To Platform Parameter": 2,
-      "Kotlin Inherit Java Nullability Inconsistency": 4
+      "Kotlin Inherit Java Nullability Inconsistency": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 75,
+      "AnchorCount": 18,
+      "UnanchoredIssueCount": 86
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.fat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 194, "startColumn": 48, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.energy", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FoodFragmentBinding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 20, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.protein", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 126, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 99, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 61, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 177, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 126, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 61, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 62, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.refreshFromNightscout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FoodItemBinding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 246, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(viewGroup.context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 99, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 16, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 70, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 93, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 62, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 114, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.carbs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 249, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 83, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 123, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter.text", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.energy", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 238, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 238, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.category.selectedItem", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 123, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 83, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.protein", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.portion", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 93, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 194, "startColumn": 48, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 249, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.clearfilter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.fat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.name", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 114, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.nsSign", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 70, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.ArrayAdapter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.recyclerview.widget.LinearLayoutManager"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 13, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.reactivex.disposables.CompositeDisposable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 63, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "beforeTextChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 44, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "onTextChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 121, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "afterTextChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "onCreateView", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 110, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/collections/List<info/nightscout/androidaps/database/entities/Food>", "propertyName": "list", "upperBound": "kotlin/collections/List<info/nightscout/androidaps/database/entities/Food>?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 145, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Throwable", "propertyName": "it", "upperBound": "kotlin/Throwable?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 260, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "propertyName": "v", "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 222, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter K", "propertyName": "binding", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter K", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 61, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: bind", "propertyName": "binding", "upperBound": "ERROR CLASS: Unresolved name: bind", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 246, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "propertyType": "member"}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 99, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 43, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "filterData", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 114, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.remove"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.remove"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 194, "startColumn": 48, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FoodFragmentBinding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 20, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "FoodFragmentBinding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Action", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 29, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "Action"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.clearfilter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.clearfilter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 38, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "filterData", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "subCategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 188, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.fillSubcategories", "kind": "property", "name": "subCategory"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "subCategory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.protein", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.protein"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.subcategory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.remove"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.subcategory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 62, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.filter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 238, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.energy", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.energy"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 187, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "fillSubcategories", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 61, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 126, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 61, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 177, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 126, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 111, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food", "kind": "property", "name": "food"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.fat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.fat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 114, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 169, "startColumn": 28, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "fillCategories", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "fillSubcategories", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.interfaceIDs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 256, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.interfaceIDs"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 99, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(viewGroup.context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 21, "anchor": {"language": "java", "owner": "android.view.LayoutInflater", "kind": "method", "name": "from", "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "LayoutInflater.from(viewGroup.context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.energy", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 238, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.energy"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "OKDialog", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "OKDialog"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 93, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter.text", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.filter.text"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "LTag"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "disposable"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "disposable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 194, "startColumn": 48, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.filter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 62, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 49, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "OKDialog", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "OKDialog"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 40, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 238, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 91, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 45, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 93, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 85, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 74, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "filterData", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 70, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.carbs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.carbs"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.fat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.fat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FoodItemBinding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 246, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "FoodItemBinding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 83, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 123, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 256, "startColumn": 46, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food", "kind": "property", "name": "food"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 30, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 254, "startColumn": 104, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food", "kind": "property", "name": "food"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.subcategory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "disposable"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "disposable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 58, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food", "kind": "property", "name": "food"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.interfaceIDs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.interfaceIDs"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 249, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.protein", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.protein"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.filter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 71, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "filterData", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.portion", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.portion"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 45, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.portion", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.portion"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.carbs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.carbs"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "filterData", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Completable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "Completable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.refreshFromNightscout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.refreshFromNightscout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 30, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 69, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.protein", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.protein"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.name", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.name"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NSUpload", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 257, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "NSUpload"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.nsSign", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.nsSign"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 49, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 83, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 123, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.category.selectedItem", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.category.selectedItem"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.remove", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 249, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.remove"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding.fat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding.fat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 41, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Action", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "Action"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 93, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 70, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 43, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "fillSubcategories", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "holder.binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "holder.binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "f.name", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 38, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f.name"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "food.energy", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 238, "startColumn": 48, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "food.energy"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "binding"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "binding.subcategory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "binding.subcategory"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "info/nightscout/androidaps/database/entities/Food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 250, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "@EnhancedNullability io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/Locale!", "expectType": "java/util/Locale", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 110, "anchor": {"language": "java", "owner": "java.util.Locale", "kind": "method", "name": "getDefault", "descriptor": "()Ljava/util/Locale;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "Locale.getDefault()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "ERROR CLASS: Symbol not found for Food", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 250, "startColumn": 32, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "getTag", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "v.tag"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/Locale!", "expectType": "java/util/Locale", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 57, "anchor": {"language": "java", "owner": "java.util.Locale", "kind": "method", "name": "getDefault", "descriptor": "()Ljava/util/Locale;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "Locale.getDefault()"}
     ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-vpdbbn2e/R0114-A01/fix/checkout/core/build/intermediates/compile_library_classes_jar/fullDebug/classes.jar!/info/nightscout/androidaps/plugins/general/nsclient/NSUpload.class", "calledFunctionName": "removeFoodFromNS", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 257, "startColumn": 91, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-vpdbbn2e/R0114-A01/fix/checkout/core/build/intermediates/compile_library_classes_jar/fullDebug/classes.jar!/info/nightscout/androidaps/plugins/general/nsclient/NSUpload.class", "calledFunctionName": "isIdValid", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 257, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "beforeTextChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 44, "anchor": {"language": "java", "owner": "android.text.TextWatcher", "kind": "method", "name": "beforeTextChanged", "descriptor": "(Ljava/lang/CharSequence;III)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "onTextChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 121, "startColumn": 40, "anchor": {"language": "java", "owner": "android.text.TextWatcher", "kind": "method", "name": "onTextChanged", "descriptor": "(Ljava/lang/CharSequence;III)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "functionName": "afterTextChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 43, "anchor": {"language": "java", "owner": "android.text.TextWatcher", "kind": "method", "name": "afterTextChanged", "descriptor": "(Landroid/text/Editable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter K", "propertyName": "binding", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter K", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 61, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "_binding", "descriptor": "FoodFragmentBinding?"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "// This property is only valid between onCreateView and\n    // onDestroyView.\n    private val binding get() = _binding!!", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "propertyName": "v", "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 222, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.onCreateViewHolder", "kind": "property", "name": "v"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "val v = LayoutInflater.from(viewGroup.context).inflate(R.layout.food_item, viewGroup, false)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: subCategory", "propertyName": "subCategory", "upperBound": "ERROR CLASS: Unresolved name: subCategory", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 187, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.fillSubcategories", "kind": "property", "name": "subCategory"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "val subCategory = f.subCategory", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: bind", "propertyName": "binding", "upperBound": "ERROR CLASS: Unresolved name: bind", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 246, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder", "kind": "property", "name": "binding"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "val binding = FoodItemBinding.bind(itemView)", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: CompositeDisposable", "propertyName": "disposable", "upperBound": "ERROR CLASS: Unresolved name: CompositeDisposable", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 55, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "disposable"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "private val disposable = CompositeDisposable()", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer type for parameter list", "propertyName": "list", "upperBound": "ERROR CLASS: Cannot infer type for parameter list", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 145, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "swapAdapter", "descriptor": "():Unit"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "list", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Symbol not found for Food", "propertyName": "f", "upperBound": "ERROR CLASS: Symbol not found for Food", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 206, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "method", "name": "filterData", "descriptor": "():Unit"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "f", "propertyType": "local"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 63, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment", "kind": "property", "name": "_binding", "descriptor": "FoodFragmentBinding?"}, "anchorRole": "base", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"], "content": "_binding!!"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.ArrayAdapter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "info.nightscout.androidaps.plugins.general.food.FoodFragment.filterData()", "layer": "MEMBER", "valueParamList": [], "startLine": 201, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.text.TextWatcher",
+        "kind": "method",
+        "name": "afterTextChanged",
+        "descriptor": "(Landroid/text/Editable;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+          "functionName": "afterTextChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.TextWatcher",
+            "kind": "method",
+            "name": "afterTextChanged",
+            "descriptor": "(Landroid/text/Editable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.text.TextWatcher",
+        "kind": "method",
+        "name": "beforeTextChanged",
+        "descriptor": "(Ljava/lang/CharSequence;III)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+          "functionName": "beforeTextChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 120,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.TextWatcher",
+            "kind": "method",
+            "name": "beforeTextChanged",
+            "descriptor": "(Ljava/lang/CharSequence;III)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.text.TextWatcher",
+        "kind": "method",
+        "name": "onTextChanged",
+        "descriptor": "(Ljava/lang/CharSequence;III)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+          "functionName": "onTextChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 121,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.TextWatcher",
+            "kind": "method",
+            "name": "onTextChanged",
+            "descriptor": "(Ljava/lang/CharSequence;III)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.LayoutInflater",
+        "kind": "method",
+        "name": "from",
+        "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "LayoutInflater.from(viewGroup.context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 222,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.LayoutInflater",
+            "kind": "method",
+            "name": "from",
+            "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "LayoutInflater.from(viewGroup.context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "getTag",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "ERROR CLASS: Symbol not found for Food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 250,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "getTag",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "v.tag"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.Locale",
+        "kind": "method",
+        "name": "getDefault",
+        "descriptor": "()Ljava/util/Locale;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/Locale!",
+          "expectType": "java/util/Locale",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 210,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Locale",
+            "kind": "method",
+            "name": "getDefault",
+            "descriptor": "()Ljava/util/Locale;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "Locale.getDefault()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/Locale!",
+          "expectType": "java/util/Locale",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 210,
+          "startColumn": 110,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Locale",
+            "kind": "method",
+            "name": "getDefault",
+            "descriptor": "()Ljava/util/Locale;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "Locale.getDefault()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+        "kind": "property",
+        "name": "binding"
+      },
+      "issueCount": 15,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 229,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 230,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 231,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 232,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 233,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 234,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 235,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 236,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 237,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 238,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "holder.binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 239,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "holder.binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 249,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 266,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 266,
+          "startColumn": 45,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: bind",
+          "propertyName": "binding",
+          "upperBound": "ERROR CLASS: Unresolved name: bind",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 246,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.FoodsViewHolder",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "val binding = FoodItemBinding.bind(itemView)",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.onCreateViewHolder",
+        "kind": "property",
+        "name": "v"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]",
+          "propertyName": "v",
+          "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 222,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.RecyclerViewAdapter.onCreateViewHolder",
+            "kind": "property",
+            "name": "v"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "val v = LayoutInflater.from(viewGroup.context).inflate(R.layout.food_item, viewGroup, false)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.fillSubcategories",
+        "kind": "property",
+        "name": "subCategory"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "subCategory",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 188,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.fillSubcategories",
+            "kind": "property",
+            "name": "subCategory"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "subCategory"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: subCategory",
+          "propertyName": "subCategory",
+          "upperBound": "ERROR CLASS: Unresolved name: subCategory",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 187,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment.fillSubcategories",
+            "kind": "property",
+            "name": "subCategory"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "val subCategory = f.subCategory",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "method",
+        "name": "fillCategories",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 169,
+          "startColumn": 28,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "fillCategories",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "method",
+        "name": "fillSubcategories",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 186,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "fillSubcategories",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 186,
+          "startColumn": 43,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "fillSubcategories",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 187,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "fillSubcategories",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "method",
+        "name": "filterData",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 6,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 207,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "filterData",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 207,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "filterData",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 208,
+          "startColumn": 74,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "filterData",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 209,
+          "startColumn": 71,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "filterData",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "f",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 210,
+          "startColumn": 38,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "filterData",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Symbol not found for Food",
+          "propertyName": "f",
+          "upperBound": "ERROR CLASS: Symbol not found for Food",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 206,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "filterData",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "f",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "method",
+        "name": "swapAdapter",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Cannot infer type for parameter list",
+          "propertyName": "list",
+          "upperBound": "ERROR CLASS: Cannot infer type for parameter list",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 145,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "method",
+            "name": "swapAdapter",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "list",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "property",
+        "name": "_binding",
+        "descriptor": "FoodFragmentBinding?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 63,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "_binding",
+            "descriptor": "FoodFragmentBinding?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "_binding!!"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter K",
+          "propertyName": "binding",
+          "upperBound": "ERROR CLASS: Cannot infer argument for type parameter K",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 61,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "_binding",
+            "descriptor": "FoodFragmentBinding?"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "// This property is only valid between onCreateView and\n    // onDestroyView.\n    private val binding get() = _binding!!",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "property",
+        "name": "binding"
+      },
+      "issueCount": 19,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 73,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 76,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 93,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 96,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 99,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 119,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 150,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 177,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 182,
+          "startColumn": 30,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 197,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 202,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 203,
+          "startColumn": 30,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 204,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "binding",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 214,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "binding"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "binding"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+        "kind": "property",
+        "name": "disposable"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 132,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "disposable"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 157,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "disposable"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: CompositeDisposable",
+          "propertyName": "disposable",
+          "upperBound": "ERROR CLASS: Unresolved name: CompositeDisposable",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food.FoodFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "private val disposable = CompositeDisposable()",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.general.food",
+        "kind": "property",
+        "name": "food"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 252,
+          "startColumn": 111,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food",
+            "kind": "property",
+            "name": "food"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 253,
+          "startColumn": 58,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food",
+            "kind": "property",
+            "name": "food"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 254,
+          "startColumn": 104,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food",
+            "kind": "property",
+            "name": "food"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 256,
+          "startColumn": 46,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.general.food",
+            "kind": "property",
+            "name": "food"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlin.collections.List",
+        "kind": "method",
+        "name": "get"
+      },
+      "issueCount": 11,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 229,
+          "startColumn": 49,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 230,
+          "startColumn": 40,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 231,
+          "startColumn": 43,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 231,
+          "startColumn": 69,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 232,
+          "startColumn": 41,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 233,
+          "startColumn": 85,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 234,
+          "startColumn": 45,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 235,
+          "startColumn": 93,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 236,
+          "startColumn": 49,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 237,
+          "startColumn": 91,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "food",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 238,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/food/FoodFragment.kt"
+          ],
+          "content": "food"
+        }
+      ]
+    }
+  ]
 }

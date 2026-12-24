@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T18:35:31.645519143+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-51cycy6s/R0230-A01/fix/checkout/src/main"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T18:16:10.207958434+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-n3q8m5kw/R0230-A01/fix/checkout/src/main"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -25,33 +25,333 @@
       "Unused Import": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 1,
       "Non JVM Static Companion Function": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 10,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationManager.getApplication()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 7, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PsiDocumentManager.getInstance(project)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 18, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "lspMain", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 12, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 32, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationManager.getApplication()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 81, "startColumn": 21, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PsiDocumentManager.getInstance(project)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 18, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EditorFactory.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 85, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
-    ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.getServerWithConsoleProcess(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 58, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.editorOpened(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 80, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.editorClosed(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain", "functionName": "getState", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 28, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/intellij/openapi/vfs/VirtualFile!", "expectType": "@EnhancedNullability com/intellij/openapi/vfs/VirtualFile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 45, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.intellij.plugin.powershell.lang.lsp.languagehost.EditorServicesLanguageHostStarter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 16, "startColumn": 1, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.intellij.plugin.powershell.lang.lsp.languagehost.terminal.PowerShellConsoleTerminalRunner"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 19, "startColumn": 1, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EditorFactory.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 5, "anchor": {"language": "java", "owner": "com.intellij.openapi.editor.EditorFactory", "kind": "method", "name": "getInstance", "descriptor": "()Lcom/intellij/openapi/editor/EditorFactory;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "EditorFactory.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 85, "anchor": {"language": "java", "owner": "com.intellij.psi.PsiFile", "kind": "method", "name": "getVirtualFile", "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "file.virtualFile"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PsiDocumentManager.getInstance(project)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 18, "anchor": {"language": "java", "owner": "com.intellij.psi.PsiDocumentManager", "kind": "method", "name": "getInstance", "descriptor": "(Lcom/intellij/openapi/project/Project;)Lcom/intellij/psi/PsiDocumentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "PsiDocumentManager.getInstance(project)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "file.virtualFile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 32, "anchor": {"language": "java", "owner": "com.intellij.psi.PsiFile", "kind": "method", "name": "getVirtualFile", "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "file.virtualFile"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "lspMain", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 12, "anchor": {"language": "java", "owner": "com.intellij.openapi.components.ComponentManager", "kind": "method", "name": "getComponent", "descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "lspMain"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PsiDocumentManager.getInstance(project)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 18, "anchor": {"language": "java", "owner": "com.intellij.psi.PsiDocumentManager", "kind": "method", "name": "getInstance", "descriptor": "(Lcom/intellij/openapi/project/Project;)Lcom/intellij/psi/PsiDocumentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "PsiDocumentManager.getInstance(project)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationManager.getApplication()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 7, "anchor": {"language": "java", "owner": "com.intellij.openapi.application.ApplicationManager", "kind": "method", "name": "getApplication", "descriptor": "()Lcom/intellij/openapi/application/Application;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "ApplicationManager.getApplication()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationManager.getApplication()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 81, "startColumn": 21, "anchor": {"language": "java", "owner": "com.intellij.openapi.application.ApplicationManager", "kind": "method", "name": "getApplication", "descriptor": "()Lcom/intellij/openapi/application/Application;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "ApplicationManager.getApplication()"}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain", "functionName": "getState", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 28, "anchor": {"language": "java", "owner": "com.intellij.openapi.components.PersistentStateComponent", "kind": "method", "name": "getState", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"]}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.editorClosed(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "fun editorClosed(editor: Editor) {\n      val project = editor.project ?: return\n      val file = PsiDocumentManager.getInstance(project).getPsiFile(editor.document)\n      if (file?.fileType !is PowerShellFileType) return\n      val server = findServer(file, project) ?: return\n      server.disconnectEditor(VfsUtil.toUri(file.virtualFile))\n      LOG.debug(\"Removed ${file.name} script from server: $server\")\n    }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.getServerWithConsoleProcess(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 58, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "fun getServerWithConsoleProcess(project: Project): LanguageServerEndpoint {\n      synchronized(psConsoleLanguageServer) {\n        var server = psConsoleLanguageServer[project]\n        if (server == null) {\n          server = LanguageServerEndpoint(PowerShellConsoleTerminalRunner(project), project)\n          psConsoleLanguageServer[project] = server\n        }\n        return server\n      }\n    }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain.Companion.editorOpened(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 80, "startColumn": 5, "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "fun editorOpened(editor: Editor) {\n      val lspMain = ApplicationManager.getApplication().getComponent(LSPInitMain::class.java)\n      if (!lspMain.myPowerShellExtensionInfo.isUseLanguageServer) return\n\n      val project = editor.project ?: return\n      val file = PsiDocumentManager.getInstance(project).getPsiFile(editor.document)\n      if (file == null || file.fileType !is PowerShellFileType && !isRemotePath(file.virtualFile?.path)) return\n      ApplicationManager.getApplication().executeOnPooledThread {\n        val server = getServer(file, project)\n        server.connectEditor(editor)\n        LOG.info(\"Registered ${file.virtualFile.path} script for server: $server\")\n      }\n    }"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/intellij/openapi/vfs/VirtualFile!", "expectType": "@EnhancedNullability com/intellij/openapi/vfs/VirtualFile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 45, "anchor": {"language": "java", "owner": "com.intellij.psi.PsiFile", "kind": "method", "name": "getVirtualFile", "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"], "content": "file.virtualFile"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.openapi.application.ApplicationManager",
+        "kind": "method",
+        "name": "getApplication",
+        "descriptor": "()Lcom/intellij/openapi/application/Application;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ApplicationManager.getApplication()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 81,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.openapi.application.ApplicationManager",
+            "kind": "method",
+            "name": "getApplication",
+            "descriptor": "()Lcom/intellij/openapi/application/Application;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "ApplicationManager.getApplication()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ApplicationManager.getApplication()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.openapi.application.ApplicationManager",
+            "kind": "method",
+            "name": "getApplication",
+            "descriptor": "()Lcom/intellij/openapi/application/Application;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "ApplicationManager.getApplication()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.openapi.components.ComponentManager",
+        "kind": "method",
+        "name": "getComponent",
+        "descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "lspMain",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 82,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.openapi.components.ComponentManager",
+            "kind": "method",
+            "name": "getComponent",
+            "descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "lspMain"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.openapi.components.PersistentStateComponent",
+        "kind": "method",
+        "name": "getState",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.intellij.plugin.powershell.lang.lsp.LSPInitMain",
+          "functionName": "getState",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 41,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.openapi.components.PersistentStateComponent",
+            "kind": "method",
+            "name": "getState",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.openapi.editor.EditorFactory",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "()Lcom/intellij/openapi/editor/EditorFactory;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "EditorFactory.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 119,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.openapi.editor.EditorFactory",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lcom/intellij/openapi/editor/EditorFactory;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "EditorFactory.getInstance()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.psi.PsiDocumentManager",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "(Lcom/intellij/openapi/project/Project;)Lcom/intellij/psi/PsiDocumentManager;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "PsiDocumentManager.getInstance(project)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 85,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.psi.PsiDocumentManager",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "(Lcom/intellij/openapi/project/Project;)Lcom/intellij/psi/PsiDocumentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "PsiDocumentManager.getInstance(project)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "PsiDocumentManager.getInstance(project)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 100,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.psi.PsiDocumentManager",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "(Lcom/intellij/openapi/project/Project;)Lcom/intellij/psi/PsiDocumentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "PsiDocumentManager.getInstance(project)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.psi.PsiFile",
+        "kind": "method",
+        "name": "getVirtualFile",
+        "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "file.virtualFile",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 90,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.psi.PsiFile",
+            "kind": "method",
+            "name": "getVirtualFile",
+            "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "file.virtualFile"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "file.virtualFile",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 113,
+          "startColumn": 85,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.psi.PsiFile",
+            "kind": "method",
+            "name": "getVirtualFile",
+            "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "file.virtualFile"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/intellij/openapi/vfs/VirtualFile!",
+          "expectType": "@EnhancedNullability com/intellij/openapi/vfs/VirtualFile",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 103,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.psi.PsiFile",
+            "kind": "method",
+            "name": "getVirtualFile",
+            "descriptor": "()Lcom/intellij/openapi/vfs/VirtualFile;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/com/intellij/plugin/powershell/lang/lsp/LSPInitMain.kt"
+          ],
+          "content": "file.virtualFile"
+        }
+      ]
+    }
+  ]
 }

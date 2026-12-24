@@ -1,17 +1,17 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:39:32.441715042+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0098-A01/parent/checkout/wear/wear-watchface-client/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:32:18.044383237+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0098-A01/parent/checkout/wear/wear-watchface-client/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
-      "classNumber": "19",
-      "fileNumber": "5",
-      "functionNumber": "81",
-      "lineNumber": "1396",
-      "propertyNumber": "46"
+      "classNumber": "8",
+      "fileNumber": "2",
+      "functionNumber": "20",
+      "lineNumber": "370",
+      "propertyNumber": "11"
     },
     "JavaStatistics": {
       "classNumber": "0",
@@ -20,148 +20,335 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 5,
-      "Uncertain Nullable Platform Caller": 77,
-      "Uncertain Nullable Platform Expression Usage": 2,
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 17,
+      "Uncertain Nullable Platform Expression Usage": 1,
       "Unused Import": 1,
       "Ignored Exception": 1,
-      "Implicit Single Expression Function": 17,
-      "Non-Null Assertion On Nullable Type": 1,
-      "Kotlin Inherit Java Nullability Inconsistency": 4,
-      "Non JVM Static Companion Function": 5
+      "Implicit Single Expression Function": 2,
+      "Kotlin Inherit Java Nullability Inconsistency": 2,
+      "Non JVM Static Companion Function": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 9,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 20
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"InteractiveWatchFaceClientImpl.updateComplicationData\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"WatchFaceControlClientImpl.getDefaultProviderPolicies\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 351, "startColumn": 63, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.text", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IPendingInteractiveWatchFace", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 52, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"WatchFaceControlClientImpl.getEditorServiceClient\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 342, "startColumn": 66, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SharedMemoryImage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 220, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationSlotBoundsType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IWatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 46, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iHeadlessWatchFace.asBinder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"InteractiveWatchFaceClientImpl.updateInstance\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IInteractiveWatchFace", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 49, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iHeadlessWatchFace.asBinder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 40, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IWatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 46, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "androidx.wear.watchface.data", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 198, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IEditorObserver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 44, "affectedFiles": ["/androidx/wear/watchface/client/EditorServiceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 325, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "WatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 20, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.supportedTypes", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IInteractiveWatchFace", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 47, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.value", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 306, "startColumn": 29, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IHeadlessWatchFace.Stub", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.value", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 57, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Intent(WatchFaceControlService.ACTION_WATCHFACE_CONTROL_SERVICE)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.value", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 29, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationSlotBoundsType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iInteractiveWatchFace.contentDescriptionLabels", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 368, "startColumn": 29, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"InteractiveWatchFaceClientImpl.bringAttentionToComplication\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 299, "startColumn": 69, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "serviceBinder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 324, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"InteractiveWatchFaceClientImpl.renderWatchFaceToBitmap\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"InteractiveWatchFaceClientImpl.performAmbientTick\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 335, "startColumn": 41, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "serviceBinder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "serviceBinder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"WatchFaceControlClientImpl.close\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 401, "startColumn": 28, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"InteractiveWatchFaceClientImpl.updateInstance\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 265, "startColumn": 89, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "serviceBinder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 335, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iInteractiveWatchFace.asBinder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IWatchFaceControlService.Stub", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 46, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iInteractiveWatchFace.asBinder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 361, "startColumn": 40, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 336, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 21, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "androidx.wear.watchface.data", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 21, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "WatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 20, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 366, "startColumn": 33, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"HeadlessWatchFaceClientImpl.renderWatchFaceToBitmap\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 185, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SharedMemoryImage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"HeadlessWatchFaceClientImpl.close\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 250, "startColumn": 28, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.value", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 254, "startColumn": 29, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.complicationBoundsType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 31, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"InteractiveWatchFaceClientImpl.close\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 295, "startColumn": 28, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 21, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IWatchFaceControlService.Stub", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 46, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"WatchFaceMetadataClientImpl.close\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 28, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"HeadlessWatchFaceClientImpl.renderComplicationToBitmap\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 18, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"InteractiveWatchFaceClientImpl.sendTouchEvent\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 309, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 39, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 21, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iHeadlessWatchFace.complicationState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"WatchFaceMetadataClientImpl.createHeadlessWatchFaceClient\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 35, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 360, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Intent(WatchFaceControlService.ACTION_WATCHFACE_CONTROL_SERVICE)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 21, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iInteractiveWatchFace.complicationDetails", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 290, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IHeadlessWatchFace", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 368, "startColumn": 59, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "wireFormat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 228, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 365, "startColumn": 33, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 49, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationSlotBoundsType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"InteractiveWatchFaceClientImpl.setSystemState\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 324, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"WatchFaceControlClientImpl.createHeadlessWatchFaceClient\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 249, "startColumn": 35, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IInteractiveWatchFace", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 153, "startColumn": 45, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SharedMemoryImage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 245, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Cannot infer argument for type parameter T", "expectType": "ERROR CLASS: Symbol not found for IWatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Cannot infer argument for type parameter T", "expectType": "ERROR CLASS: Symbol not found for IWatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: next", "propertyName": "i", "upperBound": "ERROR CLASS: Unresolved name: next", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 232, "startColumn": 26, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 333, "startColumn": 20, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 240, "startColumn": 66, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 202, "startColumn": 16, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 260, "startColumn": 16, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Intent(WatchFaceControlService.ACTION_WATCHFACE_CONTROL_SERVICE)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "Intent(WatchFaceControlService.ACTION_WATCHFACE_CONTROL_SERVICE)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl", "kind": "property", "name": "traceEvent"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "traceEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\n        \"WatchFaceMetadataClientImpl.createHeadlessWatchFaceClient\"\n    )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 35, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "TraceEvent(\n        \"WatchFaceMetadataClientImpl.createHeadlessWatchFaceClient\"\n    )"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TraceEvent(\"WatchFaceMetadataClientImpl.close\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 28, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "TraceEvent(\"WatchFaceMetadataClientImpl.close\")"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.supportedTypes", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "it.supportedTypes"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IEditorObserver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 44, "affectedFiles": ["/androidx/wear/watchface/client/EditorServiceClient.kt"], "content": "IEditorObserver"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "WatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 20, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "WatchFaceControlService"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "androidx.wear.watchface.data", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 198, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "androidx.wear.watchface.data"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IWatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 46, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "IWatchFaceControlService"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 25, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "ComplicationType"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl", "kind": "property", "name": "traceEvent"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "traceEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "wireFormat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 228, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl.getComplicationSlotMetadataMap", "kind": "property", "name": "wireFormat"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "wireFormat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 49, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "ComplicationType"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "IWatchFaceControlService.Stub", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 46, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "IWatchFaceControlService.Stub"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComplicationType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 39, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "ComplicationType"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "traceEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl", "kind": "property", "name": "traceEvent"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "traceEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.complicationBoundsType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 31, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "it.complicationBoundsType"}
     ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.HeadlessWatchFaceClientImpl.isConnectionAlive()", "layer": "MEMBER", "valueParamList": [], "startLine": 244, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.updateWatchFaceInstance(newInstanceId,userStyle)", "layer": "MEMBER", "valueParamList": ["newInstanceId", "userStyle"], "startLine": 265, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.WatchFaceControlClientImpl.close()", "layer": "MEMBER", "valueParamList": [], "startLine": 401, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.HeadlessWatchFaceClientImpl.toBundle()", "layer": "MEMBER", "valueParamList": [], "startLine": 246, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.sendTouchEvent(xPosition,yPosition,tapType)", "layer": "MEMBER", "valueParamList": ["xPosition", "yPosition", "tapType"], "startLine": 305, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.setWatchUiState(watchUiState)", "layer": "MEMBER", "valueParamList": ["watchUiState"], "startLine": 322, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl.close()", "layer": "MEMBER", "valueParamList": [], "startLine": 267, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.isConnectionAlive()", "layer": "MEMBER", "valueParamList": [], "startLine": 361, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.HeadlessWatchFaceClientImpl.close()", "layer": "MEMBER", "valueParamList": [], "startLine": 250, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/HeadlessWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.updateWatchFaceInstance(newInstanceId,userStyle)", "layer": "MEMBER", "valueParamList": ["newInstanceId", "userStyle"], "startLine": 271, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.WatchFaceControlClientImpl.getInteractiveWatchFaceClientInstance(instanceId)", "layer": "MEMBER", "valueParamList": ["instanceId"], "startLine": 238, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown func()", "layer": "MEMBER", "valueParamList": [], "startLine": 64, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/EditorServiceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.close()", "layer": "MEMBER", "valueParamList": [], "startLine": 295, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.performAmbientTick()", "layer": "MEMBER", "valueParamList": [], "startLine": 335, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.displayPressedAnimation(complicationSlotId)", "layer": "MEMBER", "valueParamList": ["complicationSlotId"], "startLine": 299, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown func()", "layer": "MEMBER", "valueParamList": [], "startLine": 311, "startColumn": 21, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.InteractiveWatchFaceClientImpl.updateComplicationData(slotIdToComplicationData)", "layer": "MEMBER", "valueParamList": ["slotIdToComplicationData"], "startLine": 228, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/InteractiveWatchFaceClient.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown func()", "layer": "MEMBER", "valueParamList": [], "startLine": 64, "startColumn": 13, "affectedFiles": ["/androidx/wear/watchface/client/EditorServiceClient.kt"], "content": "override fun getApiVersion() = IEditorObserver.API_VERSION"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl.close()", "layer": "MEMBER", "valueParamList": [], "startLine": 267, "startColumn": 5, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "override fun close() = TraceEvent(\"WatchFaceMetadataClientImpl.close\").use {\n        closed = true\n        if (headlessClientDelegate.isInitialized()) {\n            headlessClient.close()\n        }\n        context.unbindService(serviceConnection)\n    }"}
     ],
-    "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "androidx.wear.watchface.client.WatchFaceMetadataClient.ServiceNotBoundException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 105, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]}
-    ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 89, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 84, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl(unknown parameter name,unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name", "unknown parameter name"], "startLine": 74, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 86, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 91, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Cannot infer argument for type parameter T", "expectType": "ERROR CLASS: Symbol not found for IWatchFaceControlService", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "kotlinx.coroutines.CompletableDeferred", "kind": "method", "name": "await"}, "anchorRole": "return", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "deferredService.await()"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.wear.watchface.client.WatchFaceMetadataClient", "functionName": "onServiceConnected", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 49, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.wear.watchface.client.WatchFaceControlClient", "functionName": "onServiceConnected", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 84, "startColumn": 49, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.wear.watchface.client.WatchFaceControlClient", "functionName": "onServiceConnected", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 84, "startColumn": 70, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.wear.watchface.client.WatchFaceMetadataClient", "functionName": "onServiceConnected", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 70, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.wear.watchface.client.WatchFaceMetadataClient", "functionName": "onServiceConnected", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 49, "anchor": {"language": "java", "owner": "android.content.ServiceConnection", "kind": "method", "name": "onServiceConnected", "descriptor": "(Landroid/content/ComponentName;Landroid/os/IBinder;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.wear.watchface.client.WatchFaceMetadataClient", "functionName": "onServiceConnected", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 70, "anchor": {"language": "java", "owner": "android.content.ServiceConnection", "kind": "method", "name": "onServiceConnected", "descriptor": "(Landroid/content/ComponentName;Landroid/os/IBinder;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.wear.watchface.client.WatchFaceControlClient.Companion.createWatchFaceControlClient"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"]}
     ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 374, "startColumn": 34, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceControlClient.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 202, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "property", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "{\n            HeadlessWatchFaceClientImpl(it)\n        }", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: next", "propertyName": "i", "upperBound": "ERROR CLASS: Unresolved name: next", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 232, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl", "kind": "method", "name": "getComplicationSlotMetadataMap", "descriptor": "():Map<Int, ComplicationSlotMetadata>"}, "anchorRole": "property", "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "i", "propertyType": "local"}
+    ],
+    "Ignored Exception": [
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "androidx.wear.watchface.client.WatchFaceMetadataClient.ServiceNotBoundException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 105, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "throw ServiceNotBoundException()"}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 91, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "override fun onServiceDisconnected(name: ComponentName?) {\n                    // Note if onServiceConnected is called first completeExceptionally will do\n                    // nothing because the CompletableDeferred is already completed.\n                    traceEvent.close()\n                    deferredService.completeExceptionally(ServiceStartFailureException())\n                }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 86, "startColumn": 17, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "override fun onServiceConnected(name: ComponentName, binder: IBinder) {\n                    traceEvent.close()\n                    deferredService.complete(IWatchFaceControlService.Stub.asInterface(binder))\n                }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl(unknown parameter name,unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name", "unknown parameter name"], "startLine": 74, "startColumn": 9, "affectedFiles": ["/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"], "content": "/** @hide */\n        @RestrictTo(RestrictTo.Scope.LIBRARY_GROUP)\n        @Suppress(\"ShowingMemberInHiddenClass\") // Spurious warning about exposing the\n        // 'hidden' companion object, which _isn't_ hidden.\n        public suspend fun createWatchFaceMetadataClientImpl(\n            context: Context,\n            intent: Intent,\n            watchFaceName: ComponentName\n        ): WatchFaceMetadataClient {\n            val deferredService = CompletableDeferred<IWatchFaceControlService>()\n            val traceEvent = AsyncTraceEvent(\"WatchFaceMetadataClientImpl.bindService\")\n            val serviceConnection = object : ServiceConnection {\n                override fun onServiceConnected(name: ComponentName, binder: IBinder) {\n                    traceEvent.close()\n                    deferredService.complete(IWatchFaceControlService.Stub.asInterface(binder))\n                }\n\n                override fun onServiceDisconnected(name: ComponentName?) {\n                    // Note if onServiceConnected is called first completeExceptionally will do\n                    // nothing because the CompletableDeferred is already completed.\n                    traceEvent.close()\n                    deferredService.completeExceptionally(ServiceStartFailureException())\n                }\n            }\n            if (!context.bindService(\n                    intent,\n                    serviceConnection,\n                    Context.BIND_AUTO_CREATE or Context.BIND_IMPORTANT\n                )\n            ) {\n                traceEvent.close()\n                throw ServiceNotBoundException()\n            }\n            return WatchFaceMetadataClientImpl(\n                context,\n                deferredService.await(),\n                serviceConnection,\n                watchFaceName\n            )\n        }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.ServiceConnection",
+        "kind": "method",
+        "name": "onServiceConnected",
+        "descriptor": "(Landroid/content/ComponentName;Landroid/os/IBinder;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.wear.watchface.client.WatchFaceMetadataClient",
+          "functionName": "onServiceConnected",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 86,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ServiceConnection",
+            "kind": "method",
+            "name": "onServiceConnected",
+            "descriptor": "(Landroid/content/ComponentName;Landroid/os/IBinder;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.wear.watchface.client.WatchFaceMetadataClient",
+          "functionName": "onServiceConnected",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 86,
+          "startColumn": 70,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ServiceConnection",
+            "kind": "method",
+            "name": "onServiceConnected",
+            "descriptor": "(Landroid/content/ComponentName;Landroid/os/IBinder;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T",
+          "propertyName": "it",
+          "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 202,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "{\n            HeadlessWatchFaceClientImpl(it)\n        }",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl",
+        "kind": "property",
+        "name": "traceEvent"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "traceEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl",
+            "kind": "property",
+            "name": "traceEvent"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "traceEvent"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "traceEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl",
+            "kind": "property",
+            "name": "traceEvent"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "traceEvent"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "traceEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 104,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.wear.watchface.client.WatchFaceMetadataClient.Companion.createWatchFaceMetadataClientImpl",
+            "kind": "property",
+            "name": "traceEvent"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "traceEvent"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl.getComplicationSlotMetadataMap",
+        "kind": "property",
+        "name": "wireFormat"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "wireFormat",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 228,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl.getComplicationSlotMetadataMap",
+            "kind": "property",
+            "name": "wireFormat"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "wireFormat"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl",
+        "kind": "method",
+        "name": "getComplicationSlotMetadataMap",
+        "descriptor": "():Map<Int, ComplicationSlotMetadata>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: next",
+          "propertyName": "i",
+          "upperBound": "ERROR CLASS: Unresolved name: next",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 232,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.wear.watchface.client.WatchFaceMetadataClientImpl",
+            "kind": "method",
+            "name": "getComplicationSlotMetadataMap",
+            "descriptor": "():Map<Int, ComplicationSlotMetadata>"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "i",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlinx.coroutines.CompletableDeferred",
+        "kind": "method",
+        "name": "await"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Cannot infer argument for type parameter T",
+          "expectType": "ERROR CLASS: Symbol not found for IWatchFaceControlService",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlinx.coroutines.CompletableDeferred",
+            "kind": "method",
+            "name": "await"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/wear/watchface/client/WatchFaceMetadataClient.kt"
+          ],
+          "content": "deferredService.await()"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:57:12.572275985+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0033-A01/parent/checkout/core/core-telecom/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:47:55.673329984+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0033-A01/parent/checkout/core/core-telecom/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,44 +20,226 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 7,
-      "Uncertain Nullable Platform Expression Usage": 2,
+      "Uncertain Nullable Platform Caller": 8,
+      "Uncertain Nullable Platform Expression Usage": 3,
       "Unused Import": 1,
       "Non JVM Static Companion Function": 14
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 21
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "audioDeviceInfo.productName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 25, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]}
-    ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.toCallEndpointCompat(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 162, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.toCallEndpointsCompat(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 171, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasStreamingType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 238, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.isWiredHeadsetOrBtEndpoint(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 154, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasWiredHeadsetType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 229, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.isBluetoothAvailable(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 138, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasSpeakerType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 234, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.mapTypeToRoute(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 253, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.mapRouteToType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 242, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.getEndpointsFromAudioDeviceInfo(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 41, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.isEarpieceEndpoint(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 147, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.getSpeakerEndpoint(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 129, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasBluetoothType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 225, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.endpointTypeToString(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 264, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 36, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 36, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.ParcelUuid"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EndpointUtils::class.java.simpleName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 35, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getSimpleName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "EndpointUtils::class.java.simpleName"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "audioDeviceInfo.productName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 25, "anchor": {"language": "java", "owner": "android.media.AudioDeviceInfo", "kind": "method", "name": "getProductName", "descriptor": "()Ljava/lang/CharSequence;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "audioDeviceInfo.productName"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 33, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "R"}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasSpeakerType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 234, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun hasSpeakerType(bitMap: Int): Boolean {\n            return (bitMap.and(CallAudioState.ROUTE_SPEAKER)) == CallAudioState.ROUTE_SPEAKER\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.isWiredHeadsetOrBtEndpoint(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 154, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun isWiredHeadsetOrBtEndpoint(endpoint: CallEndpointCompat?): Boolean {\n            if (endpoint == null) {\n                return false\n            }\n            return endpoint.type == CallEndpointCompat.TYPE_BLUETOOTH ||\n                endpoint.type == CallEndpointCompat.TYPE_WIRED_HEADSET\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.mapTypeToRoute(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 253, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun mapTypeToRoute(route: Int): Int {\n            return when (route) {\n                CallEndpointCompat.TYPE_EARPIECE -> CallAudioState.ROUTE_EARPIECE\n                CallEndpointCompat.TYPE_BLUETOOTH -> CallAudioState.ROUTE_BLUETOOTH\n                CallEndpointCompat.TYPE_WIRED_HEADSET -> CallAudioState.ROUTE_WIRED_HEADSET\n                CallEndpointCompat.TYPE_SPEAKER -> CallAudioState.ROUTE_SPEAKER\n                CallEndpointCompat.TYPE_STREAMING -> CallAudioState.ROUTE_STREAMING\n                else -> CallAudioState.ROUTE_EARPIECE\n            }\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.mapRouteToType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 242, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun mapRouteToType(route: Int): @CallEndpointCompat.Companion.EndpointType Int {\n            return when (route) {\n                CallAudioState.ROUTE_EARPIECE -> CallEndpointCompat.TYPE_EARPIECE\n                CallAudioState.ROUTE_BLUETOOTH -> CallEndpointCompat.TYPE_BLUETOOTH\n                CallAudioState.ROUTE_WIRED_HEADSET -> CallEndpointCompat.TYPE_WIRED_HEADSET\n                CallAudioState.ROUTE_SPEAKER -> CallEndpointCompat.TYPE_SPEAKER\n                CallAudioState.ROUTE_STREAMING -> CallEndpointCompat.TYPE_STREAMING\n                else -> CallEndpointCompat.TYPE_UNKNOWN\n            }\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.getEndpointsFromAudioDeviceInfo(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 41, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "/** [AudioDeviceInfo]s to [CallEndpointCompat]s */\n        fun getEndpointsFromAudioDeviceInfo(\n            c: Context,\n            adiArr: List<AudioDeviceInfo>?\n        ): List<CallEndpointCompat> {\n            if (adiArr == null) {\n                return listOf()\n            }\n            val endpoints: MutableList<CallEndpointCompat> = mutableListOf()\n            val omittedDevices = StringBuilder(\"omitting devices =[\")\n            adiArr.toList().forEach { audioDeviceInfo ->\n                val endpoint = getEndpointFromAudioDeviceInfo(c, audioDeviceInfo)\n                if (endpoint.type != CallEndpointCompat.TYPE_UNKNOWN) {\n                    endpoints.add(endpoint)\n                } else {\n                    omittedDevices.append(\n                        \"(type=[${audioDeviceInfo.type}],\" +\n                            \" name=[${audioDeviceInfo.productName}]),\"\n                    )\n                }\n            }\n            omittedDevices.append(\"]\")\n            Log.i(TAG, omittedDevices.toString())\n            // Sort by endpoint type.  The first element has the highest priority!\n            endpoints.sort()\n            return endpoints\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.toCallEndpointCompat(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 162, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun toCallEndpointCompat(state: CallAudioState): CallEndpointCompat {\n            val type: Int = mapRouteToType(state.route)\n            return if (type == CallEndpointCompat.TYPE_BLUETOOTH && SDK_INT >= P) {\n                BluetoothApi28PlusImpl.getCallEndpointFromAudioState(state)\n            } else {\n                CallEndpointCompat(endpointTypeToString(type), type)\n            }\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasStreamingType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 238, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun hasStreamingType(bitMap: Int): Boolean {\n            return (bitMap.and(CallAudioState.ROUTE_STREAMING)) == CallAudioState.ROUTE_STREAMING\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.toCallEndpointsCompat(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 171, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun toCallEndpointsCompat(state: CallAudioState): List<CallEndpointCompat> {\n            val endpoints: ArrayList<CallEndpointCompat> = ArrayList()\n            val bitMask = state.supportedRouteMask\n            if (hasEarpieceType(bitMask)) {\n                endpoints.add(\n                    CallEndpointCompat(\n                        endpointTypeToString(CallEndpointCompat.TYPE_EARPIECE),\n                        CallEndpointCompat.TYPE_EARPIECE\n                    )\n                )\n            }\n            if (hasBluetoothType(bitMask)) {\n                if (SDK_INT >= P) {\n                    endpoints.addAll(BluetoothApi28PlusImpl.getBluetoothEndpoints(state))\n                } else {\n                    endpoints.add(\n                        CallEndpointCompat(\n                            endpointTypeToString(CallEndpointCompat.TYPE_BLUETOOTH),\n                            CallEndpointCompat.TYPE_BLUETOOTH\n                        )\n                    )\n                }\n            }\n            if (hasWiredHeadsetType(bitMask)) {\n                endpoints.add(\n                    CallEndpointCompat(\n                        endpointTypeToString(CallEndpointCompat.TYPE_WIRED_HEADSET),\n                        CallEndpointCompat.TYPE_WIRED_HEADSET\n                    )\n                )\n            }\n            if (hasSpeakerType(bitMask)) {\n                endpoints.add(\n                    CallEndpointCompat(\n                        endpointTypeToString(CallEndpointCompat.TYPE_SPEAKER),\n                        CallEndpointCompat.TYPE_SPEAKER\n                    )\n                )\n            }\n            if (hasStreamingType(bitMask)) {\n                endpoints.add(\n                    CallEndpointCompat(\n                        endpointTypeToString(CallEndpointCompat.TYPE_STREAMING),\n                        CallEndpointCompat.TYPE_STREAMING\n                    )\n                )\n            }\n            return endpoints\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasBluetoothType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 225, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun hasBluetoothType(bitMap: Int): Boolean {\n            return (bitMap.and(CallAudioState.ROUTE_BLUETOOTH)) == CallAudioState.ROUTE_BLUETOOTH\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.endpointTypeToString(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 264, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun endpointTypeToString(endpointType: Int): String {\n            return when (endpointType) {\n                CallEndpointCompat.TYPE_EARPIECE -> \"EARPIECE\"\n                CallEndpointCompat.TYPE_BLUETOOTH -> \"BLUETOOTH\"\n                CallEndpointCompat.TYPE_WIRED_HEADSET -> \"WIRED_HEADSET\"\n                CallEndpointCompat.TYPE_SPEAKER -> \"SPEAKER\"\n                CallEndpointCompat.TYPE_STREAMING -> \"EXTERNAL\"\n                else -> \"UNKNOWN ($endpointType)\"\n            }\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.isEarpieceEndpoint(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 147, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun isEarpieceEndpoint(endpoint: CallEndpointCompat?): Boolean {\n            if (endpoint == null) {\n                return false\n            }\n            return endpoint.type == CallEndpointCompat.TYPE_EARPIECE\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.getSpeakerEndpoint(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 129, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun getSpeakerEndpoint(endpoints: List<CallEndpointCompat>): CallEndpointCompat? {\n            for (e in endpoints) {\n                if (e.type == CallEndpointCompat.TYPE_SPEAKER) {\n                    return e\n                }\n            }\n            return null\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.isBluetoothAvailable(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 138, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun isBluetoothAvailable(endpoints: List<CallEndpointCompat>): Boolean {\n            for (e in endpoints) {\n                if (e.type == CallEndpointCompat.TYPE_BLUETOOTH) {\n                    return true\n                }\n            }\n            return false\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.core.telecom.internal.utils.EndpointUtils.Companion.hasWiredHeadsetType(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 229, "startColumn": 9, "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "fun hasWiredHeadsetType(bitMap: Int): Boolean {\n            return (bitMap.and(CallAudioState.ROUTE_WIRED_HEADSET)) ==\n                CallAudioState.ROUTE_WIRED_HEADSET\n        }"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 36, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothDevice", "kind": "method", "name": "getName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "btDevice.name"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/StringBuilder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 56, "startColumn": 21, "anchor": {"language": "java", "owner": "java.lang.StringBuilder", "kind": "method", "name": "append", "descriptor": "(Ljava/lang/String;)Ljava/lang/StringBuilder;"}, "anchorRole": "return", "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "{\n                    omittedDevices.append(\n                        \"(type=[${audioDeviceInfo.type}],\" +\n                            \" name=[${audioDeviceInfo.productName}]),\"\n                    )\n                }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 36, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothDevice", "kind": "method", "name": "getAddress", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/androidx/core/telecom/internal/utils/EndpointUtils.kt"], "content": "btDevice.address"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothDevice",
+        "kind": "method",
+        "name": "getAddress",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 311,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothDevice",
+            "kind": "method",
+            "name": "getAddress",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/core/telecom/internal/utils/EndpointUtils.kt"
+          ],
+          "content": "btDevice.address"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothDevice",
+        "kind": "method",
+        "name": "getName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 313,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothDevice",
+            "kind": "method",
+            "name": "getName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/core/telecom/internal/utils/EndpointUtils.kt"
+          ],
+          "content": "btDevice.name"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.media.AudioDeviceInfo",
+        "kind": "method",
+        "name": "getProductName",
+        "descriptor": "()Ljava/lang/CharSequence;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "audioDeviceInfo.productName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 101,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.media.AudioDeviceInfo",
+            "kind": "method",
+            "name": "getProductName",
+            "descriptor": "()Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/core/telecom/internal/utils/EndpointUtils.kt"
+          ],
+          "content": "audioDeviceInfo.productName"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getSimpleName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "EndpointUtils::class.java.simpleName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 39,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getSimpleName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/core/telecom/internal/utils/EndpointUtils.kt"
+          ],
+          "content": "EndpointUtils::class.java.simpleName"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.StringBuilder",
+        "kind": "method",
+        "name": "append",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/lang/StringBuilder!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 56,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.StringBuilder",
+            "kind": "method",
+            "name": "append",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/StringBuilder;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/core/telecom/internal/utils/EndpointUtils.kt"
+          ],
+          "content": "{\n                    omittedDevices.append(\n                        \"(type=[${audioDeviceInfo.type}],\" +\n                            \" name=[${audioDeviceInfo.productName}]),\"\n                    )\n                }"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:53:39.526091261+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0205-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:54:14.052870140+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0205-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,16 +21,213 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 6
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 4,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "dispatchOnTrigger", "parameterIndex": 0, "parameterName": "event", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 37, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "mKey", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 23, "startColumn": 23, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "EventTrigger", "parameterIndex": 2, "parameterName": "childKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 56, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "EventTrigger", "parameterIndex": 0, "parameterName": "parentKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "dispatchOnTrigger", "parameterIndex": 1, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 53, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "dispatchOnTrigger", "parameterIndex": 0, "parameterName": "event", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 31, "startColumn": 37, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "mKey", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 23, "startColumn": 23, "anchor": {"language": "java", "owner": "com.facebook.litho.EventTrigger", "kind": "field", "name": "mKey", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "dispatchOnTrigger", "parameterIndex": 0, "parameterName": "event", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 31, "startColumn": 37, "anchor": {"language": "java", "owner": "com.facebook.litho.EventTrigger", "kind": "method", "name": "dispatchOnTrigger", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "EventTrigger", "parameterIndex": 0, "parameterName": "parentKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.EventTrigger", "kind": "constructor", "name": "EventTrigger", "descriptor": "(Ljava/lang/String;ILjava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "dispatchOnTrigger", "parameterIndex": 1, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 53, "anchor": {"language": "java", "owner": "com.facebook.litho.EventTrigger", "kind": "method", "name": "dispatchOnTrigger", "descriptor": "(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "EventTrigger", "parameterIndex": 2, "parameterName": "childKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 56, "anchor": {"language": "java", "owner": "com.facebook.litho.EventTrigger", "kind": "constructor", "name": "EventTrigger", "descriptor": "(Ljava/lang/String;ILjava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.EventTrigger", "functionName": "dispatchOnTrigger", "parameterIndex": 0, "parameterName": "event", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 37, "anchor": {"language": "java", "owner": "com.facebook.litho.EventTrigger", "kind": "method", "name": "dispatchOnTrigger", "descriptor": "(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.EventTrigger",
+        "kind": "constructor",
+        "name": "EventTrigger",
+        "descriptor": "(Ljava/lang/String;ILjava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.EventTrigger",
+          "functionName": "EventTrigger",
+          "parameterIndex": 0,
+          "parameterName": "parentKey",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 25,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.EventTrigger",
+            "kind": "constructor",
+            "name": "EventTrigger",
+            "descriptor": "(Ljava/lang/String;ILjava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.EventTrigger",
+          "functionName": "EventTrigger",
+          "parameterIndex": 2,
+          "parameterName": "childKey",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 25,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.EventTrigger",
+            "kind": "constructor",
+            "name": "EventTrigger",
+            "descriptor": "(Ljava/lang/String;ILjava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.EventTrigger",
+        "kind": "field",
+        "name": "mKey",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.EventTrigger",
+          "functionName": "mKey",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 23,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.EventTrigger",
+            "kind": "field",
+            "name": "mKey",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.EventTrigger",
+        "kind": "method",
+        "name": "dispatchOnTrigger",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.EventTrigger",
+          "functionName": "dispatchOnTrigger",
+          "parameterIndex": 0,
+          "parameterName": "event",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 31,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.EventTrigger",
+            "kind": "method",
+            "name": "dispatchOnTrigger",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.EventTrigger",
+        "kind": "method",
+        "name": "dispatchOnTrigger",
+        "descriptor": "(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.EventTrigger",
+          "functionName": "dispatchOnTrigger",
+          "parameterIndex": 0,
+          "parameterName": "event",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.EventTrigger",
+            "kind": "method",
+            "name": "dispatchOnTrigger",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.EventTrigger",
+          "functionName": "dispatchOnTrigger",
+          "parameterIndex": 1,
+          "parameterName": "params",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.EventTrigger",
+            "kind": "method",
+            "name": "dispatchOnTrigger",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/EventTrigger.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:55:35.396858186+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0252-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:11:21.959947624+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0252-A02/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,105 +23,3042 @@
       "Platform Argument Passed To Non-Null Kotlin Parameter": 16,
       "Provide Immutable Collection": 1,
       "Missing Nullability Annotation On Java": 74
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 90,
+      "AnchorCount": 79,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "errorMapper", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 25, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "before", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServer", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServerFactory", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 35, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "post", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 317, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "staticFileConfig", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 36, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "disableRequestCache", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 223, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "getRouteOverviewEntries", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 413, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "delete", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 329, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "ws", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 380, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "post", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 280, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "start", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 19, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "contextPath", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 20, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "options", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 345, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathFinder", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 367, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "patch", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 288, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "routes", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 256, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServer", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 401, "startColumn": 5, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "event", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 245, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "head", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 296, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "eventManager", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 26, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "connect", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 341, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "options", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 308, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "after", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 362, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "delete", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 292, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathFinder", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 371, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "put", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "patch", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 325, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableCorsForAllOrigins", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "trace", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 300, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableDynamicGzip", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 193, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultContentType", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 20, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultContentType", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 205, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathWsHandlers", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 378, "startColumn": 33, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "contextPath", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultCharacterEncoding", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 211, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 263, "startColumn": 13, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "exception", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 34, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "after", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 358, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "port", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "routeOverviewEntries", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 45, "startColumn": 38, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableStaticFiles", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 144, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "create", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 72, "startColumn": 19, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "dontIgnoreTrailingSlashes", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 132, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "error", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 251, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "get", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 276, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "accessManager", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 235, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addHandler", "parameterIndex": 3, "parameterName": "roles", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 263, "startColumn": 124, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathMatcher", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 25, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "requestLogLevel", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "get", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 313, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "stop", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 119, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "trace", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 337, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addWebSocketHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 394, "startColumn": 13, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "start", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 87, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "logLevel", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 58, "startColumn": 22, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "contextPath", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 158, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "connect", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 304, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "log", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 27, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "ws", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 390, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableCorsForOrigin", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "exceptionMapper", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 29, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "accessManager", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 27, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableStaticFiles", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 148, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "ws", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 386, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "before", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 354, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultCharacterEncoding", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 60, "startColumn": 20, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableStandardRequestLogging", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 174, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "put", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 321, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "maxBodySizeForRequestCache", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 271, "startColumn": 13, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServer", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 28, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableRouteOverview", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 199, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "head", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 333, "startColumn": 12, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "post", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 280, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "post", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "contextPath", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "contextPath", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "connect", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 341, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "connect", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathWsHandlers", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 378, "startColumn": 33, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "pathWsHandlers", "descriptor": "Ljava/util/Map;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableCorsForOrigin", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableCorsForOrigin", "descriptor": "([Ljava/lang/String;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "put", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "put", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "delete", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 329, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "delete", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServer", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 401, "startColumn": 5, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "embeddedServer", "descriptor": "()Lio/javalin/embeddedserver/EmbeddedServer;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultCharacterEncoding", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 60, "startColumn": 20, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "defaultCharacterEncoding", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "event", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 245, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "event", "descriptor": "(Lio/javalin/event/EventType;Lio/javalin/event/EventListener;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "before", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 354, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "before", "descriptor": "(Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "eventManager", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 26, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "eventManager", "descriptor": "Lio/javalin/event/EventManager;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "contextPath", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 20, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "contextPath", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "options", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 308, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "options", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathMatcher", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 25, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "pathMatcher", "descriptor": "Lio/javalin/core/PathMatcher;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "contextPath", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 158, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "contextPath", "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "options", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 345, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "options", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "patch", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 288, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "patch", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "getRouteOverviewEntries", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 413, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "getRouteOverviewEntries", "descriptor": "()Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "staticFileConfig", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 36, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "staticFileConfig", "descriptor": "Ljava/util/List;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathFinder", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 367, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "pathFinder", "descriptor": "(Lio/javalin/Handler;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "trace", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 337, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "trace", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "post", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 317, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "post", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "connect", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 304, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "connect", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "requestLogLevel", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "requestLogLevel", "descriptor": "(Lio/javalin/LogLevel;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServerFactory", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 35, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "embeddedServerFactory", "descriptor": "Lio/javalin/embeddedserver/EmbeddedServerFactory;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableStaticFiles", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 144, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableStaticFiles", "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "ws", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 380, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "ws", "descriptor": "(Ljava/lang/String;Lio/javalin/embeddedserver/jetty/websocket/WebSocketConfig;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "put", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 321, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "put", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableRouteOverview", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 199, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableRouteOverview", "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "exceptionMapper", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 29, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "exceptionMapper", "descriptor": "Lio/javalin/core/ExceptionMapper;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "head", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 333, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "head", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "errorMapper", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 25, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "errorMapper", "descriptor": "Lio/javalin/core/ErrorMapper;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "log", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 27, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "log", "descriptor": "Lorg/slf4j/Logger;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableStandardRequestLogging", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 174, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableStandardRequestLogging", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "after", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 362, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "after", "descriptor": "(Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServer", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 28, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "embeddedServer", "descriptor": "Lio/javalin/embeddedserver/EmbeddedServer;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableDynamicGzip", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 193, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableDynamicGzip", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "start", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 87, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "start", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableStaticFiles", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 148, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableStaticFiles", "descriptor": "(Ljava/lang/String;Lio/javalin/embeddedserver/Location;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "get", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 276, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "ws", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 386, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "ws", "descriptor": "(Ljava/lang/String;Ljava/lang/Class;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "maxBodySizeForRequestCache", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "maxBodySizeForRequestCache", "descriptor": "(J)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 271, "startColumn": 13, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "addHandler", "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "stop", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 119, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "stop", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "head", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 296, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "head", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "error", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 251, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "error", "descriptor": "(ILio/javalin/ErrorHandler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "accessManager", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 27, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "accessManager", "descriptor": "Lio/javalin/security/AccessManager;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "ws", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 390, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "ws", "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "create", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 72, "startColumn": 19, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "create", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "routes", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 256, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "routes", "descriptor": "(Lio/javalin/ApiBuilder$EndpointGroup;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "logLevel", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 58, "startColumn": 22, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "logLevel", "descriptor": "Lio/javalin/LogLevel;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "dontIgnoreTrailingSlashes", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 132, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "dontIgnoreTrailingSlashes", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addWebSocketHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 394, "startColumn": 13, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "addWebSocketHandler", "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "embeddedServer", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "embeddedServer", "descriptor": "(Lio/javalin/embeddedserver/EmbeddedServerFactory;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "routeOverviewEntries", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 45, "startColumn": 38, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "routeOverviewEntries", "descriptor": "Ljava/util/List;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "start", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 19, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "start", "descriptor": "(I)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "before", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "before", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "port", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "port", "descriptor": "(I)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "after", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 358, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "after", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "accessManager", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 235, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "accessManager", "descriptor": "(Lio/javalin/security/AccessManager;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addHandler", "parameterIndex": 3, "parameterName": "roles", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 263, "startColumn": 124, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "addHandler", "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "disableRequestCache", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 223, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "disableRequestCache", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "get", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 313, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultContentType", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 205, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "defaultContentType", "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "exception", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 34, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "exception", "descriptor": "(Ljava/lang/Class;Lio/javalin/ExceptionHandler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "addHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 263, "startColumn": 13, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "addHandler", "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "trace", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 300, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "trace", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultCharacterEncoding", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 211, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "defaultCharacterEncoding", "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "defaultContentType", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 20, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "field", "name": "defaultContentType", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "delete", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 292, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "delete", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "patch", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 325, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "patch", "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "pathFinder", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 371, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "pathFinder", "descriptor": "(Lio/javalin/Handler;Lio/javalin/core/HandlerType;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "io.javalin.Javalin", "functionName": "enableCorsForAllOrigins", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 12, "anchor": {"language": "java", "owner": "io.javalin.Javalin", "kind": "method", "name": "enableCorsForAllOrigins", "descriptor": "()Lio/javalin/Javalin;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]}
     ],
     "Platform Argument Passed To Non-Null Kotlin Parameter": [
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "enableRouteOverview", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 53, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 71, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 58, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 32, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "findHandlerPath", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 368, "startColumn": 44, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "enableCors", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 45, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "create", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 20, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 40, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 59, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 36, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "findHandlerPath", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 372, "startColumn": 44, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 66, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 63, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 32, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 40, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "prefixContextPath", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 69, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"]}
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 59, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 32, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "EventType.SERVER_STOPPED"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 40, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "EventType.SERVER_STARTED"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 66, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 58, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 32, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "EventType.SERVER_STOPPING"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "enableCors", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 45, "anchor": {"language": "kotlin", "owner": "io.javalin.core.util.CorsUtil", "kind": "method", "name": "enableCors", "descriptor": "(Javalin, Array<String>):Javalin"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "enableRouteOverview", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 53, "anchor": {"language": "kotlin", "owner": "io.javalin.core.util", "kind": "method", "name": "enableRouteOverview", "descriptor": "(String, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 71, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "prefixContextPath", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 69, "anchor": {"language": "kotlin", "owner": "io.javalin.core.util.Util", "kind": "method", "name": "prefixContextPath", "descriptor": "(String, String):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "contextPath"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "create", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "io.javalin.embeddedserver.EmbeddedServerFactory", "kind": "method", "name": "create", "descriptor": "(JavalinServlet, List<StaticFileConfig>):EmbeddedServer"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "staticFileConfig"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 63, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "this"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 40, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "EventType.SERVER_START_FAILED"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "findHandlerPath", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 368, "startColumn": 44, "anchor": {"language": "kotlin", "owner": "io.javalin.core.PathMatcher", "kind": "method", "name": "findHandlerPath", "descriptor": "((HandlerEntry) -> Boolean):String?"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "he -> he.getHandler().equals(handler)"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "fireEvent", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 36, "anchor": {"language": "kotlin", "owner": "io.javalin.event.EventManager", "kind": "method", "name": "fireEvent", "descriptor": "(EventType, Javalin):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "EventType.SERVER_STARTING"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "findHandlerPath", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 372, "startColumn": 44, "anchor": {"language": "kotlin", "owner": "io.javalin.core.PathMatcher", "kind": "method", "name": "findHandlerPath", "descriptor": "((HandlerEntry) -> Boolean):String?"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/io/javalin/Javalin.java"], "content": "he -> he.getHandler().equals(handler) && he.getType() == handlerType"}
     ],
     "Provide Immutable Collection": [
-      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": false, "isProperty": false, "providerKtElementFqName": "io.javalin.event.EventManager.listenerMap", "useJavaClassFqName": "io.javalin.Javalin", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 247, "startColumn": 9, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java", "/src/main/java/io/javalin/event/EventManager.kt"]}
+      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": false, "isProperty": false, "providerKtElementFqName": "io.javalin.event.EventManager.listenerMap", "useJavaClassFqName": "io.javalin.Javalin", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 247, "startColumn": 9, "affectedFiles": ["/src/main/java/io/javalin/Javalin.java", "/src/main/java/io/javalin/event/EventManager.kt"], "content": "eventManager.getListenerMap()"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "accessManager",
+        "descriptor": "Lio/javalin/security/AccessManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "accessManager",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "accessManager",
+            "descriptor": "Lio/javalin/security/AccessManager;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "contextPath",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "contextPath",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 48,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "contextPath",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "defaultCharacterEncoding",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "defaultCharacterEncoding",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 60,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "defaultCharacterEncoding",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "defaultContentType",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "defaultContentType",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 59,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "defaultContentType",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "embeddedServerFactory",
+        "descriptor": "Lio/javalin/embeddedserver/EmbeddedServerFactory;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "embeddedServerFactory",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 52,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "embeddedServerFactory",
+            "descriptor": "Lio/javalin/embeddedserver/EmbeddedServerFactory;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "embeddedServer",
+        "descriptor": "Lio/javalin/embeddedserver/EmbeddedServer;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "embeddedServer",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 51,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "embeddedServer",
+            "descriptor": "Lio/javalin/embeddedserver/EmbeddedServer;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "errorMapper",
+        "descriptor": "Lio/javalin/core/ErrorMapper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "errorMapper",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 57,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "errorMapper",
+            "descriptor": "Lio/javalin/core/ErrorMapper;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "eventManager",
+        "descriptor": "Lio/javalin/event/EventManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "eventManager",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 63,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "eventManager",
+            "descriptor": "Lio/javalin/event/EventManager;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "exceptionMapper",
+        "descriptor": "Lio/javalin/core/ExceptionMapper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "exceptionMapper",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 56,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "exceptionMapper",
+            "descriptor": "Lio/javalin/core/ExceptionMapper;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "logLevel",
+        "descriptor": "Lio/javalin/LogLevel;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "logLevel",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 58,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "logLevel",
+            "descriptor": "Lio/javalin/LogLevel;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "log",
+        "descriptor": "Lorg/slf4j/Logger;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "log",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 43,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "log",
+            "descriptor": "Lorg/slf4j/Logger;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "pathMatcher",
+        "descriptor": "Lio/javalin/core/PathMatcher;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "pathMatcher",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "pathMatcher",
+            "descriptor": "Lio/javalin/core/PathMatcher;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "pathWsHandlers",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "pathWsHandlers",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 378,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "pathWsHandlers",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "routeOverviewEntries",
+        "descriptor": "Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "routeOverviewEntries",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 45,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "routeOverviewEntries",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "field",
+        "name": "staticFileConfig",
+        "descriptor": "Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "staticFileConfig",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 54,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "field",
+            "name": "staticFileConfig",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "accessManager",
+        "descriptor": "(Lio/javalin/security/AccessManager;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "accessManager",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 235,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "accessManager",
+            "descriptor": "(Lio/javalin/security/AccessManager;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "addHandler",
+        "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "addHandler",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 271,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "addHandler",
+            "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "addHandler",
+        "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "addHandler",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 263,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "addHandler",
+            "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "addHandler",
+          "parameterIndex": 3,
+          "parameterName": "roles",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 263,
+          "startColumn": 124,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "addHandler",
+            "descriptor": "(Lio/javalin/core/HandlerType;Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "addWebSocketHandler",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "addWebSocketHandler",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 394,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "addWebSocketHandler",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "after",
+        "descriptor": "(Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "after",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 362,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "after",
+            "descriptor": "(Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "after",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "after",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 358,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "after",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "before",
+        "descriptor": "(Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "before",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 354,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "before",
+            "descriptor": "(Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "before",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "before",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 350,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "before",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "connect",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "connect",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 304,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "connect",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "connect",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "connect",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 341,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "connect",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "contextPath",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "contextPath",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 154,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "contextPath",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "contextPath",
+        "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "contextPath",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 158,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "contextPath",
+            "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "create",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "create",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 72,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "create",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "defaultCharacterEncoding",
+        "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "defaultCharacterEncoding",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 211,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "defaultCharacterEncoding",
+            "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "defaultContentType",
+        "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "defaultContentType",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 205,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "defaultContentType",
+            "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "delete",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "delete",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 292,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "delete",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "delete",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "delete",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 329,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "delete",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "disableRequestCache",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "disableRequestCache",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 223,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "disableRequestCache",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "dontIgnoreTrailingSlashes",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "dontIgnoreTrailingSlashes",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 132,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "dontIgnoreTrailingSlashes",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "embeddedServer",
+        "descriptor": "()Lio/javalin/embeddedserver/EmbeddedServer;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "embeddedServer",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 401,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "embeddedServer",
+            "descriptor": "()Lio/javalin/embeddedserver/EmbeddedServer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "embeddedServer",
+        "descriptor": "(Lio/javalin/embeddedserver/EmbeddedServerFactory;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "embeddedServer",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 138,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "embeddedServer",
+            "descriptor": "(Lio/javalin/embeddedserver/EmbeddedServerFactory;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableCorsForAllOrigins",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableCorsForAllOrigins",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 189,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableCorsForAllOrigins",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableCorsForOrigin",
+        "descriptor": "([Ljava/lang/String;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableCorsForOrigin",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 184,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableCorsForOrigin",
+            "descriptor": "([Ljava/lang/String;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableDynamicGzip",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableDynamicGzip",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 193,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableDynamicGzip",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableRouteOverview",
+        "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableRouteOverview",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 199,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableRouteOverview",
+            "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableStandardRequestLogging",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableStandardRequestLogging",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 174,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableStandardRequestLogging",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableStaticFiles",
+        "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableStaticFiles",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 144,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableStaticFiles",
+            "descriptor": "(Ljava/lang/String;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "enableStaticFiles",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/embeddedserver/Location;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "enableStaticFiles",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 148,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "enableStaticFiles",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/embeddedserver/Location;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "error",
+        "descriptor": "(ILio/javalin/ErrorHandler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "error",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 251,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "error",
+            "descriptor": "(ILio/javalin/ErrorHandler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "event",
+        "descriptor": "(Lio/javalin/event/EventType;Lio/javalin/event/EventListener;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "event",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 245,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "event",
+            "descriptor": "(Lio/javalin/event/EventType;Lio/javalin/event/EventListener;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "exception",
+        "descriptor": "(Ljava/lang/Class;Lio/javalin/ExceptionHandler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "exception",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 240,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "exception",
+            "descriptor": "(Ljava/lang/Class;Lio/javalin/ExceptionHandler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "getRouteOverviewEntries",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "getRouteOverviewEntries",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 413,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "getRouteOverviewEntries",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "get",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 276,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "get",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 313,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "head",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "head",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 296,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "head",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "head",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "head",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 333,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "head",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "maxBodySizeForRequestCache",
+        "descriptor": "(J)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "maxBodySizeForRequestCache",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 217,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "maxBodySizeForRequestCache",
+            "descriptor": "(J)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "options",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "options",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 308,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "options",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "options",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "options",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 345,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "options",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "patch",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "patch",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 288,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "patch",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "patch",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "patch",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 325,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "patch",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "pathFinder",
+        "descriptor": "(Lio/javalin/Handler;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "pathFinder",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 367,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "pathFinder",
+            "descriptor": "(Lio/javalin/Handler;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "pathFinder",
+        "descriptor": "(Lio/javalin/Handler;Lio/javalin/core/HandlerType;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "pathFinder",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 371,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "pathFinder",
+            "descriptor": "(Lio/javalin/Handler;Lio/javalin/core/HandlerType;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "port",
+        "descriptor": "(I)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "port",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 168,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "port",
+            "descriptor": "(I)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "post",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "post",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 280,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "post",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "post",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "post",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 317,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "post",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "put",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "put",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 284,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "put",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "put",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 321,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "requestLogLevel",
+        "descriptor": "(Lio/javalin/LogLevel;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "requestLogLevel",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 178,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "requestLogLevel",
+            "descriptor": "(Lio/javalin/LogLevel;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "routes",
+        "descriptor": "(Lio/javalin/ApiBuilder$EndpointGroup;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "routes",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 256,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "routes",
+            "descriptor": "(Lio/javalin/ApiBuilder$EndpointGroup;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "start",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "start",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 87,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "start",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "start",
+        "descriptor": "(I)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "start",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 77,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "start",
+            "descriptor": "(I)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "stop",
+        "descriptor": "()Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "stop",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 119,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "stop",
+            "descriptor": "()Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "trace",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "trace",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 300,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "trace",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "trace",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "trace",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 337,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "trace",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/Handler;Ljava/util/List;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "ws",
+        "descriptor": "(Ljava/lang/String;Lio/javalin/embeddedserver/jetty/websocket/WebSocketConfig;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "ws",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 380,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "ws",
+            "descriptor": "(Ljava/lang/String;Lio/javalin/embeddedserver/jetty/websocket/WebSocketConfig;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "ws",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/Class;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "ws",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 386,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "ws",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Class;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.javalin.Javalin",
+        "kind": "method",
+        "name": "ws",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Lio/javalin/Javalin;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "io.javalin.Javalin",
+          "functionName": "ws",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 390,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "io.javalin.Javalin",
+            "kind": "method",
+            "name": "ws",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Lio/javalin/Javalin;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.javalin.core.PathMatcher",
+        "kind": "method",
+        "name": "findHandlerPath",
+        "descriptor": "((HandlerEntry) -> Boolean):String?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "findHandlerPath",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 368,
+          "startColumn": 44,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.core.PathMatcher",
+            "kind": "method",
+            "name": "findHandlerPath",
+            "descriptor": "((HandlerEntry) -> Boolean):String?"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "he -> he.getHandler().equals(handler)"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "findHandlerPath",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 372,
+          "startColumn": 44,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.core.PathMatcher",
+            "kind": "method",
+            "name": "findHandlerPath",
+            "descriptor": "((HandlerEntry) -> Boolean):String?"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "he -> he.getHandler().equals(handler) && he.getType() == handlerType"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.javalin.core.util.CorsUtil",
+        "kind": "method",
+        "name": "enableCors",
+        "descriptor": "(Javalin, Array<String>):Javalin"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "enableCors",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 186,
+          "startColumn": 45,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.core.util.CorsUtil",
+            "kind": "method",
+            "name": "enableCors",
+            "descriptor": "(Javalin, Array<String>):Javalin"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.javalin.core.util.Util",
+        "kind": "method",
+        "name": "prefixContextPath",
+        "descriptor": "(String, String):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "prefixContextPath",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 264,
+          "startColumn": 69,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.core.util.Util",
+            "kind": "method",
+            "name": "prefixContextPath",
+            "descriptor": "(String, String):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "contextPath"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.javalin.core.util",
+        "kind": "method",
+        "name": "enableRouteOverview",
+        "descriptor": "(String, Javalin):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "enableRouteOverview",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 201,
+          "startColumn": 53,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.core.util",
+            "kind": "method",
+            "name": "enableRouteOverview",
+            "descriptor": "(String, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.javalin.embeddedserver.EmbeddedServerFactory",
+        "kind": "method",
+        "name": "create",
+        "descriptor": "(JavalinServlet, List<StaticFileConfig>):EmbeddedServer"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "create",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.embeddedserver.EmbeddedServerFactory",
+            "kind": "method",
+            "name": "create",
+            "descriptor": "(JavalinServlet, List<StaticFileConfig>):EmbeddedServer"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "staticFileConfig"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.javalin.event.EventManager",
+        "kind": "method",
+        "name": "fireEvent",
+        "descriptor": "(EventType, Javalin):Unit"
+      },
+      "issueCount": 10,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 92,
+          "startColumn": 36,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "EventType.SERVER_STARTING"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 92,
+          "startColumn": 63,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 40,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "EventType.SERVER_STARTED"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 66,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 113,
+          "startColumn": 40,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "EventType.SERVER_START_FAILED"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 113,
+          "startColumn": 71,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 32,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "EventType.SERVER_STOPPING"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 59,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 128,
+          "startColumn": 32,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "EventType.SERVER_STOPPED"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "fireEvent",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 128,
+          "startColumn": 58,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.javalin.event.EventManager",
+            "kind": "method",
+            "name": "fireEvent",
+            "descriptor": "(EventType, Javalin):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/io/javalin/Javalin.java"
+          ],
+          "content": "this"
+        }
+      ]
+    }
+  ]
 }

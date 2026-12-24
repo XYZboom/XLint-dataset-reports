@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T19:38:42.328285745+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-bveh8u54/R0046-A01/fix/checkout/room/room-runtime/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:57:52.672167529+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0046-A01/fix/checkout/room/room-runtime/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,84 +22,539 @@
     "IssueStatistics": {
       "Complex Kotlin Function": 2,
       "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Expression Usage": 5,
       "Uncertain Nullable Platform Caller": 13,
-      "Uncertain Nullable Platform Expression Usage": 3,
       "Unused Import": 2,
       "Implicit Single Expression Function": 23,
       "Non-Null Assertion On Nullable Type": 4,
       "Use When Instead Of Cascade If": 1,
       "Optimized Tail Recursion": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 15,
+      "AnchorCount": 10,
+      "UnanchoredIssueCount": 38
     }
   },
   "Issues": {
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.openHelperFactory(factory)", "layer": "MEMBER", "valueParamList": ["factory"], "startLine": 914, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromAsset(databaseFilePath,callback)", "layer": "MEMBER", "valueParamList": ["databaseFilePath", "callback"], "startLine": 761, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setJournalMode(journalMode)", "layer": "MEMBER", "valueParamList": ["journalMode"], "startLine": 983, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromInputStream(inputStreamCallable,callback)", "layer": "MEMBER", "valueParamList": ["inputStreamCallable", "callback"], "startLine": 878, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.fallbackToDestructiveMigrationFrom(startVersions)", "layer": "MEMBER", "valueParamList": ["startVersions"], "startLine": 1134, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setQueryCallback(queryCallback,executor)", "layer": "MEMBER", "valueParamList": ["queryCallback", "executor"], "startLine": 1171, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addAutoMigrationSpec(autoMigrationSpec)", "layer": "MEMBER", "valueParamList": ["autoMigrationSpec"], "startLine": 955, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromInputStream(inputStreamCallable)", "layer": "MEMBER", "valueParamList": ["inputStreamCallable"], "startLine": 845, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addCallback(callback)", "layer": "MEMBER", "valueParamList": ["callback"], "startLine": 1161, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addMigrations(migrations)", "layer": "MEMBER", "valueParamList": ["migrations"], "startLine": 925, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromFile(databaseFile)", "layer": "MEMBER", "valueParamList": ["databaseFile"], "startLine": 791, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addTypeConverter(typeConverter)", "layer": "MEMBER", "valueParamList": ["typeConverter"], "startLine": 1193, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.fallbackToDestructiveMigrationOnDowngrade()", "layer": "MEMBER", "valueParamList": [], "startLine": 1121, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.enableMultiInstanceInvalidation()", "layer": "MEMBER", "valueParamList": [], "startLine": 1047, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setTransactionExecutor(executor)", "layer": "MEMBER", "valueParamList": ["executor"], "startLine": 1023, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setMultiInstanceInvalidationServiceIntent(invalidationServiceIntent)", "layer": "MEMBER", "valueParamList": ["invalidationServiceIntent"], "startLine": 1069, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromFile(databaseFile,callback)", "layer": "MEMBER", "valueParamList": ["databaseFile", "callback"], "startLine": 815, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setQueryExecutor(executor)", "layer": "MEMBER", "valueParamList": ["executor"], "startLine": 1001, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromAsset(databaseFilePath)", "layer": "MEMBER", "valueParamList": ["databaseFilePath"], "startLine": 737, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setAutoCloseTimeout(autoCloseTimeout,autoCloseTimeUnit)", "layer": "MEMBER", "valueParamList": ["autoCloseTimeout", "autoCloseTimeUnit"], "startLine": 1204, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.allowMainThreadQueries()", "layer": "MEMBER", "valueParamList": [], "startLine": 967, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.JournalMode.isLowRamDevice(activityManager)", "layer": "MEMBER", "valueParamList": ["activityManager"], "startLine": 683, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.fallbackToDestructiveMigration()", "layer": "MEMBER", "valueParamList": [], "startLine": 1094, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 1454, "startColumn": 36, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 1264, "startColumn": 33, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 950, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 949, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 1255, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for SupportSQLiteOpenHelper", "expectType": "T?", "smartCastedActualType": "T?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 322, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase", "kind": "method", "name": "unwrapOpenHelper", "descriptor": "(Class<T>, SupportSQLiteOpenHelper):T?"}, "anchorRole": "expression", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper as T"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/locks/ReentrantReadWriteLock.WriteLock!", "expectType": "java/util/concurrent/locks/Lock", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 419, "startColumn": 35, "anchor": {"language": "java", "owner": "java.util.concurrent.locks.ReentrantReadWriteLock", "kind": "method", "name": "writeLock", "descriptor": "()Ljava/util/concurrent/locks/ReentrantReadWriteLock$WriteLock;"}, "anchorRole": "return", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "readWriteLock.writeLock()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Any!>, kotlin/collections/Map<kotlin/String!, kotlin/Any!>?>", "expectType": "kotlin/collections/MutableMap<kotlin/String, kotlin/Any>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 52, "anchor": {"language": "java", "owner": "java.util.Collections", "kind": "method", "name": "synchronizedMap", "descriptor": "(Ljava/util/Map;)Ljava/util/Map;"}, "anchorRole": "return", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "Collections.synchronizedMap(mutableMapOf())"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/locks/ReentrantReadWriteLock.ReadLock!", "expectType": "java/util/concurrent/locks/Lock", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 16, "anchor": {"language": "java", "owner": "java.util.concurrent.locks.ReentrantReadWriteLock", "kind": "method", "name": "readLock", "descriptor": "()Ljava/util/concurrent/locks/ReentrantReadWriteLock$ReadLock;"}, "anchorRole": "return", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "readWriteLock.readLock()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/NavigableSet<kotlin/Int!>!", "expectType": "@EnhancedNullability kotlin/collections/MutableSet<@EnhancedNullability kotlin/Int>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 1440, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.TreeMap", "kind": "method", "name": "descendingKeySet", "descriptor": "()Ljava/util/NavigableSet;"}, "anchorRole": "return", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "{\n                    targetNodes.descendingKeySet()\n                }"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "database", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 531, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 488, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 473, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "database", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 535, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SupportSQLiteCompat.Api19Impl", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 685, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 638, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SupportSQLiteCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 685, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 559, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Looper.getMainLooper()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 432, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 490, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 576, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "database", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 533, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 503, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "database", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 531, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.internalBeginTransaction", "kind": "property", "name": "database"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "database"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 559, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 490, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 503, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Looper.getMainLooper()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 432, "startColumn": 17, "anchor": {"language": "java", "owner": "android.os.Looper", "kind": "method", "name": "getMainLooper", "descriptor": "()Landroid/os/Looper;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "Looper.getMainLooper()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "database", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 533, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.internalBeginTransaction", "kind": "property", "name": "database"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "database"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 576, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SupportSQLiteCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 685, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "SupportSQLiteCompat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 488, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 638, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SupportSQLiteCompat.Api19Impl", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 685, "startColumn": 17, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "SupportSQLiteCompat.Api19Impl"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "openHelper.writableDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 473, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "openHelper.writableDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "database", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 535, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.internalBeginTransaction", "kind": "property", "name": "database"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "database"}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromAsset(databaseFilePath)", "layer": "MEMBER", "valueParamList": ["databaseFilePath"], "startLine": 737, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Configures Room to create and open the database using a pre-packaged database located in\n         * the application 'assets/' folder.\n         *\n         * Room does not open the pre-packaged database, instead it copies it into the internal\n         * app database folder and then opens it. The pre-packaged database file must be located in\n         * the \"assets/\" folder of your application. For example, the path for a file located in\n         * \"assets/databases/products.db\" would be \"databases/products.db\".\n         *\n         * The pre-packaged database schema will be validated. It might be best to create your\n         * pre-packaged database schema utilizing the exported schema files generated when\n         * [Database.exportSchema] is enabled.\n         *\n         * This method is not supported for an in memory database [Builder].\n         *\n         * @param databaseFilePath The file path within the 'assets/' directory of where the\n         * database file is located.\n         *\n         * @return This builder instance.\n         */\n        open fun createFromAsset(databaseFilePath: String) = apply {\n            this.copyFromAssetPath = databaseFilePath\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setTransactionExecutor(executor)", "layer": "MEMBER", "valueParamList": ["executor"], "startLine": 1023, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets the [Executor] that will be used to execute all non-blocking asynchronous\n         * transaction queries and tasks, including `LiveData` invalidation, `Flowable`\n         * scheduling and `ListenableFuture` tasks.\n         *\n         * When both the transaction executor and query executor are unset, then a default\n         * `Executor` will be used. The default `Executor` allocates and shares threads\n         * amongst Architecture Components libraries. If the transaction executor is unset but a\n         * query executor was set using [setQueryExecutor], then the same `Executor` will be used\n         * for transactions.\n         *\n         * If the given `Executor` is shared then it should be unbounded to avoid the\n         * possibility of a deadlock. Room will not use more than one thread at a time from this\n         * executor since only one transaction at a time can be executed, other transactions will\n         * be queued on a first come, first serve order.\n         *\n         * The input `Executor` cannot run tasks on the UI thread.\n         *\n         * @return This builder instance.\n         */\n        open fun setTransactionExecutor(executor: Executor) = apply {\n            this.transactionExecutor = executor\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setQueryExecutor(executor)", "layer": "MEMBER", "valueParamList": ["executor"], "startLine": 1001, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets the [Executor] that will be used to execute all non-blocking asynchronous\n         * queries and tasks, including `LiveData` invalidation, `Flowable` scheduling\n         * and `ListenableFuture` tasks.\n         *\n         * When both the query executor and transaction executor are unset, then a default\n         * `Executor` will be used. The default `Executor` allocates and shares threads\n         * amongst Architecture Components libraries. If the query executor is unset but a\n         * transaction executor was set [setTransactionExecutor], then the same `Executor` will be\n         * used for queries.\n         *\n         * For best performance the given `Executor` should be bounded (max number of threads\n         * is limited).\n         *\n         * The input `Executor` cannot run tasks on the UI thread.\n         *\n         * @return This builder instance.\n         */\n        open fun setQueryExecutor(executor: Executor) = apply {\n            this.queryExecutor = executor\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setMultiInstanceInvalidationServiceIntent(invalidationServiceIntent)", "layer": "MEMBER", "valueParamList": ["invalidationServiceIntent"], "startLine": 1069, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets whether table invalidation in this instance of [RoomDatabase] should be\n         * broadcast and synchronized with other instances of the same [RoomDatabase],\n         * including those in a separate process. In order to enable multi-instance invalidation,\n         * this has to be turned on both ends and need to point to the same\n         * [MultiInstanceInvalidationService].\n         *\n         * This is not enabled by default.\n         *\n         * This does not work for in-memory databases. This does not work between database instances\n         * targeting different database files.\n         *\n         * @param invalidationServiceIntent Intent to bind to the\n         * [MultiInstanceInvalidationService].\n         * @return This builder instance.\n         */\n        @ExperimentalRoomApi\n        @Suppress(\"MissingGetterMatchingBuilder\")\n        open fun setMultiInstanceInvalidationServiceIntent(\n            invalidationServiceIntent: Intent\n        ) = apply {\n            this.multiInstanceInvalidationIntent =\n                if (name != null) invalidationServiceIntent else null\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addTypeConverter(typeConverter)", "layer": "MEMBER", "valueParamList": ["typeConverter"], "startLine": 1193, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Adds a type converter instance to this database.\n         *\n         * @param typeConverter The converter. It must be an instance of a class annotated with\n         * [ProvidedTypeConverter] otherwise Room will throw an exception.\n         * @return This builder instance.\n         */\n        open fun addTypeConverter(typeConverter: Any) = apply {\n            this.typeConverters.add(typeConverter)\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.fallbackToDestructiveMigrationOnDowngrade()", "layer": "MEMBER", "valueParamList": [], "startLine": 1121, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Allows Room to destructively recreate database tables if [Migration]s are not\n         * available when downgrading to old schema versions.\n         *\n         * For details, see [Builder.fallbackToDestructiveMigration].\n         *\n         * @return This builder instance.\n         */\n        open fun fallbackToDestructiveMigrationOnDowngrade() = apply {\n            this.requireMigration = true\n            this.allowDestructiveMigrationOnDowngrade = true\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromInputStream(inputStreamCallable)", "layer": "MEMBER", "valueParamList": ["inputStreamCallable"], "startLine": 845, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Configures Room to create and open the database using a pre-packaged database via an\n         * [InputStream].\n         *\n         * This is useful for processing compressed database files. Room does not open the\n         * pre-packaged database, instead it copies it into the internal app database folder, and\n         * then open it. The [InputStream] will be closed once Room is done consuming it.\n         *\n         * The pre-packaged database schema will be validated. It might be best to create your\n         * pre-packaged database schema utilizing the exported schema files generated when\n         * [Database.exportSchema] is enabled.\n         *\n         * The [Callback.onOpen] method can be used as an indicator\n         * that the pre-packaged database was successfully opened by Room and can be cleaned up.\n         *\n         * This method is not supported for an in memory database [Builder].\n         *\n         * @param inputStreamCallable A callable that returns an InputStream from which to copy\n         * the database. The callable will be invoked in a thread from\n         * the Executor set via [setQueryExecutor]. The\n         * callable is only invoked if Room needs to create and open the\n         * database from the pre-package database, usually the first time\n         * it is created or during a destructive migration.\n         *\n         * @return This builder instance.\n         */\n        @SuppressLint(\"BuilderSetStyle\") // To keep naming consistency.\n        open fun createFromInputStream(\n            inputStreamCallable: Callable<InputStream>\n        ) = apply {\n            this.copyFromInputStream = inputStreamCallable\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setAutoCloseTimeout(autoCloseTimeout,autoCloseTimeUnit)", "layer": "MEMBER", "valueParamList": ["autoCloseTimeout", "autoCloseTimeUnit"], "startLine": 1204, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Enables auto-closing for the database to free up unused resources. The underlying\n         * database will be closed after it's last use after the specified [autoCloseTimeout] has\n         * elapsed since its last usage. The database will be automatically\n         * re-opened the next time it is accessed.\n         *\n         * Auto-closing is not compatible with in-memory databases since the data will be lost\n         * when the database is auto-closed.\n         *\n         * Also, temp tables and temp triggers will be cleared each time the database is\n         * auto-closed. If you need to use them, please include them in your\n         * callback [RoomDatabase.Callback.onOpen].\n         *\n         * All configuration should happen in your [RoomDatabase.Callback.onOpen]\n         * callback so it is re-applied every time the database is re-opened. Note that the\n         * [RoomDatabase.Callback.onOpen] will be called every time the database is re-opened.\n         *\n         * The auto-closing database operation runs on the query executor.\n         *\n         * The database will not be re-opened if the RoomDatabase or the\n         * SupportSqliteOpenHelper is closed manually (by calling\n         * [RoomDatabase.close] or [SupportSQLiteOpenHelper.close]. If the\n         * database is closed manually, you must create a new database using\n         * [RoomDatabase.Builder.build].\n         *\n         * @param autoCloseTimeout the amount of time after the last usage before closing the\n         * database. Must greater or equal to zero.\n         * @param autoCloseTimeUnit the timeunit for autoCloseTimeout.\n         * @return This builder instance.\n         */\n        @ExperimentalRoomApi // When experimental is removed, add these parameters to\n        // DatabaseConfiguration\n        @Suppress(\"MissingGetterMatchingBuilder\")\n        open fun setAutoCloseTimeout(\n            @IntRange(from = 0) autoCloseTimeout: Long,\n            autoCloseTimeUnit: TimeUnit\n        ) = apply {\n            require(autoCloseTimeout >= 0) { \"autoCloseTimeout must be >= 0\" }\n            this.autoCloseTimeout = autoCloseTimeout\n            this.autoCloseTimeUnit = autoCloseTimeUnit\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addMigrations(migrations)", "layer": "MEMBER", "valueParamList": ["migrations"], "startLine": 925, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Adds a migration to the builder.\n         *\n         * Each Migration has a start and end versions and Room runs these migrations to bring the\n         * database to the latest version.\n         *\n         * If a migration item is missing between current version and the latest version, Room\n         * will clear the database and recreate so even if you have no changes between 2 versions,\n         * you should still provide a Migration object to the builder.\n         *\n         * A migration can handle more than 1 version (e.g. if you have a faster path to choose when\n         * going version 3 to 5 without going to version 4). If Room opens a database at version\n         * 3 and latest version is &gt;= 5, Room will use the migration object that can migrate from\n         * 3 to 5 instead of 3 to 4 and 4 to 5.\n         *\n         * @param migrations The migration object that can modify the database and to the necessary\n         * changes.\n         * @return This builder instance.\n         */\n        open fun addMigrations(vararg migrations: Migration) = apply {\n            if (migrationStartAndEndVersions == null) {\n                migrationStartAndEndVersions = HashSet()\n            }\n            for (migration in migrations) {\n                migrationStartAndEndVersions!!.add(migration.startVersion)\n                migrationStartAndEndVersions!!.add(migration.endVersion)\n            }\n            migrationContainer.addMigrations(*migrations)\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromFile(databaseFile,callback)", "layer": "MEMBER", "valueParamList": ["databaseFile", "callback"], "startLine": 815, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Configures Room to create and open the database using a pre-packaged database file.\n         *\n         * Room does not open the pre-packaged database, instead it copies it into the internal\n         * app database folder and then opens it. The given file must be accessible and the right\n         * permissions must be granted for Room to copy the file.\n         *\n         * The pre-packaged database schema will be validated. It might be best to create your\n         * pre-packaged database schema utilizing the exported schema files generated when\n         * [Database.exportSchema] is enabled.\n         *\n         * The [Callback.onOpen] method can be used as an indicator\n         * that the pre-packaged database was successfully opened by Room and can be cleaned up.\n         *\n         * This method is not supported for an in memory database [Builder].\n         *\n         * @param databaseFile The database file.\n         * @param callback The pre-packaged callback.\n         *\n         * @return This builder instance.\n         */\n        @SuppressLint(\"BuilderSetStyle\", \"StreamFiles\") // To keep naming consistency.\n        open fun createFromFile(\n            databaseFile: File,\n            callback: PrepackagedDatabaseCallback\n        ) = apply {\n            this.prepackagedDatabaseCallback = callback\n            this.copyFromFile = databaseFile\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addAutoMigrationSpec(autoMigrationSpec)", "layer": "MEMBER", "valueParamList": ["autoMigrationSpec"], "startLine": 955, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Adds an auto migration spec to the builder.\n         *\n         * @param autoMigrationSpec The auto migration object that is annotated with\n         * [AutoMigrationSpec] and is declared in an [AutoMigration] annotation.\n         * @return This builder instance.\n         */\n        @Suppress(\"MissingGetterMatchingBuilder\")\n        open fun addAutoMigrationSpec(autoMigrationSpec: AutoMigrationSpec) = apply {\n            this.autoMigrationSpecs.add(autoMigrationSpec)\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromAsset(databaseFilePath,callback)", "layer": "MEMBER", "valueParamList": ["databaseFilePath", "callback"], "startLine": 761, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Configures Room to create and open the database using a pre-packaged database located in\n         * the application 'assets/' folder.\n         *\n         * Room does not open the pre-packaged database, instead it copies it into the internal\n         * app database folder and then opens it. The pre-packaged database file must be located in\n         * the \"assets/\" folder of your application. For example, the path for a file located in\n         * \"assets/databases/products.db\" would be \"databases/products.db\".\n         *\n         * The pre-packaged database schema will be validated. It might be best to create your\n         * pre-packaged database schema utilizing the exported schema files generated when\n         * [Database.exportSchema] is enabled.\n         *\n         * This method is not supported for an in memory database [Builder].\n         *\n         * @param databaseFilePath The file path within the 'assets/' directory of where the\n         * database file is located.\n         * @param callback The pre-packaged callback.\n         *\n         * @return This builder instance.\n         */\n        @SuppressLint(\"BuilderSetStyle\") // To keep naming consistency.\n        open fun createFromAsset(\n            databaseFilePath: String,\n            callback: PrepackagedDatabaseCallback\n        ) = apply {\n            this.prepackagedDatabaseCallback = callback\n            this.copyFromAssetPath = databaseFilePath\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.openHelperFactory(factory)", "layer": "MEMBER", "valueParamList": ["factory"], "startLine": 914, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets the database factory. If not set, it defaults to\n         * [FrameworkSQLiteOpenHelperFactory].\n         *\n         * @param factory The factory to use to access the database.\n         * @return This builder instance.\n         */\n        open fun openHelperFactory(factory: SupportSQLiteOpenHelper.Factory?) = apply {\n            this.factory = factory\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromInputStream(inputStreamCallable,callback)", "layer": "MEMBER", "valueParamList": ["inputStreamCallable", "callback"], "startLine": 878, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Configures Room to create and open the database using a pre-packaged database via an\n         * [InputStream].\n         *\n         * This is useful for processing compressed database files. Room does not open the\n         * pre-packaged database, instead it copies it into the internal app database folder, and\n         * then open it. The [InputStream] will be closed once Room is done consuming it.\n         *\n         * The pre-packaged database schema will be validated. It might be best to create your\n         * pre-packaged database schema utilizing the exported schema files generated when\n         * [Database.exportSchema] is enabled.\n         *\n         * The [Callback.onOpen] method can be used as an indicator\n         * that the pre-packaged database was successfully opened by Room and can be cleaned up.\n         *\n         * This method is not supported for an in memory database [Builder].\n         *\n         * @param inputStreamCallable A callable that returns an InputStream from which to copy\n         * the database. The callable will be invoked in a thread from\n         * the Executor set via [setQueryExecutor]. The\n         * callable is only invoked if Room needs to create and open the\n         * database from the pre-package database, usually the first time\n         * it is created or during a destructive migration.\n         * @param callback The pre-packaged callback.\n         *\n         * @return This builder instance.\n         */\n        @SuppressLint(\"BuilderSetStyle\", \"LambdaLast\") // To keep naming consistency.\n        open fun createFromInputStream(\n            inputStreamCallable: Callable<InputStream>,\n            callback: PrepackagedDatabaseCallback\n        ) = apply {\n            this.prepackagedDatabaseCallback = callback\n            this.copyFromInputStream = inputStreamCallable\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.createFromFile(databaseFile)", "layer": "MEMBER", "valueParamList": ["databaseFile"], "startLine": 791, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Configures Room to create and open the database using a pre-packaged database file.\n         *\n         * Room does not open the pre-packaged database, instead it copies it into the internal\n         * app database folder and then opens it. The given file must be accessible and the right\n         * permissions must be granted for Room to copy the file.\n         *\n         * The pre-packaged database schema will be validated. It might be best to create your\n         * pre-packaged database schema utilizing the exported schema files generated when\n         * [Database.exportSchema] is enabled.\n         *\n         * The [Callback.onOpen] method can be used as an indicator\n         * that the pre-packaged database was successfully opened by Room and can be cleaned up.\n         *\n         * This method is not supported for an in memory database [Builder].\n         *\n         * @param databaseFile The database file.\n         *\n         * @return This builder instance.\n         */\n        open fun createFromFile(databaseFile: File) = apply {\n            this.copyFromFile = databaseFile\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.enableMultiInstanceInvalidation()", "layer": "MEMBER", "valueParamList": [], "startLine": 1047, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets whether table invalidation in this instance of [RoomDatabase] should be\n         * broadcast and synchronized with other instances of the same [RoomDatabase],\n         * including those in a separate process. In order to enable multi-instance invalidation,\n         * this has to be turned on both ends.\n         *\n         * This is not enabled by default.\n         *\n         * This does not work for in-memory databases. This does not work between database instances\n         * targeting different database files.\n         *\n         * @return This builder instance.\n         */\n        @Suppress(\"UnsafeOptInUsageError\")\n        open fun enableMultiInstanceInvalidation() = apply {\n            this.multiInstanceInvalidationIntent = if (name != null) {\n                Intent(context, MultiInstanceInvalidationService::class.java)\n            } else {\n                null\n            }\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.fallbackToDestructiveMigration()", "layer": "MEMBER", "valueParamList": [], "startLine": 1094, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Allows Room to destructively recreate database tables if [Migration]s that would\n         * migrate old database schemas to the latest schema version are not found.\n         *\n         * When the database version on the device does not match the latest schema version, Room\n         * runs necessary [Migration]s on the database.\n         *\n         * If it cannot find the set of [Migration]s that will bring the database to the\n         * current version, it will throw an [IllegalStateException].\n         *\n         * You can call this method to change this behavior to re-create the database instead of\n         * crashing.\n         *\n         * If the database was create from an asset or a file then Room will try to use the same\n         * file to re-create the database, otherwise this will delete all of the data in the\n         * database tables managed by Room.\n         *\n         * To let Room fallback to destructive migration only during a schema downgrade then use\n         * [fallbackToDestructiveMigrationOnDowngrade].\n         *\n         * @return This builder instance.\n         */\n        open fun fallbackToDestructiveMigration() = apply {\n            this.requireMigration = false\n            this.allowDestructiveMigrationOnDowngrade = true\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.allowMainThreadQueries()", "layer": "MEMBER", "valueParamList": [], "startLine": 967, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Disables the main thread query check for Room.\n         *\n         * Room ensures that Database is never accessed on the main thread because it may lock the\n         * main thread and trigger an ANR. If you need to access the database from the main thread,\n         * you should always use async alternatives or manually move the call to a background\n         * thread.\n         *\n         * You may want to turn this check off for testing.\n         *\n         * @return This builder instance.\n         */\n        open fun allowMainThreadQueries() = apply {\n            this.allowMainThreadQueries = true\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.JournalMode.isLowRamDevice(activityManager)", "layer": "MEMBER", "valueParamList": ["activityManager"], "startLine": 683, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "private fun isLowRamDevice(activityManager: ActivityManager) =\n            if (Build.VERSION.SDK_INT >= 19) {\n                SupportSQLiteCompat.Api19Impl.isLowRamDevice(activityManager)\n            } else {\n                false\n            }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.addCallback(callback)", "layer": "MEMBER", "valueParamList": ["callback"], "startLine": 1161, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Adds a [Callback] to this database.\n         *\n         * @param callback The callback.\n         * @return This builder instance.\n         */\n        open fun addCallback(callback: Callback) = apply {\n            this.callbacks.add(callback)\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setJournalMode(journalMode)", "layer": "MEMBER", "valueParamList": ["journalMode"], "startLine": 983, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets the journal mode for this database.\n         *\n         * This value is ignored if the builder is initialized with\n         * [Room.inMemoryDatabaseBuilder].\n         *\n         * The journal mode should be consistent across multiple instances of\n         * [RoomDatabase] for a single SQLite database file.\n         *\n         * The default value is [JournalMode.AUTOMATIC].\n         *\n         * @param journalMode The journal mode.\n         * @return This builder instance.\n         */\n        open fun setJournalMode(journalMode: JournalMode) = apply {\n            this.journalMode = journalMode\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.fallbackToDestructiveMigrationFrom(startVersions)", "layer": "MEMBER", "valueParamList": ["startVersions"], "startLine": 1134, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Informs Room that it is allowed to destructively recreate database tables from specific\n         * starting schema versions.\n         *\n         * This functionality is the same as that provided by\n         * [fallbackToDestructiveMigration], except that this method allows the\n         * specification of a set of schema versions for which destructive recreation is allowed.\n         *\n         * Using this method is preferable to [fallbackToDestructiveMigration] if you want\n         * to allow destructive migrations from some schema versions while still taking advantage\n         * of exceptions being thrown due to unintentionally missing migrations.\n         *\n         * Note: No versions passed to this method may also exist as either starting or ending\n         * versions in the [Migration]s provided to [addMigrations]. If a\n         * version passed to this method is found as a starting or ending version in a Migration, an\n         * exception will be thrown.\n         *\n         * @param startVersions The set of schema versions from which Room should use a destructive\n         * migration.\n         * @return This builder instance.\n         */\n        open fun fallbackToDestructiveMigrationFrom(vararg startVersions: Int) = apply {\n            for (startVersion in startVersions) {\n                this.migrationsNotRequiredFrom.add(startVersion)\n            }\n        }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.setQueryCallback(queryCallback,executor)", "layer": "MEMBER", "valueParamList": ["queryCallback", "executor"], "startLine": 1171, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "/**\n         * Sets a [QueryCallback] to be invoked when queries are executed.\n         *\n         * The callback is invoked whenever a query is executed, note that adding this callback\n         * has a small cost and should be avoided in production builds unless needed.\n         *\n         * A use case for providing a callback is to allow logging executed queries. When the\n         * callback implementation logs then it is recommended to use an immediate executor.\n         *\n         * @param queryCallback The query callback.\n         * @param executor The executor on which the query callback will be invoked.\n         * @return This builder instance.\n         */\n        @Suppress(\"MissingGetterMatchingBuilder\")\n        open fun setQueryCallback(\n            queryCallback: QueryCallback,\n            executor: Executor\n        ) = apply {\n            this.queryCallback = queryCallback\n            this.queryCallbackExecutor = executor\n        }"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 1454, "startColumn": 36, "anchor": {"language": "java", "owner": "java.util.TreeMap", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "base", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "targetNodes[targetVersion]!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 1264, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.Builder", "kind": "property", "name": "migrationStartAndEndVersions", "descriptor": "MutableSet<Int>?"}, "anchorRole": "base", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "migrationStartAndEndVersions!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 950, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.Builder", "kind": "property", "name": "migrationStartAndEndVersions", "descriptor": "MutableSet<Int>?"}, "anchorRole": "base", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "migrationStartAndEndVersions!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 949, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.Builder", "kind": "property", "name": "migrationStartAndEndVersions", "descriptor": "MutableSet<Int>?"}, "anchorRole": "base", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "migrationStartAndEndVersions!!"}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 14, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.init(configuration)", "layer": "MEMBER", "valueParamList": ["configuration"], "startLine": 176, "startColumn": 5, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 17, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.room.RoomDatabase.Builder.build()", "layer": "MEMBER", "valueParamList": [], "startLine": 1246, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for SupportSQLiteOpenHelper", "expectType": "T?", "smartCastedActualType": "T?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 322, "startColumn": 20, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/locks/ReentrantReadWriteLock.ReadLock!", "expectType": "java/util/concurrent/locks/Lock", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 16, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/locks/ReentrantReadWriteLock.WriteLock!", "expectType": "java/util/concurrent/locks/Lock", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 419, "startColumn": 35, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Int", "propertyName": "targetVersion", "upperBound": "kotlin/Int?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 1445, "startColumn": 22, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.MigrationContainer", "kind": "method", "name": "findUpMigrationPath", "descriptor": "(MutableList<Migration>, Boolean, Int, Int):List<Migration>?"}, "anchorRole": "property", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "targetVersion", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: writableDatabase", "propertyName": "database", "upperBound": "ERROR CLASS: Unresolved name: writableDatabase", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 528, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "androidx.room.RoomDatabase.internalBeginTransaction", "kind": "property", "name": "database"}, "anchorRole": "property", "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "val database = openHelper.writableDatabase", "propertyType": "local"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.locks.ReentrantReadWriteLock"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 51, "startColumn": 1, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.BitSet"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 44, "startColumn": 1, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Int", "propertyName": "targetVersion", "upperBound": "kotlin/Int?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 1445, "startColumn": 22, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: writableDatabase", "propertyName": "database", "upperBound": "ERROR CLASS: Unresolved name: writableDatabase", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 528, "startColumn": 9, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "propertyType": "local"}
-    ],
     "Optimized Tail Recursion": [
       {"issueName": "Optimized Tail Recursion", "severity": "suggestion", "confidenceLevel": "HIGH", "functionSignature": "androidx.room.RoomDatabase.unwrapOpenHelper(clazz,openHelper)", "layer": "MEMBER", "valueParamList": ["clazz", "openHelper"], "startLine": 311, "startColumn": 5, "affectedFiles": ["/androidx/room/RoomDatabase.kt"]}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 1255, "startColumn": 13, "affectedFiles": ["/androidx/room/RoomDatabase.kt"], "content": "if (queryExecutor == null && transactionExecutor == null) {\n                transactionExecutor = ArchTaskExecutor.getIOThreadExecutor()\n                queryExecutor = transactionExecutor\n            } else if (queryExecutor != null && transactionExecutor == null) {\n                transactionExecutor = queryExecutor\n            } else if (queryExecutor == null) {\n                queryExecutor = transactionExecutor\n            }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Looper",
+        "kind": "method",
+        "name": "getMainLooper",
+        "descriptor": "()Landroid/os/Looper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Looper.getMainLooper()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 432,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Looper",
+            "kind": "method",
+            "name": "getMainLooper",
+            "descriptor": "()Landroid/os/Looper;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "Looper.getMainLooper()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.Collections",
+        "kind": "method",
+        "name": "synchronizedMap",
+        "descriptor": "(Ljava/util/Map;)Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Any!>, kotlin/collections/Map<kotlin/String!, kotlin/Any!>?>",
+          "expectType": "kotlin/collections/MutableMap<kotlin/String, kotlin/Any>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 160,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Collections",
+            "kind": "method",
+            "name": "synchronizedMap",
+            "descriptor": "(Ljava/util/Map;)Ljava/util/Map;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "Collections.synchronizedMap(mutableMapOf())"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.TreeMap",
+        "kind": "method",
+        "name": "descendingKeySet",
+        "descriptor": "()Ljava/util/NavigableSet;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/NavigableSet<kotlin/Int!>!",
+          "expectType": "@EnhancedNullability kotlin/collections/MutableSet<@EnhancedNullability kotlin/Int>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 1440,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.TreeMap",
+            "kind": "method",
+            "name": "descendingKeySet",
+            "descriptor": "()Ljava/util/NavigableSet;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "{\n                    targetNodes.descendingKeySet()\n                }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.TreeMap",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 1454,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.TreeMap",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "targetNodes[targetVersion]!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.locks.ReentrantReadWriteLock",
+        "kind": "method",
+        "name": "readLock",
+        "descriptor": "()Ljava/util/concurrent/locks/ReentrantReadWriteLock$ReadLock;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/concurrent/locks/ReentrantReadWriteLock.ReadLock!",
+          "expectType": "java/util/concurrent/locks/Lock",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 142,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.locks.ReentrantReadWriteLock",
+            "kind": "method",
+            "name": "readLock",
+            "descriptor": "()Ljava/util/concurrent/locks/ReentrantReadWriteLock$ReadLock;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "readWriteLock.readLock()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.locks.ReentrantReadWriteLock",
+        "kind": "method",
+        "name": "writeLock",
+        "descriptor": "()Ljava/util/concurrent/locks/ReentrantReadWriteLock$WriteLock;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/concurrent/locks/ReentrantReadWriteLock.WriteLock!",
+          "expectType": "java/util/concurrent/locks/Lock",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 419,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.locks.ReentrantReadWriteLock",
+            "kind": "method",
+            "name": "writeLock",
+            "descriptor": "()Ljava/util/concurrent/locks/ReentrantReadWriteLock$WriteLock;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "readWriteLock.writeLock()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.room.RoomDatabase.Builder",
+        "kind": "property",
+        "name": "migrationStartAndEndVersions",
+        "descriptor": "MutableSet<Int>?"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 949,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.Builder",
+            "kind": "property",
+            "name": "migrationStartAndEndVersions",
+            "descriptor": "MutableSet<Int>?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "migrationStartAndEndVersions!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 950,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.Builder",
+            "kind": "property",
+            "name": "migrationStartAndEndVersions",
+            "descriptor": "MutableSet<Int>?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "migrationStartAndEndVersions!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 1264,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.Builder",
+            "kind": "property",
+            "name": "migrationStartAndEndVersions",
+            "descriptor": "MutableSet<Int>?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "migrationStartAndEndVersions!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.room.RoomDatabase.MigrationContainer",
+        "kind": "method",
+        "name": "findUpMigrationPath",
+        "descriptor": "(MutableList<Migration>, Boolean, Int, Int):List<Migration>?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/Int",
+          "propertyName": "targetVersion",
+          "upperBound": "kotlin/Int?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 1445,
+          "startColumn": 22,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.MigrationContainer",
+            "kind": "method",
+            "name": "findUpMigrationPath",
+            "descriptor": "(MutableList<Migration>, Boolean, Int, Int):List<Migration>?"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "targetVersion",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.room.RoomDatabase.internalBeginTransaction",
+        "kind": "property",
+        "name": "database"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "database",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 531,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.internalBeginTransaction",
+            "kind": "property",
+            "name": "database"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "database"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "database",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 533,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.internalBeginTransaction",
+            "kind": "property",
+            "name": "database"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "database"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "database",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 535,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.internalBeginTransaction",
+            "kind": "property",
+            "name": "database"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "database"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: writableDatabase",
+          "propertyName": "database",
+          "upperBound": "ERROR CLASS: Unresolved name: writableDatabase",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 528,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase.internalBeginTransaction",
+            "kind": "property",
+            "name": "database"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "val database = openHelper.writableDatabase",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.room.RoomDatabase",
+        "kind": "method",
+        "name": "unwrapOpenHelper",
+        "descriptor": "(Class<T>, SupportSQLiteOpenHelper):T?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Symbol not found for SupportSQLiteOpenHelper",
+          "expectType": "T?",
+          "smartCastedActualType": "T?",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 322,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.room.RoomDatabase",
+            "kind": "method",
+            "name": "unwrapOpenHelper",
+            "descriptor": "(Class<T>, SupportSQLiteOpenHelper):T?"
+          },
+          "anchorRole": "expression",
+          "affectedFiles": [
+            "/androidx/room/RoomDatabase.kt"
+          ],
+          "content": "openHelper as T"
+        }
+      ]
+    }
+  ]
 }

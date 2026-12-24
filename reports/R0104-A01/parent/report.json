@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:14:45.133175672+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0104-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:35:11.301328385+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0104-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,170 +20,397 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 130,
       "Uncertain Nullable Platform Expression Usage": 2,
+      "Uncertain Nullable Platform Caller": 2,
       "Unused Import": 4,
       "Use When Instead Of Cascade If": 1,
       "Nullable Passed To Platform Parameter": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 6
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 11,
+      "AnchorCount": 8,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 131, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 168, "startColumn": 84, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 153, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 131, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 52, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 154, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 212, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 154, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 39, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 131, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 131, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 225, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 39, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 225, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 112, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 96, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 44, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 44, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 130, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 221, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 219, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 52, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 62, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 153, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 116, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 130, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 212, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 221, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 116, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 168, "startColumn": 84, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 62, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(context.applicationContext as HasAndroidInjector).androidInjector()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 213, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AppWidgetManager.getInstance(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 251, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 213, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 232, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 251, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 219, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 112, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 96, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
-    ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.HandlerThread"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Handler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.ComponentName"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["info.nightscout.androidaps.interfaces.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 24, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/os/Looper!", "expectType": "@EnhancedNullability android/os/Looper", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 57, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "dagger/android/HasAndroidInjector", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 10, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Handler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["info.nightscout.androidaps.interfaces.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 24, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.HandlerThread"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onUpdate", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onEnabled", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 72, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onUpdate", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 45, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onDisabled", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 29, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onUpdate", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 81, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 60, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onUpdate", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 81, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onUpdate", "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onUpdate", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 27, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onUpdate", "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onDisabled", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 29, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onDisabled", "descriptor": "(Landroid/content/Context;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onReceive", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 60, "startColumn": 28, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onReceive", "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onUpdate", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 45, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onUpdate", "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.widget.Widget", "functionName": "onEnabled", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 72, "startColumn": 28, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onEnabled", "descriptor": "(Landroid/content/Context;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "dagger/android/HasAndroidInjector", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 10, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getApplicationContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"], "content": "context.applicationContext"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/os/Looper!", "expectType": "@EnhancedNullability @R|org/jspecify/annotations/NonNull|()  android/os/Looper", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 57, "startColumn": 35, "anchor": {"language": "java", "owner": "android.os.HandlerThread", "kind": "method", "name": "getLooper", "descriptor": "()Landroid/os/Looper;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"], "content": "HandlerThread(this::class.simpleName + \"Handler\").also { it.start() }.looper"}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-31/android.jar!/android/appwidget/AppWidgetProvider.class", "calledFunctionName": "onReceive", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 34, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/4185df7856bc82be0ecbd95c25ad8f6fb6e7a6c7b61711cd097fe6eecb6ee824/android.jar!/android/appwidget/AppWidgetProvider.class", "calledFunctionName": "onReceive", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 34, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetProvider", "kind": "method", "name": "onReceive", "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"], "content": "onReceive(context, intent)"}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 210, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 210, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"], "content": "if (it is ProfileSealed.EPS) {\n                    if (it.value.originalPercentage != 100 || it.value.originalTimeshift != 0L || it.value.originalDuration != 0L)\n                        rh.gc(R.color.widget_ribbonWarning)\n                    else rh.gc(R.color.widget_ribbonTextDefault)\n                } else if (it is ProfileSealed.PS) {\n                    rh.gc(R.color.widget_ribbonTextDefault)\n                } else {\n                    rh.gc(R.color.widget_ribbonTextDefault)\n                }"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(context.applicationContext as HasAndroidInjector).androidInjector()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 9, "anchor": {"language": "java", "owner": "dagger.android.HasAndroidInjector", "kind": "method", "name": "androidInjector", "descriptor": "()Ldagger/android/AndroidInjector;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"], "content": "(context.applicationContext as HasAndroidInjector).androidInjector()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AppWidgetManager.getInstance(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 59, "anchor": {"language": "java", "owner": "android.appwidget.AppWidgetManager", "kind": "method", "name": "getInstance", "descriptor": "(Landroid/content/Context;)Landroid/appwidget/AppWidgetManager;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/widget/Widget.kt"], "content": "AppWidgetManager.getInstance(context)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.appwidget.AppWidgetManager",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "(Landroid/content/Context;)Landroid/appwidget/AppWidgetManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "AppWidgetManager.getInstance(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 259,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetManager",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "(Landroid/content/Context;)Landroid/appwidget/AppWidgetManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ],
+          "content": "AppWidgetManager.getInstance(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.appwidget.AppWidgetProvider",
+        "kind": "method",
+        "name": "onDisabled",
+        "descriptor": "(Landroid/content/Context;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.widget.Widget",
+          "functionName": "onDisabled",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onDisabled",
+            "descriptor": "(Landroid/content/Context;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.appwidget.AppWidgetProvider",
+        "kind": "method",
+        "name": "onEnabled",
+        "descriptor": "(Landroid/content/Context;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.widget.Widget",
+          "functionName": "onEnabled",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 72,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onEnabled",
+            "descriptor": "(Landroid/content/Context;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.appwidget.AppWidgetProvider",
+        "kind": "method",
+        "name": "onReceive",
+        "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.widget.Widget",
+          "functionName": "onReceive",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 60,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onReceive",
+            "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ]
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/4185df7856bc82be0ecbd95c25ad8f6fb6e7a6c7b61711cd097fe6eecb6ee824/android.jar!/android/appwidget/AppWidgetProvider.class",
+          "calledFunctionName": "onReceive",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 62,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onReceive",
+            "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ],
+          "content": "onReceive(context, intent)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.appwidget.AppWidgetProvider",
+        "kind": "method",
+        "name": "onUpdate",
+        "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.widget.Widget",
+          "functionName": "onUpdate",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onUpdate",
+            "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.widget.Widget",
+          "functionName": "onUpdate",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onUpdate",
+            "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.widget.Widget",
+          "functionName": "onUpdate",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 81,
+          "anchor": {
+            "language": "java",
+            "owner": "android.appwidget.AppWidgetProvider",
+            "kind": "method",
+            "name": "onUpdate",
+            "descriptor": "(Landroid/content/Context;Landroid/appwidget/AppWidgetManager;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getApplicationContext",
+        "descriptor": "()Landroid/content/Context;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/Context!",
+          "expectType": "dagger/android/HasAndroidInjector",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 61,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ],
+          "content": "context.applicationContext"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.HandlerThread",
+        "kind": "method",
+        "name": "getLooper",
+        "descriptor": "()Landroid/os/Looper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/os/Looper!",
+          "expectType": "@EnhancedNullability @R|org/jspecify/annotations/NonNull|()  android/os/Looper",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 57,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.HandlerThread",
+            "kind": "method",
+            "name": "getLooper",
+            "descriptor": "()Landroid/os/Looper;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ],
+          "content": "HandlerThread(this::class.simpleName + \"Handler\").also { it.start() }.looper"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "dagger.android.HasAndroidInjector",
+        "kind": "method",
+        "name": "androidInjector",
+        "descriptor": "()Ldagger/android/AndroidInjector;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "(context.applicationContext as HasAndroidInjector).androidInjector()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 61,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "dagger.android.HasAndroidInjector",
+            "kind": "method",
+            "name": "androidInjector",
+            "descriptor": "()Ldagger/android/AndroidInjector;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/widget/Widget.kt"
+          ],
+          "content": "(context.applicationContext as HasAndroidInjector).androidInjector()"
+        }
+      ]
+    }
+  ]
 }

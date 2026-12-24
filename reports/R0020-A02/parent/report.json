@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:28:38.785924661+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ki7lt5wx/R0020-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:37:59.841122475+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0020-A02/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,73 +20,723 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
       "Complex Kotlin Function": 1,
+      "Uncertain Nullable Platform Type In Property": 1,
       "Uncertain Nullable Platform Caller": 13,
-      "Uncertain Nullable Platform Expression Usage": 3,
+      "Uncertain Nullable Platform Expression Usage": 4,
       "Unused Import": 8,
-      "Use When Instead Of Cascade If": 1,
       "Non-Null Assertion On Nullable Type": 1,
+      "Use When Instead Of Cascade If": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 8,
       "Non JVM Static Companion Function": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 21,
+      "AnchorCount": 14,
+      "UnanchoredIssueCount": 18
     }
   },
   "Issues": {
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicInteger"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 50, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.whispersystems.signalservice.api.messages.SignalServiceMetadata"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.IntentFilter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.CopyOnWriteArrayList"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 47, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.whispersystems.signalservice.api.push.SignalServiceAddress"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 38, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.jobs.PushProcessMessageJob"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.database.SignalDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 19, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.jobs.PushDecryptMessageJob"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 27, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SignalExecutors.BOUNDED", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "envelope", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 394, "startColumn": 53, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "applicationContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 467, "startColumn": 26, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 468, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 468, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 471, "startColumn": 23, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NotificationChannels.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 466, "startColumn": 73, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 471, "startColumn": 23, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 467, "startColumn": 55, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 467, "startColumn": 55, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "applicationContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 468, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "signalWebSocket.webSocketState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 380, "startColumn": 35, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "envelope.type", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 11, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SignalExecutors.BOUNDED", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 5, "anchor": {"language": "java", "owner": "org.signal.core.util.concurrent.SignalExecutors", "kind": "field", "name": "BOUNDED", "descriptor": "Ljava/util/concurrent/ExecutorService;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "SignalExecutors.BOUNDED"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "envelope", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 394, "startColumn": 53, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread", "kind": "method", "name": "run", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "envelope"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 467, "startColumn": 55, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "signalWebSocket.webSocketState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 380, "startColumn": 35, "anchor": {"language": "java", "owner": "org.whispersystems.signalservice.api.SignalWebSocket", "kind": "method", "name": "getWebSocketState", "descriptor": "()Lio/reactivex/rxjava3/core/Observable;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "signalWebSocket.webSocketState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 467, "startColumn": 55, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NotificationChannels.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 466, "startColumn": 73, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.notifications.NotificationChannels", "kind": "method", "name": "getInstance", "descriptor": "()Lorg/thoughtcrime/securesms/notifications/NotificationChannels;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "NotificationChannels.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "applicationContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 468, "startColumn": 25, "anchor": {"language": "java", "owner": "android.content.ContextWrapper", "kind": "method", "name": "getApplicationContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "applicationContext"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 471, "startColumn": 23, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "envelope.type", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 11, "anchor": {"language": "java", "owner": "org.whispersystems.signalservice.internal.push.SignalServiceProtos.Envelope", "kind": "method", "name": "getType", "descriptor": "()Lorg/whispersystems/signalservice/internal/push/SignalServiceProtos$Envelope$Type;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "envelope.type"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 468, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 468, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 471, "startColumn": 23, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "applicationContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 467, "startColumn": 26, "anchor": {"language": "java", "owner": "android.content.ContextWrapper", "kind": "method", "name": "getApplicationContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "applicationContext"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.whispersystems.signalservice.api.push.SignalServiceAddress"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 38, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.jobs.PushDecryptMessageJob"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 27, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.whispersystems.signalservice.api.messages.SignalServiceMetadata"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicInteger"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 50, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.database.SignalDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 19, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.jobs.PushProcessMessageJob"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.IntentFilter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.CopyOnWriteArrayList"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 47, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread", "functionName": "uncaughtException", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 436, "startColumn": 47, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService", "functionName": "onStartCommand", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 486, "startColumn": 33, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread", "functionName": "uncaughtException", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 436, "startColumn": 36, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver", "functionName": "onReceive", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 48, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.ForegroundService", "functionName": "onStartCommand", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 463, "startColumn": 33, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.ForegroundService", "functionName": "onBind", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 459, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 30, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService", "functionName": "onBind", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 484, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver", "functionName": "onReceive", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 48, "anchor": {"language": "java", "owner": "android.content.BroadcastReceiver", "kind": "method", "name": "onReceive", "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.ForegroundService", "functionName": "onStartCommand", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 463, "startColumn": 33, "anchor": {"language": "java", "owner": "android.app.Service", "kind": "method", "name": "onStartCommand", "descriptor": "(Landroid/content/Intent;II)I"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread", "functionName": "uncaughtException", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 436, "startColumn": 36, "anchor": {"language": "java", "owner": "java.lang.Thread.UncaughtExceptionHandler", "kind": "method", "name": "uncaughtException", "descriptor": "(Ljava/lang/Thread;Ljava/lang/Throwable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService", "functionName": "onStartCommand", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 486, "startColumn": 33, "anchor": {"language": "java", "owner": "android.app.Service", "kind": "method", "name": "onStartCommand", "descriptor": "(Landroid/content/Intent;II)I"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread", "functionName": "uncaughtException", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 436, "startColumn": 47, "anchor": {"language": "java", "owner": "java.lang.Thread.UncaughtExceptionHandler", "kind": "method", "name": "uncaughtException", "descriptor": "(Ljava/lang/Thread;Ljava/lang/Throwable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.ForegroundService", "functionName": "onBind", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 459, "startColumn": 25, "anchor": {"language": "java", "owner": "android.app.Service", "kind": "method", "name": "onBind", "descriptor": "(Landroid/content/Intent;)Landroid/os/IBinder;"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver", "functionName": "onReceive", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 30, "anchor": {"language": "java", "owner": "android.content.BroadcastReceiver", "kind": "method", "name": "onReceive", "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService", "functionName": "onBind", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 484, "startColumn": 25, "anchor": {"language": "java", "owner": "android.app.Service", "kind": "method", "name": "onBind", "descriptor": "(Landroid/content/Intent;)Landroid/os/IBinder;"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 466, "startColumn": 73, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "@EnhancedNullability android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 466, "startColumn": 53, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/whispersystems/signalservice/api/push/ServiceId!", "expectType": "@EnhancedNullability org/whispersystems/signalservice/api/push/ServiceId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 309, "startColumn": 37, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
-    ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService.Companion.stop(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 504, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService.Companion.start(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 496, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 401, "startColumn": 15, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/locks/Condition!", "expectType": "java/util/concurrent/locks/Condition", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 38, "anchor": {"language": "java", "owner": "java.util.concurrent.locks.ReentrantLock", "kind": "method", "name": "newCondition", "descriptor": "()Ljava/util/concurrent/locks/Condition;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "lock.newCondition()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 466, "startColumn": 73, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.notifications.NotificationChannels", "kind": "field", "name": "BACKGROUND", "descriptor": "Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "NotificationChannels.getInstance().BACKGROUND"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/whispersystems/signalservice/api/push/ServiceId!", "expectType": "@EnhancedNullability org/whispersystems/signalservice/api/push/ServiceId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 309, "startColumn": 37, "anchor": {"language": "java", "owner": "org.whispersystems.signalservice.api.push.ServiceId", "kind": "method", "name": "parseOrThrow", "descriptor": "(Ljava/lang/String;)Lorg/whispersystems/signalservice/api/push/ServiceId;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "ServiceId.parseOrThrow(envelope.sourceUuid)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "@EnhancedNullability android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 466, "startColumn": 53, "anchor": {"language": "java", "owner": "android.content.ContextWrapper", "kind": "method", "name": "getApplicationContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "applicationContext"}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 347, "startColumn": 12, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 347, "startColumn": 12, "anchor": {"language": "java", "owner": "org.whispersystems.signalservice.api.messages.SignalServiceContent", "kind": "method", "name": "createFromProto", "descriptor": "(Lorg/whispersystems/signalservice/internal/serialize/protos/SignalServiceContentProto;)Lorg/whispersystems/signalservice/api/messages/SignalServiceContent;"}, "anchorRole": "base", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "SignalServiceContent.createFromProto(contentProto)!!"}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/whispersystems/signalservice/internal/push/SignalServiceProtos.Envelope", "propertyName": "envelope", "upperBound": "org/whispersystems/signalservice/internal/push/SignalServiceProtos.Envelope?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 393, "startColumn": 83, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "propertyType": "local"}
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService.Companion.stop(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 504, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "fun stop(context: Context) {\n        context.stopService(Intent(context, BackgroundService::class.java))\n      }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService.Companion.start(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 496, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "fun start(context: Context) {\n        try {\n          context.startService(Intent(context, BackgroundService::class.java))\n        } catch (e: Exception) {\n          Log.w(TAG, \"Failed to start background service.\", e)\n        }\n      }"}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread.run()", "layer": "MEMBER", "valueParamList": [], "startLine": 365, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"]}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 401, "startColumn": 15, "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "if (!hasMore && !decryptionDrained) {\n                Log.i(TAG, \"Decryptions newly-drained.\")\n                decryptionDrained = true\n\n                for (listener in decryptionDrainedListeners.toList()) {\n                  listener.run()\n                }\n              } else if (!hasMore) {\n                Log.w(TAG, \"Got tombstone, but we thought the network was already drained!\")\n              }"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/whispersystems/signalservice/internal/push/SignalServiceProtos.Envelope", "propertyName": "envelope", "upperBound": "org/whispersystems/signalservice/internal/push/SignalServiceProtos.Envelope?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 393, "startColumn": 83, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread", "kind": "method", "name": "run", "descriptor": "():Unit"}, "anchorRole": "property", "affectedFiles": ["/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"], "content": "envelope", "propertyType": "local"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.Service",
+        "kind": "method",
+        "name": "onBind",
+        "descriptor": "(Landroid/content/Intent;)Landroid/os/IBinder;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.ForegroundService",
+          "functionName": "onBind",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 459,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Service",
+            "kind": "method",
+            "name": "onBind",
+            "descriptor": "(Landroid/content/Intent;)Landroid/os/IBinder;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService",
+          "functionName": "onBind",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 484,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Service",
+            "kind": "method",
+            "name": "onBind",
+            "descriptor": "(Landroid/content/Intent;)Landroid/os/IBinder;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.Service",
+        "kind": "method",
+        "name": "onStartCommand",
+        "descriptor": "(Landroid/content/Intent;II)I"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.ForegroundService",
+          "functionName": "onStartCommand",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 463,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Service",
+            "kind": "method",
+            "name": "onStartCommand",
+            "descriptor": "(Landroid/content/Intent;II)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.BackgroundService",
+          "functionName": "onStartCommand",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 486,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Service",
+            "kind": "method",
+            "name": "onStartCommand",
+            "descriptor": "(Landroid/content/Intent;II)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.BroadcastReceiver",
+        "kind": "method",
+        "name": "onReceive",
+        "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver",
+          "functionName": "onReceive",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 116,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.BroadcastReceiver",
+            "kind": "method",
+            "name": "onReceive",
+            "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver",
+          "functionName": "onReceive",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 116,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.BroadcastReceiver",
+            "kind": "method",
+            "name": "onReceive",
+            "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.ContextWrapper",
+        "kind": "method",
+        "name": "getApplicationContext",
+        "descriptor": "()Landroid/content/Context;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "applicationContext",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 467,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContextWrapper",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "applicationContext"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "applicationContext",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 468,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContextWrapper",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "applicationContext"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/Context!",
+          "expectType": "@EnhancedNullability android/content/Context",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 466,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContextWrapper",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "applicationContext"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Thread.UncaughtExceptionHandler",
+        "kind": "method",
+        "name": "uncaughtException",
+        "descriptor": "(Ljava/lang/Thread;Ljava/lang/Throwable;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread",
+          "functionName": "uncaughtException",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 436,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Thread.UncaughtExceptionHandler",
+            "kind": "method",
+            "name": "uncaughtException",
+            "descriptor": "(Ljava/lang/Thread;Ljava/lang/Throwable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread",
+          "functionName": "uncaughtException",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 436,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Thread.UncaughtExceptionHandler",
+            "kind": "method",
+            "name": "uncaughtException",
+            "descriptor": "(Ljava/lang/Thread;Ljava/lang/Throwable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.locks.ReentrantLock",
+        "kind": "method",
+        "name": "newCondition",
+        "descriptor": "()Ljava/util/concurrent/locks/Condition;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/concurrent/locks/Condition!",
+          "expectType": "java/util/concurrent/locks/Condition",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 78,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.locks.ReentrantLock",
+            "kind": "method",
+            "name": "newCondition",
+            "descriptor": "()Ljava/util/concurrent/locks/Condition;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "lock.newCondition()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.core.util.concurrent.SignalExecutors",
+        "kind": "field",
+        "name": "BOUNDED",
+        "descriptor": "Ljava/util/concurrent/ExecutorService;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SignalExecutors.BOUNDED",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 224,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.core.util.concurrent.SignalExecutors",
+            "kind": "field",
+            "name": "BOUNDED",
+            "descriptor": "Ljava/util/concurrent/ExecutorService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "SignalExecutors.BOUNDED"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.notifications.NotificationChannels",
+        "kind": "field",
+        "name": "BACKGROUND",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "@EnhancedNullability kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 466,
+          "startColumn": 73,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.notifications.NotificationChannels",
+            "kind": "field",
+            "name": "BACKGROUND",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "NotificationChannels.getInstance().BACKGROUND"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.notifications.NotificationChannels",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "()Lorg/thoughtcrime/securesms/notifications/NotificationChannels;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "NotificationChannels.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 466,
+          "startColumn": 73,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.notifications.NotificationChannels",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lorg/thoughtcrime/securesms/notifications/NotificationChannels;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "NotificationChannels.getInstance()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.signalservice.api.SignalWebSocket",
+        "kind": "method",
+        "name": "getWebSocketState",
+        "descriptor": "()Lio/reactivex/rxjava3/core/Observable;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "signalWebSocket.webSocketState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 380,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.signalservice.api.SignalWebSocket",
+            "kind": "method",
+            "name": "getWebSocketState",
+            "descriptor": "()Lio/reactivex/rxjava3/core/Observable;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "signalWebSocket.webSocketState"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.signalservice.api.messages.SignalServiceContent",
+        "kind": "method",
+        "name": "createFromProto",
+        "descriptor": "(Lorg/whispersystems/signalservice/internal/serialize/protos/SignalServiceContentProto;)Lorg/whispersystems/signalservice/api/messages/SignalServiceContent;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 347,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.signalservice.api.messages.SignalServiceContent",
+            "kind": "method",
+            "name": "createFromProto",
+            "descriptor": "(Lorg/whispersystems/signalservice/internal/serialize/protos/SignalServiceContentProto;)Lorg/whispersystems/signalservice/api/messages/SignalServiceContent;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "SignalServiceContent.createFromProto(contentProto)!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.signalservice.api.push.ServiceId",
+        "kind": "method",
+        "name": "parseOrThrow",
+        "descriptor": "(Ljava/lang/String;)Lorg/whispersystems/signalservice/api/push/ServiceId;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/whispersystems/signalservice/api/push/ServiceId!",
+          "expectType": "@EnhancedNullability org/whispersystems/signalservice/api/push/ServiceId",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 309,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.signalservice.api.push.ServiceId",
+            "kind": "method",
+            "name": "parseOrThrow",
+            "descriptor": "(Ljava/lang/String;)Lorg/whispersystems/signalservice/api/push/ServiceId;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "ServiceId.parseOrThrow(envelope.sourceUuid)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.signalservice.internal.push.SignalServiceProtos.Envelope",
+        "kind": "method",
+        "name": "getType",
+        "descriptor": "()Lorg/whispersystems/signalservice/internal/push/SignalServiceProtos$Envelope$Type;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "envelope.type",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 253,
+          "startColumn": 11,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.signalservice.internal.push.SignalServiceProtos.Envelope",
+            "kind": "method",
+            "name": "getType",
+            "descriptor": "()Lorg/whispersystems/signalservice/internal/push/SignalServiceProtos$Envelope$Type;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "envelope.type"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread",
+        "kind": "method",
+        "name": "run",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "envelope",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 394,
+          "startColumn": 53,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread",
+            "kind": "method",
+            "name": "run",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "envelope"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "org/whispersystems/signalservice/internal/push/SignalServiceProtos.Envelope",
+          "propertyName": "envelope",
+          "upperBound": "org/whispersystems/signalservice/internal/push/SignalServiceProtos.Envelope?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 393,
+          "startColumn": 83,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.messages.IncomingMessageObserver.MessageRetrievalThread",
+            "kind": "method",
+            "name": "run",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/messages/IncomingMessageObserver.kt"
+          ],
+          "content": "envelope",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

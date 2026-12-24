@@ -1,8 +1,8 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T22:28:31.874923698+08:00[Asia/Shanghai]",
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T19:05:58.471005827+08:00[Asia/Shanghai]",
     "Source Base Path": "/tmp"
   },
   "Statistics": {
@@ -20,19 +20,197 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 4,
-      "Uncertain Nullable Platform Expression Usage": 1
+      "Uncertain Nullable Platform Expression Usage": 1,
+      "Uncertain Nullable Platform Caller": 4
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.parentPath", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 28, "startColumn": 26, "affectedFiles": ["/xlint-dataset-eval-oe0efwh8/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.appData", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 45, "affectedFiles": ["/xlint-dataset-eval-oe0efwh8/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.path", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 27, "startColumn": 25, "affectedFiles": ["/xlint-dataset-eval-oe0efwh8/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.fileName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 31, "startColumn": 24, "affectedFiles": ["/xlint-dataset-eval-oe0efwh8/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/math/BigInteger!", "expectType": "java/math/BigInteger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 41, "startColumn": 24, "affectedFiles": ["/xlint-dataset-eval-oe0efwh8/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/math/BigInteger!", "expectType": "java/math/BigInteger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 41, "startColumn": 24, "anchor": {"language": "java", "owner": "nz.mega.sdk.MegaTransfer", "kind": "method", "name": "getPriority", "descriptor": "()Ljava/math/BigInteger;"}, "anchorRole": "return", "affectedFiles": ["/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"], "content": "transfer.priority"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.appData", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 45, "anchor": {"language": "java", "owner": "nz.mega.sdk.MegaTransfer", "kind": "method", "name": "getAppData", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"], "content": "transfer.appData"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.parentPath", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 28, "startColumn": 26, "anchor": {"language": "java", "owner": "nz.mega.sdk.MegaTransfer", "kind": "method", "name": "getParentPath", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"], "content": "transfer.parentPath"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.path", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 27, "startColumn": 25, "anchor": {"language": "java", "owner": "nz.mega.sdk.MegaTransfer", "kind": "method", "name": "getPath", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"], "content": "transfer.path"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transfer.fileName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 31, "startColumn": 24, "anchor": {"language": "java", "owner": "nz.mega.sdk.MegaTransfer", "kind": "method", "name": "getFileName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"], "content": "transfer.fileName"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "nz.mega.sdk.MegaTransfer",
+        "kind": "method",
+        "name": "getAppData",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transfer.appData",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 22,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "nz.mega.sdk.MegaTransfer",
+            "kind": "method",
+            "name": "getAppData",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"
+          ],
+          "content": "transfer.appData"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "nz.mega.sdk.MegaTransfer",
+        "kind": "method",
+        "name": "getFileName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transfer.fileName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 31,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "nz.mega.sdk.MegaTransfer",
+            "kind": "method",
+            "name": "getFileName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"
+          ],
+          "content": "transfer.fileName"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "nz.mega.sdk.MegaTransfer",
+        "kind": "method",
+        "name": "getParentPath",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transfer.parentPath",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 28,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "nz.mega.sdk.MegaTransfer",
+            "kind": "method",
+            "name": "getParentPath",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"
+          ],
+          "content": "transfer.parentPath"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "nz.mega.sdk.MegaTransfer",
+        "kind": "method",
+        "name": "getPath",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transfer.path",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 27,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "nz.mega.sdk.MegaTransfer",
+            "kind": "method",
+            "name": "getPath",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"
+          ],
+          "content": "transfer.path"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "nz.mega.sdk.MegaTransfer",
+        "kind": "method",
+        "name": "getPriority",
+        "descriptor": "()Ljava/math/BigInteger;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/math/BigInteger!",
+          "expectType": "java/math/BigInteger",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 41,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "nz.mega.sdk.MegaTransfer",
+            "kind": "method",
+            "name": "getPriority",
+            "descriptor": "()Ljava/math/BigInteger;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/xlint-dataset-eval-aifshh8u/R0281-A01/fix/checkout/data/src/main/java/mega/privacy/android/data/mapper/transfer/TransferMapper.kt"
+          ],
+          "content": "transfer.priority"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T22:05:56.408519048+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-6uifi8mm/R0048-A01/parent/checkout/credentials/credentials/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:55:02.982731088+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0048-A01/parent/checkout/credentials/credentials/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,27 +22,114 @@
     "IssueStatistics": {
       "Unused Import": 6,
       "Nullable Passed To Platform Parameter": 2,
-      "Kotlin Inherit Java Nullability Inconsistency": 4
+      "Kotlin Inherit Java Nullability Inconsistency": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 6
     }
   },
   "Issues": {
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.provider.utils.BeginCreateCredentialUtil"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 33, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.Activity"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.service.credentials.CredentialEntry"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 35, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.PendingIntent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 34, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.service.credentials.CredentialProviderService"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.provider.utils.BeginGetCredentialUtil"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 37, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.service.credentials.CredentialEntry"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 35, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.provider.utils.BeginCreateCredentialUtil"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 33, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.credentials.provider.utils.BeginGetCredentialUtil"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 37, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.Activity"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.PendingIntent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 34, "startColumn": 1, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onBeginGetCredential", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 99, "startColumn": 9, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onBeginCreateCredential", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 9, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onResult", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 156, "startColumn": 35, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onClearCredentialState", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 153, "startColumn": 9, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.credentials.provider.CredentialProviderService", "functionName": "onResult", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 156, "startColumn": 35, "anchor": {"language": "java", "owner": "android.os.OutcomeReceiver", "kind": "method", "name": "onResult", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/os/OutcomeReceiver.class", "calledFunctionName": "onResult", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 35, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/os/OutcomeReceiver.class", "calledFunctionName": "onResult", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 35, "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/os/OutcomeReceiver.class", "calledFunctionName": "onResult", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 35, "anchor": {"language": "java", "owner": "android.os.OutcomeReceiver", "kind": "method", "name": "onResult", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"], "content": "onResult(response)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/os/OutcomeReceiver.class", "calledFunctionName": "onResult", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 35, "anchor": {"language": "java", "owner": "android.os.OutcomeReceiver", "kind": "method", "name": "onResult", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/credentials/provider/CredentialProviderService.kt"], "content": "onResult(response)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.OutcomeReceiver",
+        "kind": "method",
+        "name": "onResult",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.credentials.provider.CredentialProviderService",
+          "functionName": "onResult",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 156,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.OutcomeReceiver",
+            "kind": "method",
+            "name": "onResult",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/credentials/provider/CredentialProviderService.kt"
+          ]
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/os/OutcomeReceiver.class",
+          "calledFunctionName": "onResult",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 107,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.OutcomeReceiver",
+            "kind": "method",
+            "name": "onResult",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/credentials/provider/CredentialProviderService.kt"
+          ],
+          "content": "onResult(response)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/os/OutcomeReceiver.class",
+          "calledFunctionName": "onResult",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 134,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.OutcomeReceiver",
+            "kind": "method",
+            "name": "onResult",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/credentials/provider/CredentialProviderService.kt"
+          ],
+          "content": "onResult(response)"
+        }
+      ]
+    }
+  ]
 }

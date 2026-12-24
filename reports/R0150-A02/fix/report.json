@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:51:05.919885576+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-j8fl14vo/R0150-A01/fix/checkout/facebook-common/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:48:01.451962237+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0150-A02/fix/checkout/facebook-common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,17 +20,132 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 1,
+      "Uncertain Nullable Platform Caller": 7,
       "Unused Import": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 8
     }
   },
   "Issues": {
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 46, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 28, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "TAG", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 111, "startColumn": 5, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getSimpleName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "private val TAG = AuthenticationTokenTracker::class.java.simpleName", "propertyType": "member"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Validate", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 43, "startColumn": 5, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "Validate"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 17, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "AuthenticationTokenManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 22, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "AuthenticationTokenManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 11, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "AuthenticationTokenManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AuthenticationTokenManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 17, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "AuthenticationTokenManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FacebookSdk", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 45, "startColumn": 58, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "FacebookSdk"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Utility", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 9, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"], "content": "Utility"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.IntentFilter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 26, "startColumn": 1, "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 28, "anchor": {"language": "java", "owner": "android.content.BroadcastReceiver", "kind": "method", "name": "onReceive", "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver", "functionName": "onReceive", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 88, "startColumn": 46, "anchor": {"language": "java", "owner": "android.content.BroadcastReceiver", "kind": "method", "name": "onReceive", "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/AuthenticationTokenTracker.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.BroadcastReceiver",
+        "kind": "method",
+        "name": "onReceive",
+        "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver",
+          "functionName": "onReceive",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 88,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.BroadcastReceiver",
+            "kind": "method",
+            "name": "onReceive",
+            "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/AuthenticationTokenTracker.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.AuthenticationTokenTracker.CurrentAuthenticationTokenBroadcastReceiver",
+          "functionName": "onReceive",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 88,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.BroadcastReceiver",
+            "kind": "method",
+            "name": "onReceive",
+            "descriptor": "(Landroid/content/Context;Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/AuthenticationTokenTracker.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getSimpleName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "TAG",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 111,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getSimpleName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/AuthenticationTokenTracker.kt"
+          ],
+          "content": "private val TAG = AuthenticationTokenTracker::class.java.simpleName",
+          "propertyType": "member"
+        }
+      ]
+    }
+  ]
 }

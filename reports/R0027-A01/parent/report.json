@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:41:53.722054932+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0027-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:55:29.026613887+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0027-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,16 +22,152 @@
     "IssueStatistics": {
       "Non-Null Assertion On Nullable Type": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 4,
+      "AnchorCount": 4,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.webrtc.audio.AudioManagerCommand.ParcelCheat", "functionName": "createFromParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 35, "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.webrtc.audio.AudioManagerCommand.ParcelCheat", "functionName": "newArray", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 126, "startColumn": 39, "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"]}
-    ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "startColumn": 20, "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 40, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "org.signal.core.util", "kind": "method", "name": "readSerializableCompat"}, "anchorRole": "base", "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"], "content": "parcel.readSerializableCompat(SignalAudioManager.AudioDevice::class.java)!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 40, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "org.signal.core.util", "kind": "method", "name": "readParcelableCompat"}, "anchorRole": "base", "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"], "content": "parcel.readParcelableCompat(Uri::class.java)!!"}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.webrtc.audio.AudioManagerCommand.ParcelCheat", "functionName": "newArray", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 126, "startColumn": 39, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "newArray", "descriptor": "(I)[Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.webrtc.audio.AudioManagerCommand.ParcelCheat", "functionName": "createFromParcel", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 35, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "createFromParcel", "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable.Creator",
+        "kind": "method",
+        "name": "createFromParcel",
+        "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.webrtc.audio.AudioManagerCommand.ParcelCheat",
+          "functionName": "createFromParcel",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "createFromParcel",
+            "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable.Creator",
+        "kind": "method",
+        "name": "newArray",
+        "descriptor": "(I)[Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.webrtc.audio.AudioManagerCommand.ParcelCheat",
+          "functionName": "newArray",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 126,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "newArray",
+            "descriptor": "(I)[Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.signal.core.util",
+        "kind": "method",
+        "name": "readParcelableCompat"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 40,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.signal.core.util",
+            "kind": "method",
+            "name": "readParcelableCompat"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"
+          ],
+          "content": "parcel.readParcelableCompat(Uri::class.java)!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.signal.core.util",
+        "kind": "method",
+        "name": "readSerializableCompat"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.signal.core.util",
+            "kind": "method",
+            "name": "readSerializableCompat"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/webrtc/audio/AudioManagerCommand.kt"
+          ],
+          "content": "parcel.readSerializableCompat(SignalAudioManager.AudioDevice::class.java)!!"
+        }
+      ]
+    }
+  ]
 }

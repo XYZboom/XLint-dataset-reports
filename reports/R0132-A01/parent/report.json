@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:31:56.167471878+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0132-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:39:23.965334728+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0132-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,13 +21,122 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "android.app.ActivityThread", "functionName": "currentActivityThread", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 4, "startColumn": 19, "affectedFiles": ["/integrations/dummy/src/main/java/android/app/ActivityThread.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "android.app.ActivityThread", "functionName": "getApplication", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 12, "affectedFiles": ["/integrations/dummy/src/main/java/android/app/ActivityThread.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "android.app.ActivityThread", "functionName": "currentProcessName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 8, "startColumn": 19, "affectedFiles": ["/integrations/dummy/src/main/java/android/app/ActivityThread.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "android.app.ActivityThread", "functionName": "currentProcessName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 8, "startColumn": 19, "anchor": {"language": "java", "owner": "android.app.ActivityThread", "kind": "method", "name": "currentProcessName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/integrations/dummy/src/main/java/android/app/ActivityThread.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "android.app.ActivityThread", "functionName": "currentActivityThread", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 4, "startColumn": 19, "anchor": {"language": "java", "owner": "android.app.ActivityThread", "kind": "method", "name": "currentActivityThread", "descriptor": "()Landroid/app/ActivityThread;"}, "anchorRole": "return", "affectedFiles": ["/integrations/dummy/src/main/java/android/app/ActivityThread.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "android.app.ActivityThread", "functionName": "getApplication", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 12, "anchor": {"language": "java", "owner": "android.app.ActivityThread", "kind": "method", "name": "getApplication", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/integrations/dummy/src/main/java/android/app/ActivityThread.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.ActivityThread",
+        "kind": "method",
+        "name": "currentActivityThread",
+        "descriptor": "()Landroid/app/ActivityThread;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "android.app.ActivityThread",
+          "functionName": "currentActivityThread",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 4,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.ActivityThread",
+            "kind": "method",
+            "name": "currentActivityThread",
+            "descriptor": "()Landroid/app/ActivityThread;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/integrations/dummy/src/main/java/android/app/ActivityThread.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.ActivityThread",
+        "kind": "method",
+        "name": "currentProcessName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "android.app.ActivityThread",
+          "functionName": "currentProcessName",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 8,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.ActivityThread",
+            "kind": "method",
+            "name": "currentProcessName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/integrations/dummy/src/main/java/android/app/ActivityThread.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.ActivityThread",
+        "kind": "method",
+        "name": "getApplication",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "android.app.ActivityThread",
+          "functionName": "getApplication",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 12,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.ActivityThread",
+            "kind": "method",
+            "name": "getApplication",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/integrations/dummy/src/main/java/android/app/ActivityThread.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

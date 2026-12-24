@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:29:00.449628346+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-fsqd6phm/R0021-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:44:04.014017707+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0021-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,14 +22,55 @@
     "IssueStatistics": {
       "Uncertain Nullable Platform Caller": 1,
       "Unused Import": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 1,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 37, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/backup/BackupVerifier.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.OutputStream"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/backup/BackupVerifier.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 37, "startColumn": 7, "anchor": {"language": "java", "owner": "org.greenrobot.eventbus.EventBus", "kind": "method", "name": "getDefault", "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/backup/BackupVerifier.kt"], "content": "EventBus.getDefault()"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.greenrobot.eventbus.EventBus",
+        "kind": "method",
+        "name": "getDefault",
+        "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "EventBus.getDefault()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 37,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "org.greenrobot.eventbus.EventBus",
+            "kind": "method",
+            "name": "getDefault",
+            "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/backup/BackupVerifier.kt"
+          ],
+          "content": "EventBus.getDefault()"
+        }
+      ]
+    }
+  ]
 }

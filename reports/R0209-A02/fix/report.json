@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:56:12.280195306+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0209-A01/fix/checkout/android/rctmgl/src/main/java-v10"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:52:42.641751553+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0209-A02/fix/checkout/android/rctmgl/src/main/java-v10"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,62 +20,777 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 2,
       "Complex Kotlin Function": 1,
+      "Uncertain Nullable Platform Type In Property": 2,
       "Uncertain Nullable Platform Caller": 20,
       "Unused Import": 3,
       "Non-Null Assertion On Nullable Type": 2,
       "Nullable Passed To Platform Parameter": 3,
       "Non JVM Static Companion Function": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 27,
+      "AnchorCount": 9,
+      "UnanchoredIssueCount": 6
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "imageName", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 37, "startColumn": 13, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "resourceName", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 62, "startColumn": 17, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "propertyType": "local"}
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager.Companion.convertStretch(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 173, "startColumn": 9, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "fun convertStretch(stretch: Dynamic) : List<ImageStretches>? {\n            if (stretch.type != ReadableType.Array) {\n                Logger.e(\"RCTMGLImages\", \"stretch should be an array, got $stretch\")\n                return null\n            }\n            val array = stretch.asArray()\n            var result = mutableListOf<ImageStretches>();\n            for (i in 0 until array.size()) {\n                if (array.getType(i) != ReadableType.Array) {\n                    Logger.e(\"RTMGLImages\", \"each element of strech should be an array but was: ${array.getDynamic(i)}\")\n                } else {\n                    val pair = array.getArray(i)\n                    if (pair.size() != 2 || pair.getType(0) != ReadableType.Number || pair.getType(1) != ReadableType.Number) {\n                        Logger.e(\"RCTMGLImages\", \"each element of stretch should be pair of 2 integers but was ${pair}\")\n                    }\n                    result.add(ImageStretches(pair.getDouble(0).toFloat(), pair.getDouble(1).toFloat()))\n                }\n            }\n            return result;\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager.Companion.convertContent(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 194, "startColumn": 9, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "fun convertContent(content: Dynamic) : ImageContent? {\n            if (content.type != ReadableType.Array) {\n                Logger.e(\"RCTMGLImages\", \"content should be an array, got $content\")\n                return null\n            }\n            val array = content.asArray()\n            if (array.size() != 4) {\n                Logger.e(\"RCTMGLImages\", \"content should be an array of 4 numbers, got $content\")\n                return null\n            }\n            val result = arrayOf(0.0, 0.0, 0.0, 0.0, 0.0)\n            for (i in 0 until array.size()) {\n                if (array.getType(i) != ReadableType.Number) {\n                    Logger.e(\"RTMGLImages\", \"each element of content should be an number but was : ${array}\")\n                    return null\n                } else {\n                    result[i] = array.getDouble(i)\n                }\n            }\n            return ImageContent(result[0].toFloat(), result[1].toFloat() ,result[2].toFloat(), result[3].toFloat())\n        }"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 32, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 99, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 81, "startColumn": 27, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 205, "startColumn": 31, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 47, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 33, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 46, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 17, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 47, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 36, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 180, "startColumn": 31, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 29, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 21, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 81, "startColumn": 27, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 205, "startColumn": 31, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 99, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 32, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 180, "startColumn": 31, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 47, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 29, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 47, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "array", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asArray", "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "array"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "map", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 36, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asMap", "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "receiver", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "map"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.mapbox.rctmgl.components.mapview.RCTMGLMapView"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.mapbox.rctmgl.components.AbstractEventEmitter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.mapbox.rctmgl.modules.RCTMGLLogging"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 14, "startColumn": 1, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2605d9bec6209803439eabf4c1d5441e642ea51fa241f90cc69c22990ece52a2/classes/com/mapbox/rctmgl/utils/ImageEntry.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 47, "startColumn": 28, "anchor": {"language": "java", "owner": "com.mapbox.rctmgl.utils.ImageEntry", "kind": "constructor", "name": "ImageEntry", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "ImageEntry(map.getString(imageName))"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2605d9bec6209803439eabf4c1d5441e642ea51fa241f90cc69c22990ece52a2/classes/com/mapbox/rctmgl/utils/ImageEntry.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 45, "startColumn": 28, "anchor": {"language": "java", "owner": "com.mapbox.rctmgl.utils.ImageEntry", "kind": "constructor", "name": "ImageEntry", "descriptor": "(Ljava/lang/String;Ljava/lang/Double;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "ImageEntry(uri, scale)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2605d9bec6209803439eabf4c1d5441e642ea51fa241f90cc69c22990ece52a2/classes/com/mapbox/rctmgl/utils/ResourceUtils.class", "calledFunctionName": "getDrawableByName", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 63, "anchor": {"language": "java", "owner": "com.mapbox.rctmgl.utils.ResourceUtils", "kind": "method", "name": "getDrawableByName", "descriptor": "(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/drawable/Drawable;"}, "anchorRole": "parameter", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "getDrawableByName(mContext, resourceName)"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 56, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager", "kind": "method", "name": "setHasOnImageMissing", "descriptor": "(RCTMGLImages, Boolean?):Unit"}, "anchorRole": "base", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "value!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 41, "startColumn": 27, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.ReadableMap", "kind": "method", "name": "getMap", "descriptor": "(Ljava/lang/String;)Lcom/facebook/react/bridge/ReadableMap;"}, "anchorRole": "base", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "imageMap!!"}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 13, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager.toNativeImage(dynamic)", "layer": "MEMBER", "valueParamList": ["dynamic"], "startLine": 59, "startColumn": 5, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
     ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager.Companion.convertContent(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 194, "startColumn": 9, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager.Companion.convertStretch(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 173, "startColumn": 9, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.mapbox.rctmgl.components.mapview.RCTMGLMapView"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.mapbox.rctmgl.modules.RCTMGLLogging"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 14, "startColumn": 1, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.mapbox.rctmgl.components.AbstractEventEmitter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-ut0mns0r/R0209-A01/fix/checkout/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/utils/ResourceUtils.java", "calledFunctionName": "getDrawableByName", "calledFunctionStartLine": 9, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 63, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-ut0mns0r/R0209-A01/fix/checkout/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/utils/ImageEntry.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 8, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 45, "startColumn": 28, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-ut0mns0r/R0209-A01/fix/checkout/android/rctmgl/src/main/java-v10/com/mapbox/rctmgl/utils/ImageEntry.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 13, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 47, "startColumn": 28, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 41, "startColumn": 27, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 56, "startColumn": 37, "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "resourceName", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 62, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.Dynamic", "kind": "method", "name": "asString", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "property", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "val resourceName = dynamic.asString()", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "imageName", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 37, "startColumn": 13, "anchor": {"language": "java", "owner": "com.facebook.react.bridge.ReadableMapKeySetIterator", "kind": "method", "name": "nextKey", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "property", "affectedFiles": ["/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"], "content": "val imageName = iterator.nextKey()", "propertyType": "local"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.react.bridge.Dynamic",
+        "kind": "method",
+        "name": "asArray",
+        "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+      },
+      "issueCount": 8,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 180,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 182,
+          "startColumn": 99,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 184,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 200,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 205,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 206,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "array",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 210,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asArray",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "array"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.react.bridge.Dynamic",
+        "kind": "method",
+        "name": "asMap",
+        "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+      },
+      "issueCount": 12,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 80,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 81,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 83,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 84,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 86,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 89,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 90,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 92,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 93,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "map",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 97,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asMap",
+            "descriptor": "()Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "map"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.react.bridge.Dynamic",
+        "kind": "method",
+        "name": "asString",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "resourceName",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 62,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.Dynamic",
+            "kind": "method",
+            "name": "asString",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "val resourceName = dynamic.asString()",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.react.bridge.ReadableMapKeySetIterator",
+        "kind": "method",
+        "name": "nextKey",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "imageName",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 37,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.ReadableMapKeySetIterator",
+            "kind": "method",
+            "name": "nextKey",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "val imageName = iterator.nextKey()",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.react.bridge.ReadableMap",
+        "kind": "method",
+        "name": "getMap",
+        "descriptor": "(Ljava/lang/String;)Lcom/facebook/react/bridge/ReadableMap;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 41,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.react.bridge.ReadableMap",
+            "kind": "method",
+            "name": "getMap",
+            "descriptor": "(Ljava/lang/String;)Lcom/facebook/react/bridge/ReadableMap;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "imageMap!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.mapbox.rctmgl.utils.ImageEntry",
+        "kind": "constructor",
+        "name": "ImageEntry",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2605d9bec6209803439eabf4c1d5441e642ea51fa241f90cc69c22990ece52a2/classes/com/mapbox/rctmgl/utils/ImageEntry.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 47,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "com.mapbox.rctmgl.utils.ImageEntry",
+            "kind": "constructor",
+            "name": "ImageEntry",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "ImageEntry(map.getString(imageName))"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.mapbox.rctmgl.utils.ImageEntry",
+        "kind": "constructor",
+        "name": "ImageEntry",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/Double;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2605d9bec6209803439eabf4c1d5441e642ea51fa241f90cc69c22990ece52a2/classes/com/mapbox/rctmgl/utils/ImageEntry.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 45,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "com.mapbox.rctmgl.utils.ImageEntry",
+            "kind": "constructor",
+            "name": "ImageEntry",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Double;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "ImageEntry(uri, scale)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.mapbox.rctmgl.utils.ResourceUtils",
+        "kind": "method",
+        "name": "getDrawableByName",
+        "descriptor": "(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/drawable/Drawable;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2605d9bec6209803439eabf4c1d5441e642ea51fa241f90cc69c22990ece52a2/classes/com/mapbox/rctmgl/utils/ResourceUtils.class",
+          "calledFunctionName": "getDrawableByName",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 100,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "com.mapbox.rctmgl.utils.ResourceUtils",
+            "kind": "method",
+            "name": "getDrawableByName",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/drawable/Drawable;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "getDrawableByName(mContext, resourceName)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager",
+        "kind": "method",
+        "name": "setHasOnImageMissing",
+        "descriptor": "(RCTMGLImages, Boolean?):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 56,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.mapbox.rctmgl.components.images.RCTMGLImagesManager",
+            "kind": "method",
+            "name": "setHasOnImageMissing",
+            "descriptor": "(RCTMGLImages, Boolean?):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/mapbox/rctmgl/components/images/RCTMGLImagesManager.kt"
+          ],
+          "content": "value!!"
+        }
+      ]
+    }
+  ]
 }

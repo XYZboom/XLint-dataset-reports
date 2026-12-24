@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:32:35.821488514+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-pfuy17n2/R0108-A01/parent/checkout/medtronic/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:27:59.941936419+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0108-A01/parent/checkout/medtronic/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,60 +21,381 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 19,
       "Uncertain Nullable Platform Expression Usage": 7,
+      "Uncertain Nullable Platform Caller": 1,
       "Unused Import": 1,
       "Non-Null Assertion On Nullable Type": 1,
       "Non JVM Field Companion Value": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 11,
+      "AnchorCount": 7,
+      "UnanchoredIssueCount": 3
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 173, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 175, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 149, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 149, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 173, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 175, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(viewGroup.context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 149, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 43, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "propertyName": "v", "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 149, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "propertyType": "local"}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/Spinner!", "expectType": "android/widget/Spinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.TypeList", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/recyclerview/widget/RecyclerView!", "expectType": "androidx/recyclerview/widget/RecyclerView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 175, "startColumn": 29, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 173, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 134, "startColumn": 20, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 28, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "itemView.findViewById(R.id.medtronic_history_source)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 175, "startColumn": 29, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "itemView.findViewById(R.id.medtronic_history_description)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.TypeList", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 32, "anchor": {"language": "java", "owner": "android.widget.AdapterView", "kind": "method", "name": "getSelectedItem", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "historyTypeSpinner.selectedItem"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 173, "startColumn": 28, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "itemView.findViewById(R.id.medtronic_history_time)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/recyclerview/widget/RecyclerView!", "expectType": "androidx/recyclerview/widget/RecyclerView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 24, "anchor": {"language": "java", "owner": "android.app.Activity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "findViewById(R.id.medtronic_history_recyclerview)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 22, "anchor": {"language": "java", "owner": "android.app.Activity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "findViewById(R.id.medtronic_historystatus)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/Spinner!", "expectType": "android/widget/Spinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 30, "anchor": {"language": "java", "owner": "android.app.Activity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "findViewById(R.id.medtronic_historytype)"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity", "functionName": "onItemSelected", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 66, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
-    ],
-    "Non JVM Field Companion Value": [
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity.Companion.showingType", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 183, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity.Companion.selectedGroup", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 184, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity", "functionName": "onItemSelected", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 66, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onItemSelected", "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.ArrayAdapter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"]}
+    ],
+    "Non JVM Field Companion Value": [
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity.Companion.selectedGroup", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 184, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "var selectedGroup = PumpHistoryEntryGroup.All"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity.Companion.showingType", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 183, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "var showingType: TypeList? = null"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "v", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 149, "startColumn": 13, "anchor": {"language": "java", "owner": "android.view.LayoutInflater", "kind": "method", "name": "inflate", "descriptor": "(ILandroid/view/ViewGroup;Z)Landroid/view/View;"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "val v = LayoutInflater.from(viewGroup.context).inflate(R.layout.medtronic_history_item,  //\n                viewGroup, false)", "propertyType": "local"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 134, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.pump.common.defs.PumpHistoryEntryGroup", "kind": "property", "name": "translated"}, "anchorRole": "base", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "entryGroup.translated!!"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(viewGroup.context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 149, "startColumn": 21, "anchor": {"language": "java", "owner": "android.view.LayoutInflater", "kind": "method", "name": "from", "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"], "content": "LayoutInflater.from(viewGroup.context)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.Activity",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/Spinner!",
+          "expectType": "android/widget/Spinner",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 90,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Activity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "findViewById(R.id.medtronic_historytype)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 91,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Activity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "findViewById(R.id.medtronic_historystatus)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "androidx/recyclerview/widget/RecyclerView!",
+          "expectType": "androidx/recyclerview/widget/RecyclerView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 92,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Activity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "findViewById(R.id.medtronic_history_recyclerview)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.LayoutInflater",
+        "kind": "method",
+        "name": "from",
+        "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "LayoutInflater.from(viewGroup.context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 149,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.LayoutInflater",
+            "kind": "method",
+            "name": "from",
+            "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "LayoutInflater.from(viewGroup.context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.LayoutInflater",
+        "kind": "method",
+        "name": "inflate",
+        "descriptor": "(ILandroid/view/ViewGroup;Z)Landroid/view/View;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/view/View",
+          "propertyName": "v",
+          "upperBound": "android/view/View?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 149,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.LayoutInflater",
+            "kind": "method",
+            "name": "inflate",
+            "descriptor": "(ILandroid/view/ViewGroup;Z)Landroid/view/View;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "val v = LayoutInflater.from(viewGroup.context).inflate(R.layout.medtronic_history_item,  //\n                viewGroup, false)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 173,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "itemView.findViewById(R.id.medtronic_history_time)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 174,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "itemView.findViewById(R.id.medtronic_history_source)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 175,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "itemView.findViewById(R.id.medtronic_history_description)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView.OnItemSelectedListener",
+        "kind": "method",
+        "name": "onItemSelected",
+        "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.medtronic.dialog.MedtronicHistoryActivity",
+          "functionName": "onItemSelected",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 103,
+          "startColumn": 66,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onItemSelected",
+            "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView",
+        "kind": "method",
+        "name": "getSelectedItem",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.TypeList",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView",
+            "kind": "method",
+            "name": "getSelectedItem",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "historyTypeSpinner.selectedItem"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.pump.common.defs.PumpHistoryEntryGroup",
+        "kind": "property",
+        "name": "translated"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 134,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.pump.common.defs.PumpHistoryEntryGroup",
+            "kind": "property",
+            "name": "translated"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/dialog/MedtronicHistoryActivity.kt"
+          ],
+          "content": "entryGroup.translated!!"
+        }
+      ]
+    }
+  ]
 }

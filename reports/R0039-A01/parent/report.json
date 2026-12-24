@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:21:14.591336539+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0039-A01/parent/checkout/activity/activity/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:50:09.568782146+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0039-A01/parent/checkout/activity/activity/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,40 +20,74 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
       "Uncertain Nullable Platform Caller": 3,
-      "Uncertain Nullable Platform Expression Usage": 2,
       "Unused Import": 1,
       "Ignored Exception": 2,
       "Use When Instead Of Cascade If": 1,
       "Nullable Passed To Platform Parameter": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 1,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 7
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 29, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 33, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 37, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/os/Bundle.class", "calledFunctionName": "putAll", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 13, "anchor": {"language": "java", "owner": "android.os.Bundle", "kind": "method", "name": "putAll", "descriptor": "(Landroid/os/Bundle;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "putAll(\n            savedInstanceState.getBundle(KEY_COMPONENT_ACTIVITY_PENDING_RESULTS)\n        )"}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "@EnhancedNullability kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 31, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "@EnhancedNullability kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 23, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 101, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "if (Lifecycle.Event.ON_START == event) {\n                keyToCallback[key] = CallbackAndContract(callback, contract)\n                if (parsedPendingResults.containsKey(key)) {\n                    @Suppress(\"UNCHECKED_CAST\")\n                    val parsedPendingResult = parsedPendingResults[key] as O\n                    parsedPendingResults.remove(key)\n                    callback.onActivityResult(parsedPendingResult)\n                }\n                val pendingResult = BundleCompat.getParcelable(pendingResults, key,\n                    ActivityResult::class.java)\n                if (pendingResult != null) {\n                    pendingResults.remove(key)\n                    callback.onActivityResult(\n                        contract.parseResult(\n                            pendingResult.resultCode,\n                            pendingResult.data\n                        )\n                    )\n                }\n            } else if (Lifecycle.Event.ON_STOP == event) {\n                keyToCallback.remove(key)\n            } else if (Lifecycle.Event.ON_DESTROY == event) {\n                unregister(key)\n            }"}
     ],
     "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 140, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 202, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/os/Bundle.class", "calledFunctionName": "putAll", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "key", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 297, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "propertyType": "local"}
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 202, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "throw e"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 140, "startColumn": 21, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "throw e"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.Activity"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
     ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 101, "startColumn": 13, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"]}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 37, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "BundleCompat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 29, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "BundleCompat"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BundleCompat", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 33, "affectedFiles": ["/androidx/activity/result/ActivityResultRegistry.kt"], "content": "BundleCompat"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Bundle",
+        "kind": "method",
+        "name": "putAll",
+        "descriptor": "(Landroid/os/Bundle;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/os/Bundle.class",
+          "calledFunctionName": "putAll",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 294,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Bundle",
+            "kind": "method",
+            "name": "putAll",
+            "descriptor": "(Landroid/os/Bundle;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/activity/result/ActivityResultRegistry.kt"
+          ],
+          "content": "putAll(\n            savedInstanceState.getBundle(KEY_COMPONENT_ACTIVITY_PENDING_RESULTS)\n        )"
+        }
+      ]
+    }
+  ]
 }

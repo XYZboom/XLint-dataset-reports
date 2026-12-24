@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:52:42.500856020+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0185-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:48:23.032714940+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0185-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,19 +21,274 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 9
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 9,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "getNodeUNSAFE", "parameterIndex": 1, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 53, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "geFieldUNSAFE", "parameterIndex": 1, "parameterName": "field", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 60, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "getNodeUNSAFE", "parameterIndex": 0, "parameterName": "f", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 43, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "setNodeUNSAFE", "parameterIndex": 1, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 56, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "getNodeUNSAFE", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 21, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "setNodeUNSAFE", "parameterIndex": 0, "parameterName": "f", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 46, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "geFieldUNSAFE", "parameterIndex": 0, "parameterName": "clazz", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 46, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "setNodeUNSAFE", "parameterIndex": 2, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 64, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "geFieldUNSAFE", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 17, "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "setNodeUNSAFE", "parameterIndex": 2, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 64, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "setNodeUNSAFE", "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "getNodeUNSAFE", "parameterIndex": 1, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 53, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "getNodeUNSAFE", "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "getNodeUNSAFE", "parameterIndex": 0, "parameterName": "f", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "getNodeUNSAFE", "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "setNodeUNSAFE", "parameterIndex": 1, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 56, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "setNodeUNSAFE", "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "getNodeUNSAFE", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 21, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "getNodeUNSAFE", "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "geFieldUNSAFE", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "geFieldUNSAFE", "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "setNodeUNSAFE", "parameterIndex": 0, "parameterName": "f", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "setNodeUNSAFE", "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "geFieldUNSAFE", "parameterIndex": 0, "parameterName": "clazz", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "geFieldUNSAFE", "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.instances.EditorUtils", "functionName": "geFieldUNSAFE", "parameterIndex": 1, "parameterName": "field", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 60, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.instances.EditorUtils", "kind": "method", "name": "geFieldUNSAFE", "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.instances.EditorUtils",
+        "kind": "method",
+        "name": "geFieldUNSAFE",
+        "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "geFieldUNSAFE",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "geFieldUNSAFE",
+            "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "geFieldUNSAFE",
+          "parameterIndex": 0,
+          "parameterName": "clazz",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "geFieldUNSAFE",
+            "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "geFieldUNSAFE",
+          "parameterIndex": 1,
+          "parameterName": "field",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "geFieldUNSAFE",
+            "descriptor": "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.instances.EditorUtils",
+        "kind": "method",
+        "name": "getNodeUNSAFE",
+        "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "getNodeUNSAFE",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 25,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "getNodeUNSAFE",
+            "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "getNodeUNSAFE",
+          "parameterIndex": 0,
+          "parameterName": "f",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 25,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "getNodeUNSAFE",
+            "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "getNodeUNSAFE",
+          "parameterIndex": 1,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 25,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "getNodeUNSAFE",
+            "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.instances.EditorUtils",
+        "kind": "method",
+        "name": "setNodeUNSAFE",
+        "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "setNodeUNSAFE",
+          "parameterIndex": 0,
+          "parameterName": "f",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 39,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "setNodeUNSAFE",
+            "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "setNodeUNSAFE",
+          "parameterIndex": 1,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 39,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "setNodeUNSAFE",
+            "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.instances.EditorUtils",
+          "functionName": "setNodeUNSAFE",
+          "parameterIndex": 2,
+          "parameterName": "value",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 39,
+          "startColumn": 64,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.instances.EditorUtils",
+            "kind": "method",
+            "name": "setNodeUNSAFE",
+            "descriptor": "(Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-core/src/main/java/com/facebook/litho/editor/instances/EditorUtils.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

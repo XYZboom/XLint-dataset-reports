@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:46:09.716725904+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0100-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:32:37.595140579+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0100-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,18 +21,303 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 8
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 8,
+      "AnchorCount": 8,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "setPodSerial", "parameterIndex": 0, "parameterName": "podSerial", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 97, "startColumn": 37, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "getDateTimeString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 12, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "getSuccessConfirmed", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 12, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "successConfirmed", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 23, "startColumn": 21, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "podSerial", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 20, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "setSuccessConfirmed", "parameterIndex": 0, "parameterName": "successConfirmed", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 80, "startColumn": 45, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "compareTo", "parameterIndex": 0, "parameterName": "otherOne", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 50, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "getPodSerial", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 12, "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "successConfirmed", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 23, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "field", "name": "successConfirmed", "descriptor": "Ljava/lang/Boolean;"}, "anchorRole": "field", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "podSerial", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 20, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "field", "name": "podSerial", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "compareTo", "parameterIndex": 0, "parameterName": "otherOne", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 50, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "method", "name": "compareTo", "descriptor": "(Linfo/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity;)I"}, "anchorRole": "parameter", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "setSuccessConfirmed", "parameterIndex": 0, "parameterName": "successConfirmed", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 80, "startColumn": 45, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "method", "name": "setSuccessConfirmed", "descriptor": "(Ljava/lang/Boolean;)V"}, "anchorRole": "parameter", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "getPodSerial", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 12, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "method", "name": "getPodSerial", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "setPodSerial", "parameterIndex": 0, "parameterName": "podSerial", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 97, "startColumn": 37, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "method", "name": "setPodSerial", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "getDateTimeString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 12, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "method", "name": "getDateTimeString", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "functionName": "getSuccessConfirmed", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 12, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity", "kind": "method", "name": "getSuccessConfirmed", "descriptor": "()Ljava/lang/Boolean;"}, "anchorRole": "return", "affectedFiles": ["/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "field",
+        "name": "podSerial",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "podSerial",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 22,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "field",
+            "name": "podSerial",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "field",
+        "name": "successConfirmed",
+        "descriptor": "Ljava/lang/Boolean;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "successConfirmed",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 23,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "field",
+            "name": "successConfirmed",
+            "descriptor": "Ljava/lang/Boolean;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "method",
+        "name": "compareTo",
+        "descriptor": "(Linfo/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "compareTo",
+          "parameterIndex": 0,
+          "parameterName": "otherOne",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 102,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "method",
+            "name": "compareTo",
+            "descriptor": "(Linfo/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "method",
+        "name": "getDateTimeString",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "getDateTimeString",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 44,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "method",
+            "name": "getDateTimeString",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "method",
+        "name": "getPodSerial",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "getPodSerial",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 93,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "method",
+            "name": "getPodSerial",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "method",
+        "name": "getSuccessConfirmed",
+        "descriptor": "()Ljava/lang/Boolean;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "getSuccessConfirmed",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "method",
+            "name": "getSuccessConfirmed",
+            "descriptor": "()Ljava/lang/Boolean;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "method",
+        "name": "setPodSerial",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "setPodSerial",
+          "parameterIndex": 0,
+          "parameterName": "podSerial",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 97,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "method",
+            "name": "setPodSerial",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+        "kind": "method",
+        "name": "setSuccessConfirmed",
+        "descriptor": "(Ljava/lang/Boolean;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+          "functionName": "setSuccessConfirmed",
+          "parameterIndex": 0,
+          "parameterName": "successConfirmed",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 80,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.omnipod.eros.history.database.ErosHistoryRecordEntity",
+            "kind": "method",
+            "name": "setSuccessConfirmed",
+            "descriptor": "(Ljava/lang/Boolean;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/pump/omnipod-eros/src/main/java/info/nightscout/androidaps/plugins/pump/omnipod/eros/history/database/ErosHistoryRecordEntity.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:46:29.740462229+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-oxzxh46t/R0147-A01/parent/checkout/facebook-common/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:47:11.202872381+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0147-A01/parent/checkout/facebook-common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,86 +21,1478 @@
     },
     "IssueStatistics": {
       "Complex Kotlin Function": 2,
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 21,
+      "Uncertain Nullable Platform Type In Property": 5,
+      "Uncertain Nullable Platform Caller": 47,
       "Uncertain Nullable Platform Expression Usage": 1,
       "Unused Import": 6,
       "Use When Instead Of Cascade If": 3,
-      "Nullable Passed To Platform Parameter": 5,
+      "Nullable Passed To Platform Parameter": 4,
       "Kotlin Inherit Java Nullability Inconsistency": 16
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 46,
+      "AnchorCount": 27,
+      "UnanchoredIssueCount": 38
     }
   },
   "Issues": {
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageStarted", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 565, "startColumn": 60, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedError", "parameterIndices": [3], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 549, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageStarted", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 565, "startColumn": 47, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedSslError", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 555, "startColumn": 37, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedError", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 548, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedSslError", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 555, "startColumn": 52, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.UploadStagingResourcesTask", "functionName": "doInBackground", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 699, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog", "functionName": "onWindowAttributesChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 42, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageStarted", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 565, "startColumn": 32, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog", "functionName": "onCreate", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 293, "startColumn": 25, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "shouldOverrideUrlLoading", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 488, "startColumn": 43, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "shouldOverrideUrlLoading", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 488, "startColumn": 58, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageFinished", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 573, "startColumn": 48, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedSslError", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 555, "startColumn": 78, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageFinished", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 573, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedError", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 546, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parsedURL", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 492, "startColumn": 82, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 810, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 43, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "task", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 710, "startColumn": 15, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "checkNotNull(crossImageView).drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 24, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 716, "startColumn": 26, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.packageManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 822, "startColumn": 13, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "display", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 350, "startColumn": 5, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "v", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 477, "startColumn": 13, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 43, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 437, "startColumn": 25, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "u", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 341, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 437, "startColumn": 55, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parsedURL", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 492, "startColumn": 12, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "u", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 342, "startColumn": 34, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "v", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 476, "startColumn": 16, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 810, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "checkNotNull(crossImageView).drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 781, "startColumn": 24, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ai.metaData", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 831, "startColumn": 27, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "task", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 750, "startColumn": 11, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 437, "startColumn": 55, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "v", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 477, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog", "kind": "method", "name": "setUpWebView", "descriptor": "(Int):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "v"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "task", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 750, "startColumn": 11, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask", "kind": "method", "name": "doInBackground", "descriptor": "(Void):Array<String?>?"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "task"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.packageManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 822, "startColumn": 13, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getPackageManager", "descriptor": "()Landroid/content/pm/PackageManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "context.packageManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FacebookRequestError", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 507, "startColumn": 25, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "FacebookRequestError"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "u", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 342, "startColumn": 34, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "parse", "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "u"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "data", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 734, "startColumn": 23, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.doInBackground", "kind": "property", "name": "data"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "data"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 530, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 679, "startColumn": 31, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "checkNotNull(crossImageView).drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 781, "startColumn": 24, "anchor": {"language": "java", "owner": "android.widget.ImageView", "kind": "method", "name": "getDrawable", "descriptor": "()Landroid/graphics/drawable/Drawable;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "checkNotNull(crossImageView).drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 716, "startColumn": 26, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "parse", "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "uri"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LoginTargetApp", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 213, "startColumn": 13, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "LoginTargetApp"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FacebookRequestError", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 518, "startColumn": 26, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "FacebookRequestError"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "display", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 350, "startColumn": 5, "anchor": {"language": "java", "owner": "android.view.WindowManager", "kind": "method", "name": "getDefaultDisplay", "descriptor": "()Landroid/view/Display;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "display"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 723, "startColumn": 31, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask", "kind": "method", "name": "doInBackground", "descriptor": "(Void):Array<String?>?"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "v", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 476, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog", "kind": "method", "name": "setUpWebView", "descriptor": "(Int):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "v"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 43, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 43, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "u", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 341, "startColumn": 33, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "parse", "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "u"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 437, "startColumn": 25, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "context.resources"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "checkNotNull(crossImageView).drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 24, "anchor": {"language": "java", "owner": "android.widget.ImageView", "kind": "method", "name": "getDrawable", "descriptor": "()Landroid/graphics/drawable/Drawable;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "checkNotNull(crossImageView).drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 37, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parsedURL", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 492, "startColumn": 82, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "parse", "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "parsedURL"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 26, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FacebookRequestError", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 513, "startColumn": 17, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "FacebookRequestError"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "task", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 710, "startColumn": 15, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask", "kind": "method", "name": "doInBackground", "descriptor": "(Void):Array<String?>?"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "task"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ai.metaData", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 831, "startColumn": 27, "anchor": {"language": "java", "owner": "android.content.pm.PackageItemInfo", "kind": "field", "name": "metaData", "descriptor": "Landroid/os/Bundle;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ai.metaData"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 780, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.onPostExecute", "kind": "property", "name": "uri"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "uri"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 778, "startColumn": 44, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 732, "startColumn": 23, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask", "kind": "method", "name": "doInBackground", "descriptor": "(Void):Array<String?>?"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 810, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "R.style"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 677, "startColumn": 31, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 26, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 14, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "b", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 342, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.parseResponseUri", "kind": "property", "name": "b"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "b"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 437, "startColumn": 55, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Logger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 787, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "Logger"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LoginTargetApp", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 844, "startColumn": 60, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "LoginTargetApp"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 52, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 219, "startColumn": 50, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 437, "startColumn": 55, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parsedURL", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 492, "startColumn": 12, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "parse", "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "parsedURL"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 810, "startColumn": 33, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 676, "startColumn": 31, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 25, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 26, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "GraphRequest", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 721, "startColumn": 15, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "GraphRequest"}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 493, "startColumn": 7, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 391, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 516, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 493, "startColumn": 7, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "if (url.startsWith(expectedRedirectUrl)) {\n        val values = parseResponseUri(url)\n        var error = values.getString(\"error\")\n        if (error == null) {\n          error = values.getString(\"error_type\")\n        }\n        var errorMessage = values.getString(\"error_msg\")\n        if (errorMessage == null) {\n          errorMessage = values.getString(\"error_message\")\n        }\n        if (errorMessage == null) {\n          errorMessage = values.getString(\"error_description\")\n        }\n        val errorCodeString = values.getString(\"error_code\")\n        var errorCode = FacebookRequestError.INVALID_ERROR_CODE\n        if (errorCodeString !== null && !isNullOrEmpty(errorCodeString)) {\n          errorCode =\n              try {\n                errorCodeString.toInt()\n              } catch (ex: NumberFormatException) {\n                FacebookRequestError.INVALID_ERROR_CODE\n              }\n        }\n        if (isNullOrEmpty(error) &&\n            isNullOrEmpty(errorMessage) &&\n            errorCode == FacebookRequestError.INVALID_ERROR_CODE) {\n          sendSuccessToListener(values)\n        } else if (error != null &&\n            (error == \"access_denied\" || error == \"OAuthAccessDeniedException\")) {\n          cancel()\n        } else if (errorCode == API_EC_DIALOG_CANCEL) {\n          cancel()\n        } else {\n          val requestError = FacebookRequestError(errorCode, error, errorMessage)\n          sendErrorToListener(FacebookServiceException(requestError, errorMessage))\n        }\n        return true\n      } else if (url.startsWith(ServerProtocol.DIALOG_CANCEL_URI)) {\n        cancel()\n        return true\n      } else if (isPlatformDialogURL || url.contains(DISPLAY_TOUCH)) {\n        return false\n      }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 391, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "if (scaledSize <= noPaddingSize) {\n          1.0\n        } else if (scaledSize >= maxPaddingSize) {\n          MIN_SCALE_FACTOR\n        } else {\n          // between the noPadding and maxPadding widths, we take a linear reduction to go from 100%\n          // of screen size down to MIN_SCALE_FACTOR\n          (MIN_SCALE_FACTOR +\n              (maxPaddingSize - scaledSize).toDouble() /\n                  (maxPaddingSize - noPaddingSize).toDouble() * (1.0 - MIN_SCALE_FACTOR))\n        }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 516, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "if (isNullOrEmpty(error) &&\n            isNullOrEmpty(errorMessage) &&\n            errorCode == FacebookRequestError.INVALID_ERROR_CODE) {\n          sendSuccessToListener(values)\n        } else if (error != null &&\n            (error == \"access_denied\" || error == \"OAuthAccessDeniedException\")) {\n          cancel()\n        } else if (errorCode == API_EC_DIALOG_CANCEL) {\n          cancel()\n        } else {\n          val requestError = FacebookRequestError(errorCode, error, errorMessage)\n          sendErrorToListener(FacebookServiceException(requestError, errorMessage))\n        }"}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "shouldOverrideUrlLoading", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 488, "startColumn": 43, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "shouldOverrideUrlLoading", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageStarted", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 565, "startColumn": 47, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onPageStarted", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageFinished", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 573, "startColumn": 48, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onPageFinished", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedSslError", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 555, "startColumn": 78, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onReceivedSslError", "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageStarted", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 565, "startColumn": 32, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onPageStarted", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "shouldOverrideUrlLoading", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 488, "startColumn": 58, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "shouldOverrideUrlLoading", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog", "functionName": "onWindowAttributesChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 42, "anchor": {"language": "java", "owner": "android.app.Dialog", "kind": "method", "name": "onWindowAttributesChanged", "descriptor": "(Landroid/view/WindowManager$LayoutParams;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog", "functionName": "onCreate", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 293, "startColumn": 25, "anchor": {"language": "java", "owner": "android.app.Dialog", "kind": "method", "name": "onCreate", "descriptor": "(Landroid/os/Bundle;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageFinished", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 573, "startColumn": 33, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onPageFinished", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.UploadStagingResourcesTask", "functionName": "doInBackground", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 699, "startColumn": 33, "anchor": {"language": "java", "owner": "android.os.AsyncTask", "kind": "method", "name": "doInBackground", "descriptor": "([Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedError", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 546, "startColumn": 9, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onReceivedError", "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedError", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 548, "startColumn": 9, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onReceivedError", "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedError", "parameterIndex": 3, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 549, "startColumn": 9, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onReceivedError", "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onPageStarted", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 565, "startColumn": 60, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onPageStarted", "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedSslError", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 555, "startColumn": 37, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onReceivedSslError", "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient", "functionName": "onReceivedSslError", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 555, "startColumn": 52, "anchor": {"language": "java", "owner": "android.webkit.WebViewClient", "kind": "method", "name": "onReceivedSslError", "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/view/WindowManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 347, "startColumn": 14, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getSystemService", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "context.getSystemService(Context.WINDOW_SERVICE)"}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-29/android.jar!/android/net/Uri.class", "calledFunctionName": "parse", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 340, "startColumn": 23, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-29/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 482, "startColumn": 30, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/util/regex/Pattern.class", "calledFunctionName": "matches", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 492, "startColumn": 82, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-oxzxh46t/R0147-A01/parent/checkout/facebook-common/src/main/java/com/facebook/share/internal/ShareInternalUtility.java", "calledFunctionName": "newUploadStagingResourceWithImageRequest", "calledFunctionStartLine": 636, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 743, "startColumn": 23, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-29/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 328, "startColumn": 9, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/77edcf7271d1c75cb2384b73803f24ee595fdbf824a80138a6eb826035d85e6d/android.jar!/android/net/Uri.class", "calledFunctionName": "parse", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 340, "startColumn": 23, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "parse", "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "parse(urlString)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/regex/Pattern.class", "calledFunctionName": "matches", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 492, "startColumn": 82, "anchor": {"language": "java", "owner": "java.util.regex.Pattern", "kind": "method", "name": "matches", "descriptor": "(Ljava/lang/String;Ljava/lang/CharSequence;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "matches(PLATFORM_DIALOG_PATH_REGEX, parsedURL.path)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/77edcf7271d1c75cb2384b73803f24ee595fdbf824a80138a6eb826035d85e6d/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 482, "startColumn": 30, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "addView", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "addView(webView)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/77edcf7271d1c75cb2384b73803f24ee595fdbf824a80138a6eb826035d85e6d/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 328, "startColumn": 9, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "addView", "descriptor": "(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "addView(\n        crossImageView,\n        ViewGroup.LayoutParams(\n            ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT))"}
+    ],
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.doInBackground(p0)", "layer": "MEMBER", "valueParamList": ["p0"], "startLine": 699, "startColumn": 5, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 19, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.facebook.internal.WebDialog.DialogWebViewClient.shouldOverrideUrlLoading(view,url)", "layer": "MEMBER", "valueParamList": ["view", "url"], "startLine": 488, "startColumn": 5, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: com_facebook_activity_theme", "propertyName": "DEFAULT_THEME", "upperBound": "ERROR CLASS: Unresolved name: com_facebook_activity_theme", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 810, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.Companion", "kind": "property", "name": "DEFAULT_THEME"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "private val DEFAULT_THEME = R.style.com_facebook_activity_theme", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: isChromeOS", "propertyName": "isChromeOS", "upperBound": "ERROR CLASS: Unresolved name: isChromeOS", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 194, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.facebook.internal", "kind": "property", "name": "isChromeOS"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "val isChromeOS = isChromeOS(context)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: plus, [kotlin/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/sequences/plus, kotlin/text/plus]", "propertyName": "LOG_TAG", "upperBound": "ERROR CLASS: Ambiguity: plus, [kotlin/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/sequences/plus, kotlin/text/plus]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 787, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.Companion", "kind": "property", "name": "LOG_TAG"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "private const val LOG_TAG = Logger.LOG_TAG_BASE + \"WebDialog\"", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: parseUrlQueryString", "propertyName": "b", "upperBound": "ERROR CLASS: Unresolved name: parseUrlQueryString", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 341, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog.parseResponseUri", "kind": "property", "name": "b"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "val b = parseUrlQueryString(u.query)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: DIALOG_REDIRECT_URI", "propertyName": "expectedRedirectUrl", "upperBound": "ERROR CLASS: Unresolved name: DIALOG_REDIRECT_URI", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 100, "startColumn": 3, "anchor": {"language": "kotlin", "owner": "com.facebook.internal.WebDialog", "kind": "property", "name": "expectedRedirectUrl"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "content": "private var expectedRedirectUrl = ServerProtocol.DIALOG_REDIRECT_URI", "propertyType": "member"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.util.DisplayMetrics"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.CountDownLatch"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 85, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.LinearLayout"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 48, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.facebook.FacebookDialogException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 53, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ConcurrentLinkedQueue"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 84, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.json.JSONArray"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 87, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
-    ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 19, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.facebook.internal.WebDialog.DialogWebViewClient.shouldOverrideUrlLoading(view,url)", "layer": "MEMBER", "valueParamList": ["view", "url"], "startLine": 488, "startColumn": 5, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.doInBackground(p0)", "layer": "MEMBER", "valueParamList": ["p0"], "startLine": 699, "startColumn": 5, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/view/WindowManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 347, "startColumn": 14, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: com_facebook_activity_theme", "propertyName": "DEFAULT_THEME", "upperBound": "ERROR CLASS: Unresolved name: com_facebook_activity_theme", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 810, "startColumn": 5, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"], "propertyType": "member"}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.json.JSONArray"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 87, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.LinearLayout"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 48, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ConcurrentLinkedQueue"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 84, "startColumn": 1, "affectedFiles": ["/com/facebook/internal/WebDialog.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.Dialog",
+        "kind": "method",
+        "name": "onCreate",
+        "descriptor": "(Landroid/os/Bundle;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog",
+          "functionName": "onCreate",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 293,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Dialog",
+            "kind": "method",
+            "name": "onCreate",
+            "descriptor": "(Landroid/os/Bundle;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.Dialog",
+        "kind": "method",
+        "name": "onWindowAttributesChanged",
+        "descriptor": "(Landroid/view/WindowManager$LayoutParams;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog",
+          "functionName": "onWindowAttributesChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 284,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Dialog",
+            "kind": "method",
+            "name": "onWindowAttributesChanged",
+            "descriptor": "(Landroid/view/WindowManager$LayoutParams;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getPackageManager",
+        "descriptor": "()Landroid/content/pm/PackageManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.packageManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 822,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getPackageManager",
+            "descriptor": "()Landroid/content/pm/PackageManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "context.packageManager"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getResources",
+        "descriptor": "()Landroid/content/res/Resources;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 437,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "context.resources"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getSystemService",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "android/view/WindowManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 347,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getSystemService",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "context.getSystemService(Context.WINDOW_SERVICE)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.pm.PackageItemInfo",
+        "kind": "field",
+        "name": "metaData",
+        "descriptor": "Landroid/os/Bundle;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ai.metaData",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 831,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.pm.PackageItemInfo",
+            "kind": "field",
+            "name": "metaData",
+            "descriptor": "Landroid/os/Bundle;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "ai.metaData"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.net.Uri",
+        "kind": "method",
+        "name": "parse",
+        "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+      },
+      "issueCount": 6,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/77edcf7271d1c75cb2384b73803f24ee595fdbf824a80138a6eb826035d85e6d/android.jar!/android/net/Uri.class",
+          "calledFunctionName": "parse",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 340,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "parse",
+            "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "parse(urlString)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "u",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 341,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "parse",
+            "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "u"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "u",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 342,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "parse",
+            "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "u"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parsedURL",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 492,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "parse",
+            "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "parsedURL"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parsedURL",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 492,
+          "startColumn": 82,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "parse",
+            "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "parsedURL"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "uri",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 716,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "parse",
+            "descriptor": "(Ljava/lang/String;)Landroid/net/Uri;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "uri"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.AsyncTask",
+        "kind": "method",
+        "name": "doInBackground",
+        "descriptor": "([Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.UploadStagingResourcesTask",
+          "functionName": "doInBackground",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 699,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.AsyncTask",
+            "kind": "method",
+            "name": "doInBackground",
+            "descriptor": "([Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "addView",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/77edcf7271d1c75cb2384b73803f24ee595fdbf824a80138a6eb826035d85e6d/android.jar!/android/view/ViewGroup.class",
+          "calledFunctionName": "addView",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 482,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "addView",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "addView(webView)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "addView",
+        "descriptor": "(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/77edcf7271d1c75cb2384b73803f24ee595fdbf824a80138a6eb826035d85e6d/android.jar!/android/view/ViewGroup.class",
+          "calledFunctionName": "addView",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 328,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "addView",
+            "descriptor": "(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "addView(\n        crossImageView,\n        ViewGroup.LayoutParams(\n            ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT))"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.WindowManager",
+        "kind": "method",
+        "name": "getDefaultDisplay",
+        "descriptor": "()Landroid/view/Display;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "display",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 350,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.WindowManager",
+            "kind": "method",
+            "name": "getDefaultDisplay",
+            "descriptor": "()Landroid/view/Display;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "display"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.WebViewClient",
+        "kind": "method",
+        "name": "onPageFinished",
+        "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onPageFinished",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 573,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onPageFinished",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onPageFinished",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 573,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onPageFinished",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.WebViewClient",
+        "kind": "method",
+        "name": "onPageStarted",
+        "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onPageStarted",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 565,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onPageStarted",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onPageStarted",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 565,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onPageStarted",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onPageStarted",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 565,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onPageStarted",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;Landroid/graphics/Bitmap;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.WebViewClient",
+        "kind": "method",
+        "name": "onReceivedError",
+        "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onReceivedError",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 546,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onReceivedError",
+            "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onReceivedError",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 548,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onReceivedError",
+            "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onReceivedError",
+          "parameterIndex": 3,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 549,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onReceivedError",
+            "descriptor": "(Landroid/webkit/WebView;ILjava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.WebViewClient",
+        "kind": "method",
+        "name": "onReceivedSslError",
+        "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onReceivedSslError",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 555,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onReceivedSslError",
+            "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onReceivedSslError",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 555,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onReceivedSslError",
+            "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "onReceivedSslError",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 555,
+          "startColumn": 78,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "onReceivedSslError",
+            "descriptor": "(Landroid/webkit/WebView;Landroid/webkit/SslErrorHandler;Landroid/net/http/SslError;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.WebViewClient",
+        "kind": "method",
+        "name": "shouldOverrideUrlLoading",
+        "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)Z"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "shouldOverrideUrlLoading",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 488,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "shouldOverrideUrlLoading",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.internal.WebDialog.DialogWebViewClient",
+          "functionName": "shouldOverrideUrlLoading",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 488,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.WebViewClient",
+            "kind": "method",
+            "name": "shouldOverrideUrlLoading",
+            "descriptor": "(Landroid/webkit/WebView;Ljava/lang/String;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.ImageView",
+        "kind": "method",
+        "name": "getDrawable",
+        "descriptor": "()Landroid/graphics/drawable/Drawable;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "checkNotNull(crossImageView).drawable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 320,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.ImageView",
+            "kind": "method",
+            "name": "getDrawable",
+            "descriptor": "()Landroid/graphics/drawable/Drawable;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "checkNotNull(crossImageView).drawable"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "checkNotNull(crossImageView).drawable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 781,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.ImageView",
+            "kind": "method",
+            "name": "getDrawable",
+            "descriptor": "()Landroid/graphics/drawable/Drawable;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "checkNotNull(crossImageView).drawable"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.regex.Pattern",
+        "kind": "method",
+        "name": "matches",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/CharSequence;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/regex/Pattern.class",
+          "calledFunctionName": "matches",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 492,
+          "startColumn": 82,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Pattern",
+            "kind": "method",
+            "name": "matches",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/CharSequence;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "matches(PLATFORM_DIALOG_PATH_REGEX, parsedURL.path)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog.Companion",
+        "kind": "property",
+        "name": "DEFAULT_THEME"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: com_facebook_activity_theme",
+          "propertyName": "DEFAULT_THEME",
+          "upperBound": "ERROR CLASS: Unresolved name: com_facebook_activity_theme",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 810,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.Companion",
+            "kind": "property",
+            "name": "DEFAULT_THEME"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "private val DEFAULT_THEME = R.style.com_facebook_activity_theme",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog.Companion",
+        "kind": "property",
+        "name": "LOG_TAG"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Ambiguity: plus, [kotlin/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/sequences/plus, kotlin/text/plus]",
+          "propertyName": "LOG_TAG",
+          "upperBound": "ERROR CLASS: Ambiguity: plus, [kotlin/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/collections/plus, kotlin/sequences/plus, kotlin/text/plus]",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 787,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.Companion",
+            "kind": "property",
+            "name": "LOG_TAG"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "private const val LOG_TAG = Logger.LOG_TAG_BASE + \"WebDialog\"",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.doInBackground",
+        "kind": "property",
+        "name": "data"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "data",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 734,
+          "startColumn": 23,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.doInBackground",
+            "kind": "property",
+            "name": "data"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "data"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.onPostExecute",
+        "kind": "property",
+        "name": "uri"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "uri",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 780,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask.onPostExecute",
+            "kind": "property",
+            "name": "uri"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "uri"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask",
+        "kind": "method",
+        "name": "doInBackground",
+        "descriptor": "(Void):Array<String?>?"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "task",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 710,
+          "startColumn": 15,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask",
+            "kind": "method",
+            "name": "doInBackground",
+            "descriptor": "(Void):Array<String?>?"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "task"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 723,
+          "startColumn": 31,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask",
+            "kind": "method",
+            "name": "doInBackground",
+            "descriptor": "(Void):Array<String?>?"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 732,
+          "startColumn": 23,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask",
+            "kind": "method",
+            "name": "doInBackground",
+            "descriptor": "(Void):Array<String?>?"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "task",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 750,
+          "startColumn": 11,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.UploadStagingResourcesTask",
+            "kind": "method",
+            "name": "doInBackground",
+            "descriptor": "(Void):Array<String?>?"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "task"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog.parseResponseUri",
+        "kind": "property",
+        "name": "b"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "b",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 342,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.parseResponseUri",
+            "kind": "property",
+            "name": "b"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "b"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: parseUrlQueryString",
+          "propertyName": "b",
+          "upperBound": "ERROR CLASS: Unresolved name: parseUrlQueryString",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 341,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog.parseResponseUri",
+            "kind": "property",
+            "name": "b"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "val b = parseUrlQueryString(u.query)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog",
+        "kind": "method",
+        "name": "setUpWebView",
+        "descriptor": "(Int):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "v",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 476,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog",
+            "kind": "method",
+            "name": "setUpWebView",
+            "descriptor": "(Int):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "v"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "v",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 477,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog",
+            "kind": "method",
+            "name": "setUpWebView",
+            "descriptor": "(Int):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "v"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal.WebDialog",
+        "kind": "property",
+        "name": "expectedRedirectUrl"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: DIALOG_REDIRECT_URI",
+          "propertyName": "expectedRedirectUrl",
+          "upperBound": "ERROR CLASS: Unresolved name: DIALOG_REDIRECT_URI",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 100,
+          "startColumn": 3,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal.WebDialog",
+            "kind": "property",
+            "name": "expectedRedirectUrl"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "private var expectedRedirectUrl = ServerProtocol.DIALOG_REDIRECT_URI",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.internal",
+        "kind": "property",
+        "name": "isChromeOS"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: isChromeOS",
+          "propertyName": "isChromeOS",
+          "upperBound": "ERROR CLASS: Unresolved name: isChromeOS",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 194,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.internal",
+            "kind": "property",
+            "name": "isChromeOS"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/internal/WebDialog.kt"
+          ],
+          "content": "val isChromeOS = isChromeOS(context)",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

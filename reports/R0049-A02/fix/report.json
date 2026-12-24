@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:33:56.091142602+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0049-A01/fix/checkout/appactions/interaction/interaction-capabilities-safety/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:44:17.970882395+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-m1oltwex/R0049-A02/fix/checkout/appactions/interaction/interaction-capabilities-safety/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,22 +23,198 @@
       "Uncertain Nullable Platform Type In Property": 1,
       "Uncertain Nullable Platform Caller": 6,
       "Uncertain Nullable Platform Expression Usage": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 3
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TypeConverters", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 36, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Value.newBuilder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 32, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Value.newBuilder().setStringValue(status)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 32, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ParamValue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 20, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "output", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 50, "startColumn": 45, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ActionSpecBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 41, "startColumn": 5, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ParamValue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 20, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "ParamValue"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "output", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 50, "startColumn": 45, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "output"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ActionSpecBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 41, "startColumn": 5, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "ActionSpecBuilder"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Value.newBuilder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 32, "anchor": {"language": "java", "owner": "com.google.protobuf.Value", "kind": "method", "name": "newBuilder", "descriptor": "()Lcom/google/protobuf/Value$Builder;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "Value.newBuilder()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Value.newBuilder().setStringValue(status)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 32, "anchor": {"language": "java", "owner": "com.google.protobuf.Value.Builder", "kind": "method", "name": "setStringValue", "descriptor": "(Ljava/lang/String;)Lcom/google/protobuf/Value$Builder;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "Value.newBuilder().setStringValue(status)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TypeConverters", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 36, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "TypeConverters"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/protobuf/Value!", "expectType": "com/google/protobuf/Value", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 32, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/protobuf/Value!", "expectType": "com/google/protobuf/Value", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 32, "anchor": {"language": "java", "owner": "com.google.protobuf.GeneratedMessageLite.Builder", "kind": "method", "name": "build", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "Value.newBuilder().setStringValue(status).build()"}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: build", "propertyName": "ACTION_SPEC", "upperBound": "ERROR CLASS: Unresolved name: build", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 40, "startColumn": 1, "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "propertyType": "topLevel"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: build", "propertyName": "ACTION_SPEC", "upperBound": "ERROR CLASS: Unresolved name: build", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 40, "startColumn": 1, "anchor": {"language": "kotlin", "owner": "androidx.appactions.interaction.capabilities.safety", "kind": "property", "name": "ACTION_SPEC"}, "anchorRole": "property", "affectedFiles": ["/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"], "content": "private val ACTION_SPEC =\n    ActionSpecBuilder.ofCapabilityNamed(CAPABILITY_NAME)\n        .setDescriptor(StartEmergencySharing.Property::class.java)\n        .setArgument(\n            StartEmergencySharing.Argument::class.java,\n            StartEmergencySharing.Argument::Builder\n        )\n        .setOutput(StartEmergencySharing.Output::class.java)\n        .bindOptionalOutput(\n            \"executionStatus\",\n            { output -> Optional.ofNullable(output.executionStatus) },\n            StartEmergencySharing.ExecutionStatus::toParamValue,\n        )\n        .build()", "propertyType": "topLevel"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.protobuf.GeneratedMessageLite.Builder",
+        "kind": "method",
+        "name": "build",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/protobuf/Value!",
+          "expectType": "com/google/protobuf/Value",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 159,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.protobuf.GeneratedMessageLite.Builder",
+            "kind": "method",
+            "name": "build",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"
+          ],
+          "content": "Value.newBuilder().setStringValue(status).build()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.protobuf.Value.Builder",
+        "kind": "method",
+        "name": "setStringValue",
+        "descriptor": "(Ljava/lang/String;)Lcom/google/protobuf/Value$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Value.newBuilder().setStringValue(status)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 159,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.protobuf.Value.Builder",
+            "kind": "method",
+            "name": "setStringValue",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/protobuf/Value$Builder;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"
+          ],
+          "content": "Value.newBuilder().setStringValue(status)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.protobuf.Value",
+        "kind": "method",
+        "name": "newBuilder",
+        "descriptor": "()Lcom/google/protobuf/Value$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Value.newBuilder()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 159,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.protobuf.Value",
+            "kind": "method",
+            "name": "newBuilder",
+            "descriptor": "()Lcom/google/protobuf/Value$Builder;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"
+          ],
+          "content": "Value.newBuilder()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "output",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 50,
+          "startColumn": 45,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"
+          ],
+          "content": "output"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.appactions.interaction.capabilities.safety",
+        "kind": "property",
+        "name": "ACTION_SPEC"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: build",
+          "propertyName": "ACTION_SPEC",
+          "upperBound": "ERROR CLASS: Unresolved name: build",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 40,
+          "startColumn": 1,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.appactions.interaction.capabilities.safety",
+            "kind": "property",
+            "name": "ACTION_SPEC"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/appactions/interaction/capabilities/safety/StartEmergencySharing.kt"
+          ],
+          "content": "private val ACTION_SPEC =\n    ActionSpecBuilder.ofCapabilityNamed(CAPABILITY_NAME)\n        .setDescriptor(StartEmergencySharing.Property::class.java)\n        .setArgument(\n            StartEmergencySharing.Argument::class.java,\n            StartEmergencySharing.Argument::Builder\n        )\n        .setOutput(StartEmergencySharing.Output::class.java)\n        .bindOptionalOutput(\n            \"executionStatus\",\n            { output -> Optional.ofNullable(output.executionStatus) },\n            StartEmergencySharing.ExecutionStatus::toParamValue,\n        )\n        .build()",
+          "propertyType": "topLevel"
+        }
+      ]
+    }
+  ]
 }

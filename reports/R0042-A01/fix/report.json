@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T22:03:22.505851600+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-6uifi8mm/R0042-A01/fix/checkout/bluetooth/bluetooth/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:54:35.069748413+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0042-A01/fix/checkout/bluetooth/bluetooth/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,21 +23,203 @@
       "Uncertain Nullable Platform Expression Usage": 3,
       "Unused Import": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 2
     }
   },
   "Issues": {
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.bluetooth.le.ScanCallback"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.ParcelUuid"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
-    ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.bluetooth.BluetoothLe", "functionName": "onStartSuccess", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 82, "startColumn": 41, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.bluetooth.BluetoothLe", "functionName": "onScanResult", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 133, "startColumn": 58, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.bluetooth.BluetoothLe", "functionName": "onScanResult", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 133, "startColumn": 58, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanCallback", "kind": "method", "name": "onScanResult", "descriptor": "(ILandroid/bluetooth/le/ScanResult;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.bluetooth.BluetoothLe", "functionName": "onStartSuccess", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 82, "startColumn": 41, "anchor": {"language": "java", "owner": "android.bluetooth.le.AdvertiseCallback", "kind": "method", "name": "onStartSuccess", "descriptor": "(Landroid/bluetooth/le/AdvertiseSettings;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 17, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 17, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 17, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 17, "anchor": {"language": "java", "owner": "android.bluetooth.le.AdvertiseData.Builder", "kind": "method", "name": "addServiceData", "descriptor": "(Landroid/os/ParcelUuid;[B)Landroid/bluetooth/le/AdvertiseData$Builder;"}, "anchorRole": "return", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"], "content": "addServiceData(ParcelUuid(it.key), it.value)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 17, "anchor": {"language": "java", "owner": "android.bluetooth.le.AdvertiseData.Builder", "kind": "method", "name": "addManufacturerData", "descriptor": "(I[B)Landroid/bluetooth/le/AdvertiseData$Builder;"}, "anchorRole": "return", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"], "content": "addManufacturerData(it.key, it.value)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/AdvertiseData.Builder!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 17, "anchor": {"language": "java", "owner": "android.bluetooth.le.AdvertiseData.Builder", "kind": "method", "name": "addServiceUuid", "descriptor": "(Landroid/os/ParcelUuid;)Landroid/bluetooth/le/AdvertiseData$Builder;"}, "anchorRole": "return", "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"], "content": "addServiceUuid(ParcelUuid(it))"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.ParcelUuid"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.bluetooth.le.ScanCallback"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/androidx/bluetooth/BluetoothLe.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.AdvertiseCallback",
+        "kind": "method",
+        "name": "onStartSuccess",
+        "descriptor": "(Landroid/bluetooth/le/AdvertiseSettings;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.bluetooth.BluetoothLe",
+          "functionName": "onStartSuccess",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 82,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.AdvertiseCallback",
+            "kind": "method",
+            "name": "onStartSuccess",
+            "descriptor": "(Landroid/bluetooth/le/AdvertiseSettings;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/bluetooth/BluetoothLe.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.AdvertiseData.Builder",
+        "kind": "method",
+        "name": "addManufacturerData",
+        "descriptor": "(I[B)Landroid/bluetooth/le/AdvertiseData$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/bluetooth/le/AdvertiseData.Builder!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.AdvertiseData.Builder",
+            "kind": "method",
+            "name": "addManufacturerData",
+            "descriptor": "(I[B)Landroid/bluetooth/le/AdvertiseData$Builder;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/bluetooth/BluetoothLe.kt"
+          ],
+          "content": "addManufacturerData(it.key, it.value)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.AdvertiseData.Builder",
+        "kind": "method",
+        "name": "addServiceData",
+        "descriptor": "(Landroid/os/ParcelUuid;[B)Landroid/bluetooth/le/AdvertiseData$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/bluetooth/le/AdvertiseData.Builder!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 102,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.AdvertiseData.Builder",
+            "kind": "method",
+            "name": "addServiceData",
+            "descriptor": "(Landroid/os/ParcelUuid;[B)Landroid/bluetooth/le/AdvertiseData$Builder;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/bluetooth/BluetoothLe.kt"
+          ],
+          "content": "addServiceData(ParcelUuid(it.key), it.value)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.AdvertiseData.Builder",
+        "kind": "method",
+        "name": "addServiceUuid",
+        "descriptor": "(Landroid/os/ParcelUuid;)Landroid/bluetooth/le/AdvertiseData$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/bluetooth/le/AdvertiseData.Builder!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 108,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.AdvertiseData.Builder",
+            "kind": "method",
+            "name": "addServiceUuid",
+            "descriptor": "(Landroid/os/ParcelUuid;)Landroid/bluetooth/le/AdvertiseData$Builder;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/bluetooth/BluetoothLe.kt"
+          ],
+          "content": "addServiceUuid(ParcelUuid(it))"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanCallback",
+        "kind": "method",
+        "name": "onScanResult",
+        "descriptor": "(ILandroid/bluetooth/le/ScanResult;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.bluetooth.BluetoothLe",
+          "functionName": "onScanResult",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 133,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanCallback",
+            "kind": "method",
+            "name": "onScanResult",
+            "descriptor": "(ILandroid/bluetooth/le/ScanResult;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/bluetooth/BluetoothLe.kt"
+          ]
+        }
+      ]
+    }
+  ]
 }

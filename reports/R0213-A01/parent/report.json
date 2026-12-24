@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:51:20.487085311+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-_4bsijz1/R0213-A01/parent/checkout/wearable/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:55:20.192416261+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0213-A01/parent/checkout/wearable/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,77 +20,521 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Expression Usage": 6,
       "Uncertain Nullable Platform Caller": 30,
+      "Uncertain Nullable Platform Expression Usage": 6,
       "Unused Import": 6,
       "Implicit Single Expression Function": 1,
       "Nullable Passed To Platform Parameter": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 1,
       "Non JVM Static Companion Function": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 14,
+      "AnchorCount": 10,
+      "UnanchoredIssueCount": 34
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Nothing?", "smartCastedActualType": "kotlin.Nothing?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 138, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableSet<com/google/android/gms/wearable/Node!>, kotlin/collections/Set<com/google/android/gms/wearable/Node!>?>", "expectType": "kotlin/collections/Set<com/google/android/gms/wearable/Node>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/android/gms/tasks/Task<com/google/android/gms/wearable/CapabilityInfo!>!", "expectType": "@EnhancedNullability com/google/android/gms/tasks/Task<com/google/android/gms/wearable/CapabilityInfo!>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Nothing?", "smartCastedActualType": "kotlin.Nothing?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 118, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PreferenceManager.getDefaultSharedPreferences(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 21, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 35, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 65, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 65, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.packageManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "capabilityClient", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.packageManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 35, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PreferenceManager.getDefaultSharedPreferences(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 65, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 35, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 209, "startColumn": 35, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.packageManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 17, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getPackageManager", "descriptor": "()Landroid/content/pm/PackageManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "context.packageManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.color"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PreferenceManager.getDefaultSharedPreferences(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 13, "anchor": {"language": "java", "owner": "android.preference.PreferenceManager", "kind": "method", "name": "getDefaultSharedPreferences", "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "PreferenceManager.getDefaultSharedPreferences(context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 56, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.android.gms.tasks.Tasks", "kind": "method", "name": "await", "descriptor": "(Lcom/google/android/gms/tasks/Task;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 63, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.color"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PreferenceManager.getDefaultSharedPreferences(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 21, "anchor": {"language": "java", "owner": "android.preference.PreferenceManager", "kind": "method", "name": "getDefaultSharedPreferences", "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "PreferenceManager.getDefaultSharedPreferences(context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.packageManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 17, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getPackageManager", "descriptor": "()Landroid/content/pm/PackageManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "context.packageManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 65, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "capabilityClient", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 45, "anchor": {"language": "java", "owner": "com.google.android.gms.wearable.Wearable", "kind": "method", "name": "getCapabilityClient", "descriptor": "(Landroid/content/Context;)Lcom/google/android/gms/wearable/CapabilityClient;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "capabilityClient"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "R"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.TreeSet"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 51, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.ComponentName"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Handler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 30, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.NotificationChannel"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.ResultReceiver"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.IntentService"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 19, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.ComponentName"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Handler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 30, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.app.IntentService"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 19, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
     ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.hasPendingInstall(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 67, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.checkForPhoneApp(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 77, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.resetPendingInstall(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 71, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-gradle-home-legacy-3241382/caches/transforms-1/files-1.1/support-compat-28.0.0.aar/0b1091f9c8eaeeab48069b4e2f6f6cd9/jars/classes.jar!/android/support/v4/app/NotificationCompat.class", "calledFunctionName": "setContentIntent", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/android/gms/tasks/Task<com/google/android/gms/wearable/CapabilityInfo!>!", "expectType": "@EnhancedNullability com/google/android/gms/tasks/Task<com/google/android/gms/wearable/CapabilityInfo!>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 45, "anchor": {"language": "java", "owner": "com.google.android.gms.wearable.CapabilityClient", "kind": "method", "name": "getCapability", "descriptor": "(Ljava/lang/String;I)Lcom/google/android/gms/tasks/Task;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "capabilityClient.getCapability(\n                        \"activate_muzei\", capability)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Nothing?", "smartCastedActualType": "kotlin.Nothing?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 138, "startColumn": 39, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getSystemService", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "expression", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 17, "anchor": {"language": "java", "owner": "android.content.SharedPreferences.Editor", "kind": "method", "name": "putBoolean", "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "putBoolean(INSTALL_PENDING_PREF_KEY, false)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Nothing?", "smartCastedActualType": "kotlin.Nothing?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 118, "startColumn": 39, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getSystemService", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "expression", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 25, "anchor": {"language": "java", "owner": "android.content.SharedPreferences.Editor", "kind": "method", "name": "putBoolean", "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "putBoolean(INSTALL_PENDING_PREF_KEY, true)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableSet<com/google/android/gms/wearable/Node!>, kotlin/collections/Set<com/google/android/gms/wearable/Node!>?>", "expectType": "kotlin/collections/Set<com/google/android/gms/wearable/Node>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.android.gms.wearable.CapabilityInfo", "kind": "method", "name": "getNodes", "descriptor": "()Ljava/util/Set;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "{\n                Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS).nodes\n            }"}
     ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.hasPendingInstall(context)", "layer": "MEMBER", "valueParamList": ["context"], "startLine": 67, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.hasPendingInstall(context)", "layer": "MEMBER", "valueParamList": ["context"], "startLine": 67, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "fun hasPendingInstall(context: Context) =\n                PreferenceManager.getDefaultSharedPreferences(context)\n                        .getBoolean(INSTALL_PENDING_PREF_KEY, false)"}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.hasPendingInstall(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 67, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "fun hasPendingInstall(context: Context) =\n                PreferenceManager.getDefaultSharedPreferences(context)\n                        .getBoolean(INSTALL_PENDING_PREF_KEY, false)"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.checkForPhoneApp(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 77, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "fun checkForPhoneApp(context: Context) {\n            val node: Node?\n            try {\n                node = getNode(context, CapabilityClient.FILTER_ALL)\n            } catch (e: TimeoutException) {\n                // Google Play services is out of date, nothing more we can do\n                return\n            }\n            if (node != null) {\n                // Muzei's phone app is installed, allow use of the DataLayerArtProvider\n                context.packageManager.setComponentEnabledSetting(\n                        ComponentName(context, DataLayerArtProvider::class.java),\n                        PackageManager.COMPONENT_ENABLED_STATE_ENABLED,\n                        PackageManager.DONT_KILL_APP)\n\n                // Ask if they want to use the DataLayerArtProvider\n                sendEnableNotification(context, node)\n            } else {\n                // Muzei's phone app isn't installed, disallow use of the DataLayerArtProvider\n                context.packageManager.setComponentEnabledSetting(\n                        ComponentName(context, DataLayerArtProvider::class.java),\n                        PackageManager.COMPONENT_ENABLED_STATE_DISABLED,\n                        PackageManager.DONT_KILL_APP)\n\n                // Check whether they can even install Muzei on their phone\n                if (PlayStoreAvailability.getPlayStoreAvailabilityOnPhone(context) ==\n                        PlayStoreAvailability.PLAY_STORE_ON_PHONE_AVAILABLE) {\n                    // They can install Muzei. Mark that we're about to ask them\n                    // since they might not click through the notification but\n                    // instead go to their phone manually\n                    PreferenceManager.getDefaultSharedPreferences(context).edit {\n                        putBoolean(INSTALL_PENDING_PREF_KEY, true)\n                    }\n\n                    // Now ask them if they want to install Muzei on their phone\n                    sendInstallNotification(context)\n                }\n            }\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService.Companion.resetPendingInstall(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 71, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "fun resetPendingInstall(context: Context) {\n            PreferenceManager.getDefaultSharedPreferences(context).edit {\n                putBoolean(INSTALL_PENDING_PREF_KEY, false)\n            }\n        }"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/93fd3d9680e91f147c1ae79d72d71bcf640611f0079ea2786d66278d34f696c3/support-compat-28.0.0-fcb5c685de-classes.jar!/android/support/v4/app/NotificationCompat.class", "calledFunctionName": "setContentIntent", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 39, "anchor": {"language": "java", "owner": "android.support.v4.app.NotificationCompat.Builder", "kind": "method", "name": "setContentIntent", "descriptor": "(Landroid/app/PendingIntent;)Landroid/support/v4/app/NotificationCompat$Builder;"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"], "content": "setContentIntent(TaskStackBuilder.create(context)\n                            .addNextIntentWithParentStack(Intent(context, ChooseProviderActivity::class.java))\n                            .getPendingIntent(0, PendingIntent.FLAG_UPDATE_CURRENT))"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService", "functionName": "onReceiveResult", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 204, "startColumn": 67, "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService", "functionName": "onReceiveResult", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 204, "startColumn": 67, "anchor": {"language": "java", "owner": "android.os.ResultReceiver", "kind": "method", "name": "onReceiveResult", "descriptor": "(ILandroid/os/Bundle;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getPackageManager",
+        "descriptor": "()Landroid/content/pm/PackageManager;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.packageManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getPackageManager",
+            "descriptor": "()Landroid/content/pm/PackageManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "context.packageManager"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.packageManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 96,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getPackageManager",
+            "descriptor": "()Landroid/content/pm/PackageManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "context.packageManager"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getSystemService",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Nothing?",
+          "smartCastedActualType": "kotlin.Nothing?",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getSystemService",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "expression",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Nothing?",
+          "smartCastedActualType": "kotlin.Nothing?",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 138,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getSystemService",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "expression",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "context.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.SharedPreferences.Editor",
+        "kind": "method",
+        "name": "putBoolean",
+        "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/SharedPreferences.Editor!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 73,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.SharedPreferences.Editor",
+            "kind": "method",
+            "name": "putBoolean",
+            "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "putBoolean(INSTALL_PENDING_PREF_KEY, false)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/SharedPreferences.Editor!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 108,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.SharedPreferences.Editor",
+            "kind": "method",
+            "name": "putBoolean",
+            "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "putBoolean(INSTALL_PENDING_PREF_KEY, true)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.ResultReceiver",
+        "kind": "method",
+        "name": "onReceiveResult",
+        "descriptor": "(ILandroid/os/Bundle;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.datalayer.ActivateMuzeiIntentService",
+          "functionName": "onReceiveResult",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 204,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.ResultReceiver",
+            "kind": "method",
+            "name": "onReceiveResult",
+            "descriptor": "(ILandroid/os/Bundle;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.preference.PreferenceManager",
+        "kind": "method",
+        "name": "getDefaultSharedPreferences",
+        "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "PreferenceManager.getDefaultSharedPreferences(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.preference.PreferenceManager",
+            "kind": "method",
+            "name": "getDefaultSharedPreferences",
+            "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "PreferenceManager.getDefaultSharedPreferences(context)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "PreferenceManager.getDefaultSharedPreferences(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 107,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "android.preference.PreferenceManager",
+            "kind": "method",
+            "name": "getDefaultSharedPreferences",
+            "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "PreferenceManager.getDefaultSharedPreferences(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.app.NotificationCompat.Builder",
+        "kind": "method",
+        "name": "setContentIntent",
+        "descriptor": "(Landroid/app/PendingIntent;)Landroid/support/v4/app/NotificationCompat$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/93fd3d9680e91f147c1ae79d72d71bcf640611f0079ea2786d66278d34f696c3/support-compat-28.0.0-fcb5c685de-classes.jar!/android/support/v4/app/NotificationCompat.class",
+          "calledFunctionName": "setContentIntent",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.NotificationCompat.Builder",
+            "kind": "method",
+            "name": "setContentIntent",
+            "descriptor": "(Landroid/app/PendingIntent;)Landroid/support/v4/app/NotificationCompat$Builder;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "setContentIntent(TaskStackBuilder.create(context)\n                            .addNextIntentWithParentStack(Intent(context, ChooseProviderActivity::class.java))\n                            .getPendingIntent(0, PendingIntent.FLAG_UPDATE_CURRENT))"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.android.gms.tasks.Tasks",
+        "kind": "method",
+        "name": "await",
+        "descriptor": "(Lcom/google/android/gms/tasks/Task;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.android.gms.tasks.Tasks",
+            "kind": "method",
+            "name": "await",
+            "descriptor": "(Lcom/google/android/gms/tasks/Task;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.android.gms.wearable.CapabilityClient",
+        "kind": "method",
+        "name": "getCapability",
+        "descriptor": "(Ljava/lang/String;I)Lcom/google/android/gms/tasks/Task;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/android/gms/tasks/Task<com/google/android/gms/wearable/CapabilityInfo!>!",
+          "expectType": "@EnhancedNullability com/google/android/gms/tasks/Task<com/google/android/gms/wearable/CapabilityInfo!>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.android.gms.wearable.CapabilityClient",
+            "kind": "method",
+            "name": "getCapability",
+            "descriptor": "(Ljava/lang/String;I)Lcom/google/android/gms/tasks/Task;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "capabilityClient.getCapability(\n                        \"activate_muzei\", capability)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.android.gms.wearable.CapabilityInfo",
+        "kind": "method",
+        "name": "getNodes",
+        "descriptor": "()Ljava/util/Set;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableSet<com/google/android/gms/wearable/Node!>, kotlin/collections/Set<com/google/android/gms/wearable/Node!>?>",
+          "expectType": "kotlin/collections/Set<com/google/android/gms/wearable/Node>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.android.gms.wearable.CapabilityInfo",
+            "kind": "method",
+            "name": "getNodes",
+            "descriptor": "()Ljava/util/Set;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "{\n                Tasks.await<CapabilityInfo>(capabilityClient.getCapability(\n                        \"activate_muzei\", capability), 1, TimeUnit.SECONDS).nodes\n            }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.android.gms.wearable.Wearable",
+        "kind": "method",
+        "name": "getCapabilityClient",
+        "descriptor": "(Landroid/content/Context;)Lcom/google/android/gms/wearable/CapabilityClient;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "capabilityClient",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.android.gms.wearable.Wearable",
+            "kind": "method",
+            "name": "getCapabilityClient",
+            "descriptor": "(Landroid/content/Context;)Lcom/google/android/gms/wearable/CapabilityClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/datalayer/ActivateMuzeiIntentService.kt"
+          ],
+          "content": "capabilityClient"
+        }
+      ]
+    }
+  ]
 }

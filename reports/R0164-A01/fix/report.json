@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:35:54.465129747+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0164-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:48:50.253807853+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0164-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,19 +21,316 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 9
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 9,
+      "AnchorCount": 7,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "CenterLayoutResult", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 44, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "calculateLayout", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 16, "startColumn": 10, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "calculateLayout", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 16, "startColumn": 53, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "mChildLayoutResult", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 47, "startColumn": 24, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "CenterLayoutResult", "parameterIndex": 3, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 79, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "setChildNode", "parameterIndex": 0, "parameterName": "childNode", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 33, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "getChildAt", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 78, "startColumn": 12, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "mChildNode", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 13, "startColumn": 16, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "mNode", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 16, "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "setChildNode", "parameterIndex": 0, "parameterName": "childNode", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode", "kind": "method", "name": "setChildNode", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "mChildNode", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 13, "startColumn": 16, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode", "kind": "field", "name": "mChildNode", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "CenterLayoutResult", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 44, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "kind": "constructor", "name": "CenterLayoutResult", "descriptor": "(Ljava/lang/Object;IILjava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "mNode", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 16, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "kind": "field", "name": "mNode", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "getChildAt", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 78, "startColumn": 12, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "kind": "method", "name": "getChildAt", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "calculateLayout", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 16, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode", "kind": "method", "name": "calculateLayout", "descriptor": "(Ljava/lang/Object;II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode", "functionName": "calculateLayout", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 16, "startColumn": 53, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode", "kind": "method", "name": "calculateLayout", "descriptor": "(Ljava/lang/Object;II)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "mChildLayoutResult", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 47, "startColumn": 24, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "kind": "field", "name": "mChildLayoutResult", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "functionName": "CenterLayoutResult", "parameterIndex": 3, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 79, "anchor": {"language": "java", "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult", "kind": "constructor", "name": "CenterLayoutResult", "descriptor": "(Ljava/lang/Object;IILjava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+        "kind": "constructor",
+        "name": "CenterLayoutResult",
+        "descriptor": "(Ljava/lang/Object;IILjava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+          "functionName": "CenterLayoutResult",
+          "parameterIndex": 0,
+          "parameterName": "child",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 51,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+            "kind": "constructor",
+            "name": "CenterLayoutResult",
+            "descriptor": "(Ljava/lang/Object;IILjava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+          "functionName": "CenterLayoutResult",
+          "parameterIndex": 3,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 51,
+          "startColumn": 79,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+            "kind": "constructor",
+            "name": "CenterLayoutResult",
+            "descriptor": "(Ljava/lang/Object;IILjava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+        "kind": "field",
+        "name": "mChildLayoutResult",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+          "functionName": "mChildLayoutResult",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 47,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+            "kind": "field",
+            "name": "mChildLayoutResult",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+        "kind": "field",
+        "name": "mNode",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+          "functionName": "mNode",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 46,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+            "kind": "field",
+            "name": "mNode",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+        "kind": "method",
+        "name": "getChildAt",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+          "functionName": "getChildAt",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 78,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode.CenterLayoutResult",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode",
+        "kind": "field",
+        "name": "mChildNode",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode",
+          "functionName": "mChildNode",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 13,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode",
+            "kind": "field",
+            "name": "mChildNode",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode",
+        "kind": "method",
+        "name": "calculateLayout",
+        "descriptor": "(Ljava/lang/Object;II)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode",
+          "functionName": "calculateLayout",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 16,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode",
+            "kind": "method",
+            "name": "calculateLayout",
+            "descriptor": "(Ljava/lang/Object;II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode",
+          "functionName": "calculateLayout",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 16,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode",
+            "kind": "method",
+            "name": "calculateLayout",
+            "descriptor": "(Ljava/lang/Object;II)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.CenterNode",
+        "kind": "method",
+        "name": "setChildNode",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.CenterNode",
+          "functionName": "setChildNode",
+          "parameterIndex": 0,
+          "parameterName": "childNode",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.CenterNode",
+            "kind": "method",
+            "name": "setChildNode",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-center/src/main/java/com/facebook/rendercore/CenterNode.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

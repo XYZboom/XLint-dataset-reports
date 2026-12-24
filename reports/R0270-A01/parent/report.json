@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:14:52.221394863+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0270-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:29:28.265369769+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0270-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,60 +21,1164 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Caller": 7,
-      "Uncertain Nullable Platform Expression Usage": 5,
+      "Uncertain Nullable Platform Expression Usage": 6,
       "Unused Import": 1,
       "Non-Null Assertion On Nullable Type": 15,
       "Nullable Passed To Platform Parameter": 10
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 38,
+      "AnchorCount": 22,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 66, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 161, "startColumn": 44, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 224, "startColumn": 52, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 217, "startColumn": 14, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 205, "startColumn": 30, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 128, "startColumn": 39, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 80, "startColumn": 63, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 204, "startColumn": 65, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 205, "startColumn": 45, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 91, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 203, "startColumn": 63, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 81, "startColumn": 17, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 182, "startColumn": 85, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 161, "startColumn": 26, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 227, "startColumn": 76, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 80, "startColumn": 63, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "delete", "descriptor": "(Context?, Uri?):Unit"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "context!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 205, "startColumn": 30, "anchor": {"language": "java", "owner": "android.content.ContentResolver", "kind": "method", "name": "openInputStream", "descriptor": "(Landroid/net/Uri;)Ljava/io/InputStream;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "inputStream!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 161, "startColumn": 44, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "newFile", "descriptor": "(Context, Uri, String?, String, String?):Uri"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "mimeType!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 128, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "getFilename", "descriptor": "(Context, Uri):String?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "getFilename(context, uri)!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 203, "startColumn": 63, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "copyStream", "descriptor": "(Context, Uri?, Uri?):Unit"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "input!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 66, "anchor": {"language": "java", "owner": "androidx.documentfile.provider.DocumentFile", "kind": "method", "name": "fromTreeUri", "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "DocumentFile.fromTreeUri(context!!, uri)!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 91, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "setInitialUri", "descriptor": "(Context?, Intent, Uri?):Unit"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "context!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 217, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "getNonCollidingFileName", "descriptor": "(Context, Uri, String, String?):String"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "extension!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 227, "startColumn": 76, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "getNonCollidingFileName", "descriptor": "(Context, Uri, String, String?):String"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "f!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 161, "startColumn": 26, "anchor": {"language": "java", "owner": "androidx.documentfile.provider.DocumentFile", "kind": "method", "name": "fromTreeUri", "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "tree!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 81, "startColumn": 17, "anchor": {"language": "java", "owner": "androidx.documentfile.provider.DocumentFile", "kind": "method", "name": "fromSingleUri", "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "documentFile!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 182, "startColumn": 85, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "getFilename", "descriptor": "(Context, Uri):String?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "filename!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 204, "startColumn": 65, "anchor": {"language": "kotlin", "owner": "org.tasks.files.FileHelper", "kind": "method", "name": "copyStream", "descriptor": "(Context, Uri?, Uri?):Unit"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "output!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 224, "startColumn": 52, "anchor": {"language": "java", "owner": "androidx.documentfile.provider.DocumentFile", "kind": "method", "name": "fromTreeUri", "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "dir!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 205, "startColumn": 45, "anchor": {"language": "java", "owner": "android.content.ContentResolver", "kind": "method", "name": "openOutputStream", "descriptor": "(Landroid/net/Uri;)Ljava/io/OutputStream;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "outputStream!!"}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/webkit/MimeTypeMap.class", "calledFunctionName": "getMimeTypeFromExtension", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 68, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 32, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 30, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 18, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 97, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/webkit/MimeTypeMap.class", "calledFunctionName": "getFileExtensionFromUrl", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 61, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/webkit/MimeTypeMap.class", "calledFunctionName": "getExtensionFromMimeType", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 81, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 30, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 35, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/net/Uri.class", "calledFunctionName": "fromFile", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 51, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 35, "anchor": {"language": "java", "owner": "java.io.File", "kind": "constructor", "name": "File", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "File(uri.path)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 32, "anchor": {"language": "java", "owner": "java.io.File", "kind": "constructor", "name": "File", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "File(destination.path)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/net/Uri.class", "calledFunctionName": "fromFile", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 51, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "fromFile", "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "fromFile(context.externalCacheDir)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 236, "startColumn": 30, "anchor": {"language": "java", "owner": "java.io.File", "kind": "constructor", "name": "File", "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "File(uri.path, baseName + extension)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/webkit/MimeTypeMap.class", "calledFunctionName": "getExtensionFromMimeType", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 81, "anchor": {"language": "java", "owner": "android.webkit.MimeTypeMap", "kind": "method", "name": "getExtensionFromMimeType", "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "getExtensionFromMimeType(mimeType)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/webkit/MimeTypeMap.class", "calledFunctionName": "getFileExtensionFromUrl", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 61, "anchor": {"language": "java", "owner": "android.webkit.MimeTypeMap", "kind": "method", "name": "getFileExtensionFromUrl", "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "getFileExtensionFromUrl(uri.path)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 97, "anchor": {"language": "java", "owner": "java.io.File", "kind": "constructor", "name": "File", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "File(uri.path)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 18, "anchor": {"language": "java", "owner": "java.io.File", "kind": "constructor", "name": "File", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "File(uri.path)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 30, "anchor": {"language": "java", "owner": "java.io.File", "kind": "constructor", "name": "File", "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "File(uri.path, tempName + extension)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/webkit/MimeTypeMap.class", "calledFunctionName": "getMimeTypeFromExtension", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 68, "anchor": {"language": "java", "owner": "android.webkit.MimeTypeMap", "kind": "method", "name": "getMimeTypeFromExtension", "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "getMimeTypeFromExtension(extension)"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 31, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 30, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MimeTypeMap.getSingleton()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 29, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 24, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MimeTypeMap.getSingleton()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 16, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 32, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/net/Uri!", "expectType": "android/net/Uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 38, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 57, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 55, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/net/Uri!", "expectType": "android/net/Uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 28, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/Array<java/io/File!>, kotlin/Array<out java/io/File!>?>", "expectType": "kotlin/Array<out java/io/File>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 30, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getContentResolver", "descriptor": "()Landroid/content/ContentResolver;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "context.contentResolver"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getContentResolver", "descriptor": "()Landroid/content/ContentResolver;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "context.contentResolver"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 31, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getContentResolver", "descriptor": "()Landroid/content/ContentResolver;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "contentResolver"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MimeTypeMap.getSingleton()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 29, "anchor": {"language": "java", "owner": "android.webkit.MimeTypeMap", "kind": "method", "name": "getSingleton", "descriptor": "()Landroid/webkit/MimeTypeMap;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "MimeTypeMap.getSingleton()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "context.contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 24, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getContentResolver", "descriptor": "()Landroid/content/ContentResolver;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "context.contentResolver"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MimeTypeMap.getSingleton()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 16, "anchor": {"language": "java", "owner": "android.webkit.MimeTypeMap", "kind": "method", "name": "getSingleton", "descriptor": "()Landroid/webkit/MimeTypeMap;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "MimeTypeMap.getSingleton()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "contentResolver", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 32, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getContentResolver", "descriptor": "()Landroid/content/ContentResolver;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "contentResolver"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.FileNotFoundException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 24, "startColumn": 1, "affectedFiles": ["/org/tasks/files/FileHelper.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 55, "anchor": {"language": "java", "owner": "com.google.common.io.Files", "kind": "method", "name": "getNameWithoutExtension", "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "Files.getNameWithoutExtension(filename!!)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/net/Uri!", "expectType": "android/net/Uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 38, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "fromFile", "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "Uri.fromFile(context.externalCacheDir)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/net/Uri!", "expectType": "android/net/Uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 28, "anchor": {"language": "java", "owner": "android.net.Uri", "kind": "method", "name": "fromFile", "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "Uri.fromFile(f2)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 57, "anchor": {"language": "java", "owner": "com.todoroo.astrid.utility.Constants", "kind": "field", "name": "FILE_PROVIDER_AUTHORITY", "descriptor": "Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "Constants.FILE_PROVIDER_AUTHORITY"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 13, "anchor": {"language": "java", "owner": "java.io.File", "kind": "method", "name": "getAbsolutePath", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "{\n            File(uri.path).absolutePath\n        }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/Array<java/io/File!>, kotlin/Array<out java/io/File!>?>", "expectType": "kotlin/Array<out java/io/File>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "anchor": {"language": "java", "owner": "java.io.File", "kind": "method", "name": "listFiles", "descriptor": "()[Ljava/io/File;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/files/FileHelper.kt"], "content": "file.listFiles()"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.ContentResolver",
+        "kind": "method",
+        "name": "openInputStream",
+        "descriptor": "(Landroid/net/Uri;)Ljava/io/InputStream;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 205,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContentResolver",
+            "kind": "method",
+            "name": "openInputStream",
+            "descriptor": "(Landroid/net/Uri;)Ljava/io/InputStream;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "inputStream!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.ContentResolver",
+        "kind": "method",
+        "name": "openOutputStream",
+        "descriptor": "(Landroid/net/Uri;)Ljava/io/OutputStream;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 205,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContentResolver",
+            "kind": "method",
+            "name": "openOutputStream",
+            "descriptor": "(Landroid/net/Uri;)Ljava/io/OutputStream;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "outputStream!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getContentResolver",
+        "descriptor": "()Landroid/content/ContentResolver;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.contentResolver",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 104,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getContentResolver",
+            "descriptor": "()Landroid/content/ContentResolver;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "context.contentResolver"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.contentResolver",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 119,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getContentResolver",
+            "descriptor": "()Landroid/content/ContentResolver;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "context.contentResolver"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "context.contentResolver",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 132,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getContentResolver",
+            "descriptor": "()Landroid/content/ContentResolver;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "context.contentResolver"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "contentResolver",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 203,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getContentResolver",
+            "descriptor": "()Landroid/content/ContentResolver;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "contentResolver"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "contentResolver",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 204,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getContentResolver",
+            "descriptor": "()Landroid/content/ContentResolver;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "contentResolver"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.net.Uri",
+        "kind": "method",
+        "name": "fromFile",
+        "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/net/Uri.class",
+          "calledFunctionName": "fromFile",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 145,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "fromFile",
+            "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "fromFile(context.externalCacheDir)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/net/Uri!",
+          "expectType": "android/net/Uri",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 145,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "fromFile",
+            "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "Uri.fromFile(context.externalCacheDir)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/net/Uri!",
+          "expectType": "android/net/Uri",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 172,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.net.Uri",
+            "kind": "method",
+            "name": "fromFile",
+            "descriptor": "(Ljava/io/File;)Landroid/net/Uri;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "Uri.fromFile(f2)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.MimeTypeMap",
+        "kind": "method",
+        "name": "getExtensionFromMimeType",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/webkit/MimeTypeMap.class",
+          "calledFunctionName": "getExtensionFromMimeType",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 81,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.MimeTypeMap",
+            "kind": "method",
+            "name": "getExtensionFromMimeType",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "getExtensionFromMimeType(mimeType)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.MimeTypeMap",
+        "kind": "method",
+        "name": "getFileExtensionFromUrl",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/webkit/MimeTypeMap.class",
+          "calledFunctionName": "getFileExtensionFromUrl",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 125,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.MimeTypeMap",
+            "kind": "method",
+            "name": "getFileExtensionFromUrl",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "getFileExtensionFromUrl(uri.path)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.MimeTypeMap",
+        "kind": "method",
+        "name": "getMimeTypeFromExtension",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/5f719ab0245de499375b563e307196f128bd6c347854cc26db045696538f27dc/android.jar!/android/webkit/MimeTypeMap.class",
+          "calledFunctionName": "getMimeTypeFromExtension",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 137,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.MimeTypeMap",
+            "kind": "method",
+            "name": "getMimeTypeFromExtension",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "getMimeTypeFromExtension(extension)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.webkit.MimeTypeMap",
+        "kind": "method",
+        "name": "getSingleton",
+        "descriptor": "()Landroid/webkit/MimeTypeMap;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MimeTypeMap.getSingleton()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.MimeTypeMap",
+            "kind": "method",
+            "name": "getSingleton",
+            "descriptor": "()Landroid/webkit/MimeTypeMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "MimeTypeMap.getSingleton()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MimeTypeMap.getSingleton()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 137,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "android.webkit.MimeTypeMap",
+            "kind": "method",
+            "name": "getSingleton",
+            "descriptor": "()Landroid/webkit/MimeTypeMap;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "MimeTypeMap.getSingleton()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.documentfile.provider.DocumentFile",
+        "kind": "method",
+        "name": "fromSingleUri",
+        "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 81,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.documentfile.provider.DocumentFile",
+            "kind": "method",
+            "name": "fromSingleUri",
+            "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "documentFile!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.documentfile.provider.DocumentFile",
+        "kind": "method",
+        "name": "fromTreeUri",
+        "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 66,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.documentfile.provider.DocumentFile",
+            "kind": "method",
+            "name": "fromTreeUri",
+            "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "DocumentFile.fromTreeUri(context!!, uri)!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.documentfile.provider.DocumentFile",
+            "kind": "method",
+            "name": "fromTreeUri",
+            "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "tree!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 224,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.documentfile.provider.DocumentFile",
+            "kind": "method",
+            "name": "fromTreeUri",
+            "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroidx/documentfile/provider/DocumentFile;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "dir!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.common.io.Files",
+        "kind": "method",
+        "name": "getNameWithoutExtension",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 182,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.common.io.Files",
+            "kind": "method",
+            "name": "getNameWithoutExtension",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "Files.getNameWithoutExtension(filename!!)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.todoroo.astrid.utility.Constants",
+        "kind": "field",
+        "name": "FILE_PROVIDER_AUTHORITY",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "@EnhancedNullability kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 147,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.todoroo.astrid.utility.Constants",
+            "kind": "field",
+            "name": "FILE_PROVIDER_AUTHORITY",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "Constants.FILE_PROVIDER_AUTHORITY"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.io.File",
+        "kind": "constructor",
+        "name": "File",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 83,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "constructor",
+            "name": "File",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "File(uri.path)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 147,
+          "startColumn": 97,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "constructor",
+            "name": "File",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "File(uri.path)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 166,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "constructor",
+            "name": "File",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "File(destination.path)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 252,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "constructor",
+            "name": "File",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "File(uri.path)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.io.File",
+        "kind": "constructor",
+        "name": "File",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 236,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "constructor",
+            "name": "File",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "File(uri.path, baseName + extension)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/io/File.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 239,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "constructor",
+            "name": "File",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "File(uri.path, tempName + extension)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.io.File",
+        "kind": "method",
+        "name": "getAbsolutePath",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 252,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "method",
+            "name": "getAbsolutePath",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "{\n            File(uri.path).absolutePath\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.io.File",
+        "kind": "method",
+        "name": "listFiles",
+        "descriptor": "()[Ljava/io/File;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/Array<java/io/File!>, kotlin/Array<out java/io/File!>?>",
+          "expectType": "kotlin/Array<out java/io/File>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 93,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "method",
+            "name": "listFiles",
+            "descriptor": "()[Ljava/io/File;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "file.listFiles()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.files.FileHelper",
+        "kind": "method",
+        "name": "copyStream",
+        "descriptor": "(Context, Uri?, Uri?):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 203,
+          "startColumn": 63,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "copyStream",
+            "descriptor": "(Context, Uri?, Uri?):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "input!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 204,
+          "startColumn": 65,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "copyStream",
+            "descriptor": "(Context, Uri?, Uri?):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "output!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.files.FileHelper",
+        "kind": "method",
+        "name": "delete",
+        "descriptor": "(Context?, Uri?):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 80,
+          "startColumn": 63,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "delete",
+            "descriptor": "(Context?, Uri?):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "context!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.files.FileHelper",
+        "kind": "method",
+        "name": "getFilename",
+        "descriptor": "(Context, Uri):String?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 128,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "getFilename",
+            "descriptor": "(Context, Uri):String?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "getFilename(context, uri)!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 182,
+          "startColumn": 85,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "getFilename",
+            "descriptor": "(Context, Uri):String?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "filename!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.files.FileHelper",
+        "kind": "method",
+        "name": "getNonCollidingFileName",
+        "descriptor": "(Context, Uri, String, String?):String"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 217,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "getNonCollidingFileName",
+            "descriptor": "(Context, Uri, String, String?):String"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "extension!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 227,
+          "startColumn": 76,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "getNonCollidingFileName",
+            "descriptor": "(Context, Uri, String, String?):String"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "f!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.files.FileHelper",
+        "kind": "method",
+        "name": "newFile",
+        "descriptor": "(Context, Uri, String?, String, String?):Uri"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 44,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "newFile",
+            "descriptor": "(Context, Uri, String?, String, String?):Uri"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "mimeType!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.files.FileHelper",
+        "kind": "method",
+        "name": "setInitialUri",
+        "descriptor": "(Context?, Intent, Uri?):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 91,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.files.FileHelper",
+            "kind": "method",
+            "name": "setInitialUri",
+            "descriptor": "(Context?, Intent, Uri?):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/files/FileHelper.kt"
+          ],
+          "content": "context!!"
+        }
+      ]
+    }
+  ]
 }

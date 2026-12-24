@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:01:32.375237722+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0240-A01/fix/checkout/src/main"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:06:32.197028998+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0240-A01/fix/checkout/src/main"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,57 +20,293 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 1,
       "Uncertain Nullable Platform Expression Usage": 8,
+      "Uncertain Nullable Platform Caller": 1,
       "Unused Import": 3,
       "Ignored Exception": 7,
-      "Use When Instead Of Cascade If": 1,
       "Implicit Single Expression Function": 3,
+      "Use When Instead Of Cascade If": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 1,
       "Incomprehensible Java Facade Name": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 9,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 16
     }
   },
   "Issues": {
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["javax.swing.table.AbstractTableModel"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.simbrain.util.UserParameter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.simbrain.util.stats.distributions.UniformRealDistribution"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "it(kotlin/Comparable<*> & java/io/Serializable)", "expectType": "T", "smartCastedActualType": "T", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 207, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "when(T::class) {\n            String::class -> getValueAt(index, it).toString()\n            Double::class -> getValueAt(index, it)?.let { (it as Number).toDouble() } ?: Double.NaN\n            Float::class -> getValueAt(index, it)?.let { (it as Number).toFloat() } ?: Float.NaN\n            Int::class -> (getValueAt(index, it) as Number).toInt()\n            else -> throw IllegalArgumentException(\"Unsupported type ${T::class}\")\n        } as T"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 21, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(row, it)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 22, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(rowIndex, colIndex)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 25, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(it, col)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 25, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(it, col)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 28, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(index, it)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 25, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(it, col)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 25, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(it, col)"}
     ],
     "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 88, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 79, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 181, "startColumn": 13, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 195, "startColumn": 13, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 97, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 156, "startColumn": 13, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 106, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 181, "startColumn": 13, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getDoubleArray called on a non-numeric column\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 88, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getFloatColumn called on a non-numeric column\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 106, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getStringColumn called on a column that is not a String\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 156, "startColumn": 13, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getDoubleArray called on a non-double column\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 195, "startColumn": 13, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getFloat2DArray called on a non-numeric column\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 79, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getDoubleColumn called on a non-numeric column\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Error", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 97, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "throw Error(\"getIntColumn called on a non-numeric column\")"}
     ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getValueAt(index, it)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 30, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 304, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 25, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 25, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 28, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 25, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 25, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "it(kotlin/Comparable<*> & java/io/Serializable)", "expectType": "T", "smartCastedActualType": "T", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 207, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 21, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Number", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 22, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.simbrain.util.UserParameter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.simbrain.util.stats.distributions.UniformRealDistribution"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["javax.swing.table.AbstractTableModel"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
     ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.simbrain.util.table.SimbrainDataFrame.getCurrentDoubleRow()", "layer": "MEMBER", "valueParamList": [], "startLine": 218, "startColumn": 5, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.simbrain.util.table.SimbrainDataFrame.getCurrentStringRow()", "layer": "MEMBER", "valueParamList": [], "startLine": 216, "startColumn": 5, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.simbrain.util.table.SimbrainDataFrame.getAllRowNames()", "layer": "MEMBER", "valueParamList": [], "startLine": 251, "startColumn": 5, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.simbrain.util.table.SimbrainDataFrame.getCurrentDoubleRow()", "layer": "MEMBER", "valueParamList": [], "startLine": 218, "startColumn": 5, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "fun getCurrentDoubleRow() = getRow<Double>(currentRowIndex)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.simbrain.util.table.SimbrainDataFrame.getCurrentStringRow()", "layer": "MEMBER", "valueParamList": [], "startLine": 216, "startColumn": 5, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "fun getCurrentStringRow() = getRow<String>(currentRowIndex)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.simbrain.util.table.SimbrainDataFrame.getAllRowNames()", "layer": "MEMBER", "valueParamList": [], "startLine": 251, "startColumn": 5, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "fun getAllRowNames() = (0 until rowCount).map { getRowName(it) }"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getValueAt(index, it)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 30, "anchor": {"language": "java", "owner": "javax.swing.table.TableModel", "kind": "method", "name": "getValueAt", "descriptor": "(II)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "getValueAt(index, it)"}
     ],
     "Incomprehensible Java Facade Name": [
       {"issueName": "Incomprehensible Java Facade Name", "severity": "suggestion", "hasTopLevelFunction": true, "hasTopLevelProperty": false, "javaFacadeName": "SimbrainDataFrameKt", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.simbrain.util.table.SimbrainDataFrame", "functionName": "getColumnName", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 43, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.simbrain.util.table.SimbrainDataFrame", "functionName": "getColumnName", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 43, "anchor": {"language": "java", "owner": "javax.swing.table.AbstractTableModel", "kind": "method", "name": "getColumnName", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"]}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 304, "startColumn": 9, "affectedFiles": ["/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"], "content": "if (type == DataType.DoubleType) {\n            return columnRandomizer.sampleDouble()\n        } else if (type == DataType.IntType) {\n            return columnRandomizer.sampleInt()\n        }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "javax.swing.table.AbstractTableModel",
+        "kind": "method",
+        "name": "getColumnName",
+        "descriptor": "(I)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.simbrain.util.table.SimbrainDataFrame",
+          "functionName": "getColumnName",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.AbstractTableModel",
+            "kind": "method",
+            "name": "getColumnName",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "javax.swing.table.TableModel",
+        "kind": "method",
+        "name": "getValueAt",
+        "descriptor": "(II)Ljava/lang/Object;"
+      },
+      "issueCount": 8,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getValueAt(index, it)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 208,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(index, it)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Number",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 76,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(it, col)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Number",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 85,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(it, col)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Number",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(it, col)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 103,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(it, col)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Number",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 145,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(row, it)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Number",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(rowIndex, colIndex)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Number",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 211,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "javax.swing.table.TableModel",
+            "kind": "method",
+            "name": "getValueAt",
+            "descriptor": "(II)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/org/simbrain/util/table/SimbrainDataFrame.kt"
+          ],
+          "content": "getValueAt(index, it)"
+        }
+      ]
+    }
+  ]
 }

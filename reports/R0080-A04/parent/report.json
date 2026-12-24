@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:07:16.608906829+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0080-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:56:21.863359833+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0080-A04/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -14,132 +14,1173 @@
       "propertyNumber": "0"
     },
     "JavaStatistics": {
-      "classNumber": "9",
-      "fileNumber": "4",
-      "lineNumber": "1091",
-      "methodNumber": "61"
+      "classNumber": "3",
+      "fileNumber": "1",
+      "lineNumber": "410",
+      "methodNumber": "17"
     },
     "IssueStatistics": {
       "Excessive Parameters": 1,
-      "Missing Nullability Annotation On Java": 111
+      "Missing Nullability Annotation On Java": 37
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 37,
+      "AnchorCount": 20,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "init", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 132, "startColumn": 39, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getItem", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "setFilterQueryProvider", "parameterIndex": 0, "parameterName": "filterQueryProvider", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 414, "startColumn": 60, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 40, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder", "functionName": "setViewValue", "parameterIndex": 1, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 387, "startColumn": 48, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "convertResultToString", "parameterIndex": 0, "parameterName": "resultValue", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 54, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "CursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 117, "startColumn": 34, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "performFiltering", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 49, "startColumn": 15, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "changeCursorAndColumns", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 47, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "swapCursor", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 331, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newDropDownView", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 270, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newDropDownView", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter", "functionName": "convertToString", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 405, "startColumn": 45, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "changeCursor", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 290, "startColumn": 37, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "changeCursorAndColumns", "parameterIndex": 1, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 59, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "mCursorFilter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 26, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getView", "parameterIndex": 2, "parameterName": "parent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 218, "startColumn": 67, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newView", "parameterIndex": 2, "parameterName": "parent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 260, "startColumn": 76, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newDropDownView", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 270, "startColumn": 41, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "swapCursor", "parameterIndex": 0, "parameterName": "newCursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 331, "startColumn": 37, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "ResourceCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 53, "startColumn": 70, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "getViewBinder", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 166, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewImage", "parameterIndex": 1, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 198, "startColumn": 50, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewText", "parameterIndex": 0, "parameterName": "v", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 38, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "ResourceCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 98, "startColumn": 70, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "bindView", "parameterIndex": 1, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 281, "startColumn": 54, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newDropDownView", "parameterIndex": 2, "parameterName": "parent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 75, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 40, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mTo", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 21, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "bindView", "parameterIndex": 2, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 281, "startColumn": 70, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "bindView", "parameterIndex": 0, "parameterName": "view", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 281, "startColumn": 40, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newView", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 260, "startColumn": 21, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter.CursorFilterClient", "functionName": "changeCursor", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 34, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "findColumns", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 315, "startColumn": 37, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "runQueryOnBackgroundThread", "parameterIndex": 0, "parameterName": "constraint", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 373, "startColumn": 59, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "mContext", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 21, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "init", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 127, "startColumn": 33, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter.CursorFilterClient", "functionName": "convertToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 33, "startColumn": 9, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newView", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 111, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "CursorAdapter", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 87, "startColumn": 50, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter.CursorFilterClient", "functionName": "convertToString", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 33, "startColumn": 45, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "swapCursor", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 307, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newDropDownView", "parameterIndex": 1, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 270, "startColumn": 57, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter.CursorFilterClient", "functionName": "runQueryOnBackgroundThread", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 9, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter.CursorFilterClient", "functionName": "runQueryOnBackgroundThread", "parameterIndex": 0, "parameterName": "constraint", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 56, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "mInflater", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 37, "startColumn": 28, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 68, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mCursorToStringConverter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 37, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "ResourceCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 81, "startColumn": 42, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "convertResultToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mFrom", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 21, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "ResourceCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 98, "startColumn": 42, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter.CursorFilterClient", "functionName": "getCursor", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 35, "startColumn": 9, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "ResourceCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 53, "startColumn": 42, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getDropDownView", "parameterIndex": 2, "parameterName": "parent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 236, "startColumn": 75, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 3, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 80, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "CursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 104, "startColumn": 34, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getView", "parameterIndex": 1, "parameterName": "convertView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 218, "startColumn": 44, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "bindView", "parameterIndex": 0, "parameterName": "view", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 31, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "convertToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 343, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "publishResults", "parameterIndex": 1, "parameterName": "results", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 64, "startColumn": 74, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "CursorAdapter", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 104, "startColumn": 50, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mViewBinder", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 24, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder", "functionName": "setViewValue", "parameterIndex": 0, "parameterName": "view", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 387, "startColumn": 35, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewImage", "parameterIndex": 0, "parameterName": "v", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 198, "startColumn": 40, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 68, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 4, "parameterName": "to", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 92, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newView", "parameterIndex": 1, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 111, "startColumn": 49, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "convertToString", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 343, "startColumn": 48, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "mCursor", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 20, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "bindView", "parameterIndex": 2, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 61, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "getCursorToStringConverter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 266, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "mClient", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 30, "startColumn": 24, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getDropDownView", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 236, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newView", "parameterIndex": 2, "parameterName": "parent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 111, "startColumn": 67, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "CursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 87, "startColumn": 34, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "runQueryOnBackgroundThread", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 373, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "changeCursorAndColumns", "parameterIndex": 2, "parameterName": "to", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 71, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "mDataSetObserver", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 47, "startColumn": 29, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getFilter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 382, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newDropDownView", "parameterIndex": 2, "parameterName": "parent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 270, "startColumn": 75, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "ResourceCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 81, "startColumn": 70, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "performFiltering", "parameterIndex": 0, "parameterName": "constraint", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 49, "startColumn": 59, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newView", "parameterIndex": 1, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 260, "startColumn": 58, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewText", "parameterIndex": 1, "parameterName": "text", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 48, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newDropDownView", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 41, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "CursorAdapter", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 117, "startColumn": 50, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newDropDownView", "parameterIndex": 1, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 57, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "swapCursor", "parameterIndex": 0, "parameterName": "newCursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 307, "startColumn": 37, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "init", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 132, "startColumn": 23, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getCursor", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "newView", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 260, "startColumn": 42, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "mChangeObserver", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 28, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "publishResults", "parameterIndex": 0, "parameterName": "constraint", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 64, "startColumn": 48, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "convertToString", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 298, "startColumn": 48, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "mFilterQueryProvider", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 49, "startColumn": 33, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "bindView", "parameterIndex": 1, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 45, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getDropDownView", "parameterIndex": 1, "parameterName": "convertView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 236, "startColumn": 52, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "init", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 127, "startColumn": 49, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.ResourceCursorAdapter", "functionName": "newView", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 111, "startColumn": 33, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/ResourceCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter", "functionName": "convertToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 405, "startColumn": 9, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorFilter", "functionName": "CursorFilter", "parameterIndex": 0, "parameterName": "client", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 37, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorFilter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mOriginalFrom", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 14, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 4, "parameterName": "to", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 94, "startColumn": 19, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getView", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 218, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "findColumns", "parameterIndex": 1, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 315, "startColumn": 49, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewBinder", "parameterIndex": 0, "parameterName": "viewBinder", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 179, "startColumn": 42, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setCursorToStringConverter", "parameterIndex": 0, "parameterName": "cursorToStringConverter", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 282, "startColumn": 68, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.CursorAdapter", "functionName": "getFilterQueryProvider", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 398, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/CursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 3, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 80, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "convertToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 298, "startColumn": 12, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "bindView", "parameterIndex": 1, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 45, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "bindView", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder", "functionName": "setViewValue", "parameterIndex": 0, "parameterName": "view", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 387, "startColumn": 35, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder", "kind": "method", "name": "setViewValue", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;I)Z"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter", "functionName": "convertToString", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 405, "startColumn": 45, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter", "kind": "method", "name": "convertToString", "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 68, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 4, "parameterName": "to", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 92, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "changeCursorAndColumns", "parameterIndex": 1, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 59, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "changeCursorAndColumns", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mViewBinder", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 24, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "field", "name": "mViewBinder", "descriptor": "Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;"}, "anchorRole": "field", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 4, "parameterName": "to", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 94, "startColumn": 19, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "bindView", "parameterIndex": 0, "parameterName": "view", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 31, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "bindView", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "bindView", "parameterIndex": 2, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 61, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "bindView", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mOriginalFrom", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 14, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "field", "name": "mOriginalFrom", "descriptor": "[Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewImage", "parameterIndex": 0, "parameterName": "v", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 198, "startColumn": 40, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "setViewImage", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "swapCursor", "parameterIndex": 0, "parameterName": "newCursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 331, "startColumn": 37, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "swapCursor", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter", "functionName": "convertToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 405, "startColumn": 9, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter", "kind": "method", "name": "convertToString", "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"}, "anchorRole": "return", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewImage", "parameterIndex": 1, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 198, "startColumn": 50, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "setViewImage", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "getCursorToStringConverter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 266, "startColumn": 12, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "getCursorToStringConverter", "descriptor": "()Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;"}, "anchorRole": "return", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "getViewBinder", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 166, "startColumn": 12, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "getViewBinder", "descriptor": "()Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;"}, "anchorRole": "return", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "convertToString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 298, "startColumn": 12, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "convertToString", "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"}, "anchorRole": "return", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "findColumns", "parameterIndex": 1, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 315, "startColumn": 49, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "findColumns", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewText", "parameterIndex": 0, "parameterName": "v", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 38, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "setViewText", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewBinder", "parameterIndex": 0, "parameterName": "viewBinder", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 179, "startColumn": 42, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "setViewBinder", "descriptor": "(Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setCursorToStringConverter", "parameterIndex": 0, "parameterName": "cursorToStringConverter", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 282, "startColumn": 68, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "setCursorToStringConverter", "descriptor": "(Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mFrom", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 21, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "field", "name": "mFrom", "descriptor": "[I"}, "anchorRole": "field", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 3, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 80, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mTo", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 21, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "field", "name": "mTo", "descriptor": "[I"}, "anchorRole": "field", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 2, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 68, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 40, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "mCursorToStringConverter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 37, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "field", "name": "mCursorToStringConverter", "descriptor": "Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;"}, "anchorRole": "field", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "findColumns", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 315, "startColumn": 37, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "findColumns", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "changeCursorAndColumns", "parameterIndex": 2, "parameterName": "to", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 71, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "changeCursorAndColumns", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 3, "parameterName": "from", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 80, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder", "functionName": "setViewValue", "parameterIndex": 1, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 387, "startColumn": 48, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder", "kind": "method", "name": "setViewValue", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;I)Z"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "convertToString", "parameterIndex": 0, "parameterName": "cursor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 298, "startColumn": 48, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "convertToString", "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "SimpleCursorAdapter", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 40, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "constructor", "name": "SimpleCursorAdapter", "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "setViewText", "parameterIndex": 1, "parameterName": "text", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 48, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "setViewText", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "changeCursorAndColumns", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 350, "startColumn": 47, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "changeCursorAndColumns", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"}, "anchorRole": "parameter", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter", "functionName": "swapCursor", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 331, "startColumn": 12, "anchor": {"language": "java", "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter", "kind": "method", "name": "swapCursor", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]}
     ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 6, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "SimpleCursorAdapter(Context context,int layout,Cursor c,String[] from,int[] to,int flags)", "layer": "MEMBER", "valueParamList": ["Context context", "int layout", "Cursor c", "String[] from", "int[] to", "int flags"], "startLine": 75, "startColumn": 5, "affectedFiles": ["/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter",
+        "kind": "method",
+        "name": "convertToString",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter",
+          "functionName": "convertToString",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 405,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter",
+            "kind": "method",
+            "name": "convertToString",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter",
+          "functionName": "convertToString",
+          "parameterIndex": 0,
+          "parameterName": "cursor",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 405,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.CursorToStringConverter",
+            "kind": "method",
+            "name": "convertToString",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder",
+        "kind": "method",
+        "name": "setViewValue",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;I)Z"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder",
+          "functionName": "setViewValue",
+          "parameterIndex": 0,
+          "parameterName": "view",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 387,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder",
+            "kind": "method",
+            "name": "setViewValue",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;I)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder",
+          "functionName": "setViewValue",
+          "parameterIndex": 1,
+          "parameterName": "cursor",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 387,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter.ViewBinder",
+            "kind": "method",
+            "name": "setViewValue",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;I)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "constructor",
+        "name": "SimpleCursorAdapter",
+        "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 2,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 3,
+          "parameterName": "from",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 80,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 4,
+          "parameterName": "to",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 92,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "constructor",
+        "name": "SimpleCursorAdapter",
+        "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 93,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 2,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 93,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 3,
+          "parameterName": "from",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 93,
+          "startColumn": 80,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "SimpleCursorAdapter",
+          "parameterIndex": 4,
+          "parameterName": "to",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 94,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "constructor",
+            "name": "SimpleCursorAdapter",
+            "descriptor": "(Ljava/lang/Object;ILjava/lang/Object;[Ljava/lang/String;[II)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "field",
+        "name": "mCursorToStringConverter",
+        "descriptor": "Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "mCursorToStringConverter",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 54,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "field",
+            "name": "mCursorToStringConverter",
+            "descriptor": "Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "field",
+        "name": "mFrom",
+        "descriptor": "[I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "mFrom",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 44,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "field",
+            "name": "mFrom",
+            "descriptor": "[I"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "field",
+        "name": "mOriginalFrom",
+        "descriptor": "[Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "mOriginalFrom",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 57,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "field",
+            "name": "mOriginalFrom",
+            "descriptor": "[Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "field",
+        "name": "mTo",
+        "descriptor": "[I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "mTo",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 51,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "field",
+            "name": "mTo",
+            "descriptor": "[I"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "field",
+        "name": "mViewBinder",
+        "descriptor": "Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "mViewBinder",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "field",
+            "name": "mViewBinder",
+            "descriptor": "Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "bindView",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "bindView",
+          "parameterIndex": 0,
+          "parameterName": "view",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "bindView",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "bindView",
+          "parameterIndex": 1,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "bindView",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "bindView",
+          "parameterIndex": 2,
+          "parameterName": "cursor",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "bindView",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "changeCursorAndColumns",
+        "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "changeCursorAndColumns",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 350,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "changeCursorAndColumns",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "changeCursorAndColumns",
+          "parameterIndex": 1,
+          "parameterName": "from",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 350,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "changeCursorAndColumns",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "changeCursorAndColumns",
+          "parameterIndex": 2,
+          "parameterName": "to",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 350,
+          "startColumn": 71,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "changeCursorAndColumns",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;[I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "convertToString",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "convertToString",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 298,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "convertToString",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "convertToString",
+          "parameterIndex": 0,
+          "parameterName": "cursor",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 298,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "convertToString",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "findColumns",
+        "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "findColumns",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 315,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "findColumns",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "findColumns",
+          "parameterIndex": 1,
+          "parameterName": "from",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 315,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "findColumns",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "getCursorToStringConverter",
+        "descriptor": "()Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "getCursorToStringConverter",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 266,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "getCursorToStringConverter",
+            "descriptor": "()Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "getViewBinder",
+        "descriptor": "()Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "getViewBinder",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 166,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "getViewBinder",
+            "descriptor": "()Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "setCursorToStringConverter",
+        "descriptor": "(Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "setCursorToStringConverter",
+          "parameterIndex": 0,
+          "parameterName": "cursorToStringConverter",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 282,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "setCursorToStringConverter",
+            "descriptor": "(Landroidx/cursoradapter/widget/SimpleCursorAdapter$CursorToStringConverter;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "setViewBinder",
+        "descriptor": "(Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "setViewBinder",
+          "parameterIndex": 0,
+          "parameterName": "viewBinder",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 179,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "setViewBinder",
+            "descriptor": "(Landroidx/cursoradapter/widget/SimpleCursorAdapter$ViewBinder;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "setViewImage",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "setViewImage",
+          "parameterIndex": 0,
+          "parameterName": "v",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 198,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "setViewImage",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "setViewImage",
+          "parameterIndex": 1,
+          "parameterName": "value",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 198,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "setViewImage",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "setViewText",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "setViewText",
+          "parameterIndex": 0,
+          "parameterName": "v",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 217,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "setViewText",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "setViewText",
+          "parameterIndex": 1,
+          "parameterName": "text",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 217,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "setViewText",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+        "kind": "method",
+        "name": "swapCursor",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "swapCursor",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 331,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "swapCursor",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+          "functionName": "swapCursor",
+          "parameterIndex": 0,
+          "parameterName": "newCursor",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 331,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.cursoradapter.widget.SimpleCursorAdapter",
+            "kind": "method",
+            "name": "swapCursor",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/cursoradapter/cursoradapter/src/main/java/androidx/cursoradapter/widget/SimpleCursorAdapter.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

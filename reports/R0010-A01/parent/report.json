@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:13:56.322757213+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-fsqd6phm/R0010-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T12:16:57.775148349+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-ehwxo2xo/R0010-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,41 +20,563 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 5,
+      "Uncertain Nullable Platform Expression Usage": 6,
+      "Uncertain Nullable Platform Caller": 3,
       "Unused Import": 4,
       "Non-Null Assertion On Nullable Type": 1,
+      "Nullable Passed To Platform Parameter": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 5,
       "Non JVM Static Companion Function": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 16,
+      "AnchorCount": 12,
+      "UnanchoredIssueCount": 7
     }
   },
   "Issues": {
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "writeToParcel", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 30, "anchor": {"language": "java", "owner": "android.os.Parcelable", "kind": "method", "name": "writeToParcel", "descriptor": "(Landroid/os/Parcel;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 52, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "createFromParcel", "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "newArray", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 78, "startColumn": 39, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "newArray", "descriptor": "(I)[Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel.Decoder", "functionName": "decode", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 108, "startColumn": 97, "anchor": {"language": "java", "owner": "com.bumptech.glide.load.ResourceDecoder", "kind": "method", "name": "decode", "descriptor": "(Ljava/lang/Object;IILcom/bumptech/glide/load/Options;)Lcom/bumptech/glide/load/engine/Resource;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 35, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "createFromParcel", "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/ChatColor!", "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/ChatColor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 53, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "getBackground", "descriptor": "()Lorg/thoughtcrime/securesms/database/model/databaseprotos/ChatColor;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "storyTextPost.background"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost!", "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 9, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "parseFrom", "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "StoryTextPost.parseFrom(storyTextPostArray)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost!", "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "parseFrom", "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "StoryTextPost.parseFrom(Base64.decode(body))"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/CharSequence", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 34, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "getBody", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "source.storyTextPost.body"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost.Style!", "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost.Style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 28, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "getStyle", "descriptor": "()Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost$Style;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "source.storyTextPost.style"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 47, "startColumn": 22, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "getBody", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "storyTextPost.body"}
+    ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.newArray(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 78, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.createFromParcel(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 68, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.parseFrom(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 82, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.parseFrom(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 82, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "fun parseFrom(messageRecord: MessageRecord): StoryTextPostModel {\n      return parseFrom(\n        messageRecord.body,\n        messageRecord.timestamp,\n        if (messageRecord.isOutgoing) Recipient.self().id else messageRecord.individualRecipient.id\n      )\n    }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.createFromParcel(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 68, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "override fun createFromParcel(parcel: Parcel): StoryTextPostModel {\n      val storyTextPostArray = ParcelUtil.readByteArray(parcel)\n\n      return StoryTextPostModel(\n        StoryTextPost.parseFrom(storyTextPostArray),\n        parcel.readLong(),\n        parcel.readParcelable(RecipientId::class.java.classLoader)!!\n      )\n    }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.stories.StoryTextPostModel.CREATOR.newArray(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 78, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "override fun newArray(size: Int): Array<StoryTextPostModel?> {\n      return arrayOfNulls(size)\n    }"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StoryTextPost", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources.displayMetrics", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "messageRecord.individualRecipient", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 64, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "StoryTextPost", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 93, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 35, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "createFromParcel", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 52, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel.Decoder", "functionName": "decode", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 108, "startColumn": 97, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "writeToParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 30, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel", "functionName": "newArray", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 78, "startColumn": 39, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "messageRecord.individualRecipient", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 64, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.MessageRecord", "kind": "method", "name": "getIndividualRecipient", "descriptor": "()Lorg/thoughtcrime/securesms/recipients/Recipient;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "messageRecord.individualRecipient"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 31, "anchor": {"language": "java", "owner": "android.content.ContextWrapper", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "ApplicationDependencies.getApplication().resources"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ApplicationDependencies.getApplication().resources.displayMetrics", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 31, "anchor": {"language": "java", "owner": "android.content.res.Resources", "kind": "method", "name": "getDisplayMetrics", "descriptor": "()Landroid/util/DisplayMetrics;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "ApplicationDependencies.getApplication().resources.displayMetrics"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.graphics.drawable.ColorDrawable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.fonts.TextFont"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.bumptech.glide.load.resource.SimpleResource"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 16, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.database.SignalDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.database.SignalDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.fonts.TextFont"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 23, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 74, "startColumn": 9, "anchor": {"language": "java", "owner": "android.os.Parcel", "kind": "method", "name": "readParcelable", "descriptor": "(Ljava/lang/ClassLoader;)Ljava/lang/Object;"}, "anchorRole": "base", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "parcel.readParcelable(RecipientId::class.java.classLoader)!!"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/f06387debfa92451e46dbcfac80eb50106e6cfec81b9d2e57432a7b3336b68cf/classes/org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost.class", "calledFunctionName": "parseFrom", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 33, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost", "kind": "method", "name": "parseFrom", "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"], "content": "parseFrom(storyTextPostArray)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.ContextWrapper",
+        "kind": "method",
+        "name": "getResources",
+        "descriptor": "()Landroid/content/res/Resources;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ApplicationDependencies.getApplication().resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 117,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContextWrapper",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "ApplicationDependencies.getApplication().resources"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.res.Resources",
+        "kind": "method",
+        "name": "getDisplayMetrics",
+        "descriptor": "()Landroid/util/DisplayMetrics;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ApplicationDependencies.getApplication().resources.displayMetrics",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 117,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.res.Resources",
+            "kind": "method",
+            "name": "getDisplayMetrics",
+            "descriptor": "()Landroid/util/DisplayMetrics;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "ApplicationDependencies.getApplication().resources.displayMetrics"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable.Creator",
+        "kind": "method",
+        "name": "createFromParcel",
+        "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel",
+          "functionName": "createFromParcel",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "createFromParcel",
+            "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel",
+          "functionName": "createFromParcel",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "createFromParcel",
+            "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable.Creator",
+        "kind": "method",
+        "name": "newArray",
+        "descriptor": "(I)[Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel",
+          "functionName": "newArray",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 78,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "newArray",
+            "descriptor": "(I)[Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable",
+        "kind": "method",
+        "name": "writeToParcel",
+        "descriptor": "(Landroid/os/Parcel;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel",
+          "functionName": "writeToParcel",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 57,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable",
+            "kind": "method",
+            "name": "writeToParcel",
+            "descriptor": "(Landroid/os/Parcel;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcel",
+        "kind": "method",
+        "name": "readParcelable",
+        "descriptor": "(Ljava/lang/ClassLoader;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcel",
+            "kind": "method",
+            "name": "readParcelable",
+            "descriptor": "(Ljava/lang/ClassLoader;)Ljava/lang/Object;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "parcel.readParcelable(RecipientId::class.java.classLoader)!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.bumptech.glide.load.ResourceDecoder",
+        "kind": "method",
+        "name": "decode",
+        "descriptor": "(Ljava/lang/Object;IILcom/bumptech/glide/load/Options;)Lcom/bumptech/glide/load/engine/Resource;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.stories.StoryTextPostModel.Decoder",
+          "functionName": "decode",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 108,
+          "startColumn": 97,
+          "anchor": {
+            "language": "java",
+            "owner": "com.bumptech.glide.load.ResourceDecoder",
+            "kind": "method",
+            "name": "decode",
+            "descriptor": "(Ljava/lang/Object;IILcom/bumptech/glide/load/Options;)Lcom/bumptech/glide/load/engine/Resource;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.model.MessageRecord",
+        "kind": "method",
+        "name": "getIndividualRecipient",
+        "descriptor": "()Lorg/thoughtcrime/securesms/recipients/Recipient;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "messageRecord.individualRecipient",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 86,
+          "startColumn": 64,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.MessageRecord",
+            "kind": "method",
+            "name": "getIndividualRecipient",
+            "descriptor": "()Lorg/thoughtcrime/securesms/recipients/Recipient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "messageRecord.individualRecipient"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+        "kind": "method",
+        "name": "getBackground",
+        "descriptor": "()Lorg/thoughtcrime/securesms/database/model/databaseprotos/ChatColor;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/ChatColor!",
+          "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/ChatColor",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 51,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "getBackground",
+            "descriptor": "()Lorg/thoughtcrime/securesms/database/model/databaseprotos/ChatColor;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "storyTextPost.background"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+        "kind": "method",
+        "name": "getBody",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 47,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "getBody",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "storyTextPost.body"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/CharSequence",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 114,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "getBody",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "source.storyTextPost.body"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+        "kind": "method",
+        "name": "getStyle",
+        "descriptor": "()Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost$Style;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost.Style!",
+          "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost.Style",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 113,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "getStyle",
+            "descriptor": "()Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost$Style;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "source.storyTextPost.style"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+        "kind": "method",
+        "name": "parseFrom",
+        "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/f06387debfa92451e46dbcfac80eb50106e6cfec81b9d2e57432a7b3336b68cf/classes/org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost.class",
+          "calledFunctionName": "parseFrom",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "parseFrom",
+            "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "parseFrom(storyTextPostArray)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost!",
+          "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "parseFrom",
+            "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "StoryTextPost.parseFrom(storyTextPostArray)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost!",
+          "expectType": "org/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 93,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.model.databaseprotos.StoryTextPost",
+            "kind": "method",
+            "name": "parseFrom",
+            "descriptor": "([B)Lorg/thoughtcrime/securesms/database/model/databaseprotos/StoryTextPost;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/stories/StoryTextPostModel.kt"
+          ],
+          "content": "StoryTextPost.parseFrom(Base64.decode(body))"
+        }
+      ]
+    }
+  ]
 }

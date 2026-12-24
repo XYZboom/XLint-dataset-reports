@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:57:41.741459562+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0044-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:54:39.020532778+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0044-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,17 +21,247 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 7
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 7,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onConsoleMessage", "parameterIndex": 0, "parameterName": "message", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 1126, "startColumn": 61, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "mMessages", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 948, "startColumn": 41, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "messages", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 975, "startColumn": 20, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "CLEAR_MARKER", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 950, "startColumn": 40, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onConsoleMessage", "parameterIndex": 0, "parameterName": "message", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 960, "startColumn": 83, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "mLock", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 946, "startColumn": 34, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "latch", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 953, "startColumn": 35, "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onConsoleMessage", "parameterIndex": 0, "parameterName": "message", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 1126, "startColumn": 61, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "onConsoleMessage", "descriptor": "(Landroidx/javascriptengine/JavaScriptConsoleCallback$ConsoleMessage;)V"}, "anchorRole": "parameter", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "messages", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 975, "startColumn": 20, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "messages", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onConsoleMessage", "parameterIndex": 0, "parameterName": "message", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 960, "startColumn": 83, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "onConsoleMessage", "descriptor": "(Landroidx/javascriptengine/JavaScriptConsoleCallback$ConsoleMessage;)V"}, "anchorRole": "parameter", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "mLock", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 946, "startColumn": 34, "anchor": {"language": "java", "owner": "<unknown>", "kind": "field", "name": "mLock", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "mMessages", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 948, "startColumn": 41, "anchor": {"language": "java", "owner": "<unknown>", "kind": "field", "name": "mMessages", "descriptor": "Ljava/lang/StringBuilder;"}, "anchorRole": "field", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "latch", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 953, "startColumn": 35, "anchor": {"language": "java", "owner": "<unknown>", "kind": "field", "name": "latch", "descriptor": "Ljava/util/concurrent/CountDownLatch;"}, "anchorRole": "field", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "CLEAR_MARKER", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 950, "startColumn": 40, "anchor": {"language": "java", "owner": "<unknown>", "kind": "field", "name": "CLEAR_MARKER", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "CLEAR_MARKER",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "CLEAR_MARKER",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 950,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "CLEAR_MARKER",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "latch",
+        "descriptor": "Ljava/util/concurrent/CountDownLatch;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "latch",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 953,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "latch",
+            "descriptor": "Ljava/util/concurrent/CountDownLatch;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "mLock",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "mLock",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 946,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "mLock",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "mMessages",
+        "descriptor": "Ljava/lang/StringBuilder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "mMessages",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 948,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "mMessages",
+            "descriptor": "Ljava/lang/StringBuilder;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "messages",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "messages",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 975,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "messages",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "onConsoleMessage",
+        "descriptor": "(Landroidx/javascriptengine/JavaScriptConsoleCallback$ConsoleMessage;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "onConsoleMessage",
+          "parameterIndex": 0,
+          "parameterName": "message",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 960,
+          "startColumn": 83,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "onConsoleMessage",
+            "descriptor": "(Landroidx/javascriptengine/JavaScriptConsoleCallback$ConsoleMessage;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "onConsoleMessage",
+          "parameterIndex": 0,
+          "parameterName": "message",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 1126,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "onConsoleMessage",
+            "descriptor": "(Landroidx/javascriptengine/JavaScriptConsoleCallback$ConsoleMessage;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/androidTest/java/androidx/javascriptengine/WebViewJavaScriptSandboxTest.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

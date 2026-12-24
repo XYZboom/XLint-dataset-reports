@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T19:25:59.880226699+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-bveh8u54/R0036-A01/parent/checkout/room/room-runtime/src/jvmAndroidMain/kotlin"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T19:04:00.769253236+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-1nfo2qu4/R0036-A01/parent/checkout/room/room-runtime/src/jvmAndroidMain/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,12 +21,83 @@
     },
     "IssueStatistics": {
       "Non-Null Assertion On Nullable Type": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 2,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 42, "startColumn": 24, "affectedFiles": ["/androidx/room/util/KClassUtil.jvmAndroid.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 41, "startColumn": 23, "affectedFiles": ["/androidx/room/util/KClassUtil.jvmAndroid.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 41, "startColumn": 23, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getPackage", "descriptor": "()Ljava/lang/Package;"}, "anchorRole": "base", "affectedFiles": ["/androidx/room/util/KClassUtil.jvmAndroid.kt"], "content": "klass.getPackage()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 42, "startColumn": 24, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getCanonicalName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "base", "affectedFiles": ["/androidx/room/util/KClassUtil.jvmAndroid.kt"], "content": "klass.canonicalName!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getCanonicalName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 42,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getCanonicalName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/room/util/KClassUtil.jvmAndroid.kt"
+          ],
+          "content": "klass.canonicalName!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getPackage",
+        "descriptor": "()Ljava/lang/Package;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 41,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getPackage",
+            "descriptor": "()Ljava/lang/Package;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/room/util/KClassUtil.jvmAndroid.kt"
+          ],
+          "content": "klass.getPackage()!!"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T18:30:32.393732390+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-51cycy6s/R0216-A01/parent/checkout/main/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:54:46.681302445+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0216-A01/parent/checkout/main/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,84 +21,1075 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Caller": 54,
+      "Uncertain Nullable Platform Expression Usage": 1,
       "Unused Import": 2,
       "Nullable Passed To Platform Parameter": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 8
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 36,
+      "AnchorCount": 15,
+      "UnanchoredIssueCount": 30
     }
   },
   "Issues": {
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getView", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 89, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "onItemSelected", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 136, "startColumn": 41, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "onItemSelected", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 136, "startColumn": 66, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getView", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 69, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getDropDownView", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 127, "startColumn": 77, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "onNothingSelected", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 44, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getDropDownView", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 127, "startColumn": 97, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getItem", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 112, "startColumn": 50, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "fm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ObjectAnimator.ofFloat(this, \"backgroundOpacity\",\n                0f, 1f)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 30, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sectionSpinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 81, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "fm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "view.findViewById<TextView>(android.R.id.text1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 123, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "supportFragmentManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 149, "startColumn": 21, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 24, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "window.decorView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "supportFragmentManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "fm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 35, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uiContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 223, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 219, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "view.findViewById<TextView>(android.R.id.text1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 187, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 81, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 151, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 30, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sectionSpinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 151, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "inflater", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 43, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 24, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 218, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 46, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sectionSpinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uiContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 46, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 52, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 52, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "inflater", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 43, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 30, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 9, "anchor": {"language": "java", "owner": "org.greenrobot.eventbus.EventBus", "kind": "method", "name": "getDefault", "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "EventBus.getDefault()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 52, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 17, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "localRenderContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sectionSpinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 9, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "sectionSpinner"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 187, "startColumn": 17, "anchor": {"language": "java", "owner": "org.greenrobot.eventbus.EventBus", "kind": "method", "name": "getDefault", "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "EventBus.getDefault()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 151, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.style"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 81, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 30, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 52, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 46, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 81, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 30, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "window.decorView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 9, "anchor": {"language": "java", "owner": "android.view.Window", "kind": "method", "name": "getDecorView", "descriptor": "()Landroid/view/View;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "window.decorView"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "view.findViewById<TextView>(android.R.id.text1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 123, "startColumn": 17, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "view.findViewById<TextView>(android.R.id.text1)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sectionSpinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 9, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "sectionSpinner"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "inflater", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 43, "anchor": {"language": "java", "owner": "android.view.LayoutInflater", "kind": "method", "name": "from", "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "inflater"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 38, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 203, "startColumn": 46, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sectionSpinner", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 9, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "sectionSpinner"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 24, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 218, "startColumn": 13, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "localRenderContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 151, "startColumn": 49, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 55, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "inflater", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 43, "anchor": {"language": "java", "owner": "android.view.LayoutInflater", "kind": "method", "name": "from", "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "inflater"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "view.findViewById<TextView>(android.R.id.text1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 17, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "view.findViewById<TextView>(android.R.id.text1)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uiContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 223, "startColumn": 13, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "uiContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "fm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 35, "anchor": {"language": "java", "owner": "android.support.v4.app.FragmentActivity", "kind": "method", "name": "getSupportFragmentManager", "descriptor": "()Landroid/support/v4/app/FragmentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "fm"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "EventBus.getDefault()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 9, "anchor": {"language": "java", "owner": "org.greenrobot.eventbus.EventBus", "kind": "method", "name": "getDefault", "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "EventBus.getDefault()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 9, "anchor": {"language": "java", "owner": "android.app.Activity", "kind": "method", "name": "getWindow", "descriptor": "()Landroid/view/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 60, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 219, "startColumn": 13, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "localRenderContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 17, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "localRenderContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "supportFragmentManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 39, "anchor": {"language": "java", "owner": "android.support.v4.app.FragmentActivity", "kind": "method", "name": "getSupportFragmentManager", "descriptor": "()Landroid/support/v4/app/FragmentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "supportFragmentManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "supportFragmentManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 149, "startColumn": 21, "anchor": {"language": "java", "owner": "android.support.v4.app.FragmentActivity", "kind": "method", "name": "getSupportFragmentManager", "descriptor": "()Landroid/support/v4/app/FragmentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "supportFragmentManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "fm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 17, "anchor": {"language": "java", "owner": "android.support.v4.app.FragmentActivity", "kind": "method", "name": "getSupportFragmentManager", "descriptor": "()Landroid/support/v4/app/FragmentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "fm"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 24, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 230, "startColumn": 13, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "localRenderContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "uiContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 13, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "uiContainer"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ObjectAnimator.ofFloat(this, \"backgroundOpacity\",\n                0f, 1f)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 30, "anchor": {"language": "java", "owner": "android.animation.ObjectAnimator", "kind": "method", "name": "ofFloat", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "ObjectAnimator.ofFloat(this, \"backgroundOpacity\",\n                0f, 1f)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "fm", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 17, "anchor": {"language": "java", "owner": "android.support.v4.app.FragmentActivity", "kind": "method", "name": "getSupportFragmentManager", "descriptor": "()Landroid/support/v4/app/FragmentManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "fm"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "localRenderContainer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 38, "anchor": {"language": "java", "owner": "android.support.v7.app.AppCompatActivity", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "localRenderContainer"}
     ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-27/android.jar!/android/view/ViewPropertyAnimator.class", "calledFunctionName": "withEndAction", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getDropDownView", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 127, "startColumn": 77, "anchor": {"language": "java", "owner": "android.widget.BaseAdapter", "kind": "method", "name": "getDropDownView", "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "onItemSelected", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 136, "startColumn": 66, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onItemSelected", "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getDropDownView", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 127, "startColumn": 97, "anchor": {"language": "java", "owner": "android.widget.BaseAdapter", "kind": "method", "name": "getDropDownView", "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getView", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 69, "anchor": {"language": "java", "owner": "android.widget.Adapter", "kind": "method", "name": "getView", "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getView", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 89, "anchor": {"language": "java", "owner": "android.widget.Adapter", "kind": "method", "name": "getView", "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "onItemSelected", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 136, "startColumn": 41, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onItemSelected", "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "getItem", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 112, "startColumn": 50, "anchor": {"language": "java", "owner": "android.widget.Adapter", "kind": "method", "name": "getItem", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity", "functionName": "onNothingSelected", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 44, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onNothingSelected", "descriptor": "(Landroid/widget/AdapterView;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]}
     ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.google.android.apps.muzei.render.MuzeiRendererFragment"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 33, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.BaseAdapter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 29, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.widget.BaseAdapter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 29, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.google.android.apps.muzei.render.MuzeiRendererFragment"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 33, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "CapturedType(out android/support/v4/app/Fragment)!", "expectType": "android/support/v4/app/Fragment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 50, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "newInstance", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "fragmentClass.newInstance()"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/a5b4783c9cb25b1c15bf22774bf25a176097361c3a675655d4bc4340ff9767ee/android.jar!/android/view/ViewPropertyAnimator.class", "calledFunctionName": "withEndAction", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 36, "anchor": {"language": "java", "owner": "android.view.ViewPropertyAnimator", "kind": "method", "name": "withEndAction", "descriptor": "(Ljava/lang/Runnable;)Landroid/view/ViewPropertyAnimator;"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/settings/SettingsActivity.kt"], "content": "withEndAction(null)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.animation.ObjectAnimator",
+        "kind": "method",
+        "name": "ofFloat",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ObjectAnimator.ofFloat(this, \"backgroundOpacity\",\n                0f, 1f)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 78,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.animation.ObjectAnimator",
+            "kind": "method",
+            "name": "ofFloat",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "ObjectAnimator.ofFloat(this, \"backgroundOpacity\",\n                0f, 1f)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.Activity",
+        "kind": "method",
+        "name": "getWindow",
+        "descriptor": "()Landroid/view/Window;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.Activity",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Landroid/view/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "window"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.app.FragmentActivity",
+        "kind": "method",
+        "name": "getSupportFragmentManager",
+        "descriptor": "()Landroid/support/v4/app/FragmentManager;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "supportFragmentManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 138,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.FragmentActivity",
+            "kind": "method",
+            "name": "getSupportFragmentManager",
+            "descriptor": "()Landroid/support/v4/app/FragmentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "supportFragmentManager"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "supportFragmentManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 149,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.FragmentActivity",
+            "kind": "method",
+            "name": "getSupportFragmentManager",
+            "descriptor": "()Landroid/support/v4/app/FragmentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "supportFragmentManager"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "fm",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 207,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.FragmentActivity",
+            "kind": "method",
+            "name": "getSupportFragmentManager",
+            "descriptor": "()Landroid/support/v4/app/FragmentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "fm"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "fm",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 210,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.FragmentActivity",
+            "kind": "method",
+            "name": "getSupportFragmentManager",
+            "descriptor": "()Landroid/support/v4/app/FragmentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "fm"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "fm",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 226,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.FragmentActivity",
+            "kind": "method",
+            "name": "getSupportFragmentManager",
+            "descriptor": "()Landroid/support/v4/app/FragmentManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "fm"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v7.app.AppCompatActivity",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 11,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "sectionSpinner",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 107,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "sectionSpinner"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "sectionSpinner",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "sectionSpinner"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "sectionSpinner",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 163,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "sectionSpinner"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "localRenderContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 215,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "localRenderContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "localRenderContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 216,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "localRenderContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "localRenderContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 218,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "localRenderContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "localRenderContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 219,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "localRenderContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "uiContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 223,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "uiContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "localRenderContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 230,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "localRenderContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "localRenderContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 233,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "localRenderContainer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "uiContainer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 234,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v7.app.AppCompatActivity",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "uiContainer"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.LayoutInflater",
+        "kind": "method",
+        "name": "from",
+        "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "inflater",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 121,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.LayoutInflater",
+            "kind": "method",
+            "name": "from",
+            "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "inflater"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "inflater",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 128,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.LayoutInflater",
+            "kind": "method",
+            "name": "from",
+            "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "inflater"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewPropertyAnimator",
+        "kind": "method",
+        "name": "withEndAction",
+        "descriptor": "(Ljava/lang/Runnable;)Landroid/view/ViewPropertyAnimator;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/a5b4783c9cb25b1c15bf22774bf25a176097361c3a675655d4bc4340ff9767ee/android.jar!/android/view/ViewPropertyAnimator.class",
+          "calledFunctionName": "withEndAction",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 222,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewPropertyAnimator",
+            "kind": "method",
+            "name": "withEndAction",
+            "descriptor": "(Ljava/lang/Runnable;)Landroid/view/ViewPropertyAnimator;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "withEndAction(null)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "view.findViewById<TextView>(android.R.id.text1)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 123,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "view.findViewById<TextView>(android.R.id.text1)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "view.findViewById<TextView>(android.R.id.text1)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "view.findViewById<TextView>(android.R.id.text1)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.Window",
+        "kind": "method",
+        "name": "getDecorView",
+        "descriptor": "()Landroid/view/View;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "window.decorView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.Window",
+            "kind": "method",
+            "name": "getDecorView",
+            "descriptor": "()Landroid/view/View;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "window.decorView"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView.OnItemSelectedListener",
+        "kind": "method",
+        "name": "onItemSelected",
+        "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "onItemSelected",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 136,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onItemSelected",
+            "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "onItemSelected",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 136,
+          "startColumn": 66,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onItemSelected",
+            "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView.OnItemSelectedListener",
+        "kind": "method",
+        "name": "onNothingSelected",
+        "descriptor": "(Landroid/widget/AdapterView;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "onNothingSelected",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 160,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onNothingSelected",
+            "descriptor": "(Landroid/widget/AdapterView;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.Adapter",
+        "kind": "method",
+        "name": "getItem",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "getItem",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 112,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.Adapter",
+            "kind": "method",
+            "name": "getItem",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.Adapter",
+        "kind": "method",
+        "name": "getView",
+        "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "getView",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 120,
+          "startColumn": 69,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.Adapter",
+            "kind": "method",
+            "name": "getView",
+            "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "getView",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 120,
+          "startColumn": 89,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.Adapter",
+            "kind": "method",
+            "name": "getView",
+            "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.BaseAdapter",
+        "kind": "method",
+        "name": "getDropDownView",
+        "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "getDropDownView",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 127,
+          "startColumn": 77,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.BaseAdapter",
+            "kind": "method",
+            "name": "getDropDownView",
+            "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.settings.SettingsActivity",
+          "functionName": "getDropDownView",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 127,
+          "startColumn": 97,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.BaseAdapter",
+            "kind": "method",
+            "name": "getDropDownView",
+            "descriptor": "(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "newInstance",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "CapturedType(out android/support/v4/app/Fragment)!",
+          "expectType": "android/support/v4/app/Fragment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 145,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "newInstance",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "fragmentClass.newInstance()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.greenrobot.eventbus.EventBus",
+        "kind": "method",
+        "name": "getDefault",
+        "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "EventBus.getDefault()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "org.greenrobot.eventbus.EventBus",
+            "kind": "method",
+            "name": "getDefault",
+            "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "EventBus.getDefault()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "EventBus.getDefault()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 92,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "org.greenrobot.eventbus.EventBus",
+            "kind": "method",
+            "name": "getDefault",
+            "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "EventBus.getDefault()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "EventBus.getDefault()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 187,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "org.greenrobot.eventbus.EventBus",
+            "kind": "method",
+            "name": "getDefault",
+            "descriptor": "()Lorg/greenrobot/eventbus/EventBus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/settings/SettingsActivity.kt"
+          ],
+          "content": "EventBus.getDefault()"
+        }
+      ]
+    }
+  ]
 }

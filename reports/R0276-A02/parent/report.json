@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:57:30.291239651+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-oxzxh46t/R0276-A02/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:32:12.159132974+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,80 +20,496 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Expression Usage": 5,
       "Uncertain Nullable Platform Caller": 42,
+      "Uncertain Nullable Platform Expression Usage": 5,
       "Unused Import": 1,
       "Nullable Passed To Platform Parameter": 5,
-      "Kotlin Inherit Java Nullability Inconsistency": 4
+      "Kotlin Inherit Java Nullability Inconsistency": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 12,
+      "AnchorCount": 11,
+      "UnanchoredIssueCount": 42
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 58, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/CharSequence", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 47, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 33, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 123, "startColumn": 13, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 72, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-oxzxh46t/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/ServiceUtils.java", "calledFunctionName": "loadWithPicasso", "calledFunctionStartLine": 43, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 42, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-oxzxh46t/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/ServiceUtils.java", "calledFunctionName": "performWebSearch", "calledFunctionStartLine": 173, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 53, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-oxzxh46t/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/ui/people/PersonLoader.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 18, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 33, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-oxzxh46t/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/TmdbTools.java", "calledFunctionName": "openTmdbPerson", "calledFunctionStartLine": 40, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 48, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-oxzxh46t/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/TmdbTools.java", "calledFunctionName": "buildProfileImageUrl", "calledFunctionStartLine": 59, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.battlelancer.seriesguide.ui.people.PersonFragment", "functionName": "onLoaderReset", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 36, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.battlelancer.seriesguide.ui.people.PersonFragment", "functionName": "onLoadFinished", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 37, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.battlelancer.seriesguide.ui.people.PersonFragment", "functionName": "onLoadFinished", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 61, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.battlelancer.seriesguide.ui.people.PersonFragment", "functionName": "onCreateLoader", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 155, "startColumn": 62, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.anim", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 32, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 18, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 60, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.anim", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 35, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 42, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Toast.makeText(activity, R.string.offline, Toast.LENGTH_SHORT)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 17, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 29, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 29, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 23, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 23, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 41, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 61, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 35, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 42, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 61, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 44, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 18, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "loaderManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 9, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 32, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 60, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 44, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 41, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 41, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 60, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 29, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 60, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 32, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Toast.makeText(activity, R.string.offline, Toast.LENGTH_SHORT)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 17, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "Toast.makeText(activity, R.string.offline, Toast.LENGTH_SHORT)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 35, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 42, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.anim", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.anim"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 18, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 44, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "loaderManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 9, "anchor": {"language": "java", "owner": "android.support.v4.app.Fragment", "kind": "method", "name": "getLoaderManager", "descriptor": "()Landroid/support/v4/app/LoaderManager;"}, "anchorRole": "receiver", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "loaderManager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 42, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 18, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 44, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 35, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.drawable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 61, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.drawable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 15, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 52, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 61, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.anim", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 32, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.anim"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 29, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.color"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 23, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 23, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 41, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 14, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "R.id"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 33, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "getContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "return", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "view.context"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/CharSequence", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 47, "anchor": {"language": "java", "owner": "com.battlelancer.seriesguide.util.TmdbTools", "kind": "method", "name": "buildPersonUrl", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "TmdbTools.buildPersonUrl(it.id)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 72, "anchor": {"language": "java", "owner": "com.uwetrottmann.tmdb2.entities.BasePerson", "kind": "field", "name": "id", "descriptor": "Ljava/lang/Integer;"}, "anchorRole": "return", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "it.id"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 123, "startColumn": 13, "anchor": {"language": "java", "owner": "com.uwetrottmann.tmdb2.entities.Person", "kind": "field", "name": "biography", "descriptor": "Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "{\n            person.biography\n        }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 58, "anchor": {"language": "java", "owner": "com.uwetrottmann.tmdb2.entities.BasePerson", "kind": "field", "name": "id", "descriptor": "Ljava/lang/Integer;"}, "anchorRole": "return", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "it.id"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.graphics.drawable.ColorDrawable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/ServiceUtils.java", "calledFunctionName": "loadWithPicasso", "calledFunctionStartLine": 43, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 42, "anchor": {"language": "java", "owner": "com.battlelancer.seriesguide.util.ServiceUtils", "kind": "method", "name": "loadWithPicasso", "descriptor": "(Landroid/content/Context;Ljava/lang/String;)Lcom/squareup/picasso/RequestCreator;"}, "anchorRole": "parameter", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "loadWithPicasso(activity,\n                    TmdbTools.buildProfileImageUrl(activity, person.profile_path,\n                            TmdbTools.ProfileImageSize.H632))"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/ServiceUtils.java", "calledFunctionName": "performWebSearch", "calledFunctionStartLine": 173, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 53, "anchor": {"language": "java", "owner": "com.battlelancer.seriesguide.util.ServiceUtils", "kind": "method", "name": "performWebSearch", "descriptor": "(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "performWebSearch(activity, it.name, TAG)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/TmdbTools.java", "calledFunctionName": "buildProfileImageUrl", "calledFunctionStartLine": 59, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 52, "anchor": {"language": "java", "owner": "com.battlelancer.seriesguide.util.TmdbTools", "kind": "method", "name": "buildProfileImageUrl", "descriptor": "(Landroid/content/Context;Ljava/lang/String;Lcom/battlelancer/seriesguide/util/TmdbTools$ProfileImageSize;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "buildProfileImageUrl(activity, person.profile_path,\n                            TmdbTools.ProfileImageSize.H632)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/ui/people/PersonLoader.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 18, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 33, "anchor": {"language": "java", "owner": "com.battlelancer.seriesguide.ui.people.PersonLoader", "kind": "constructor", "name": "PersonLoader", "descriptor": "(Landroid/content/Context;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "PersonLoader(context, personTmdbId)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/TmdbTools.java", "calledFunctionName": "openTmdbPerson", "calledFunctionStartLine": 40, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 48, "anchor": {"language": "java", "owner": "com.battlelancer.seriesguide.util.TmdbTools", "kind": "method", "name": "openTmdbPerson", "descriptor": "(Landroid/content/Context;ILjava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"], "content": "openTmdbPerson(activity, it.id, TAG)"}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.battlelancer.seriesguide.ui.people.PersonFragment", "functionName": "onLoadFinished", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 61, "anchor": {"language": "java", "owner": "android.support.v4.app.LoaderManager.LoaderCallbacks", "kind": "method", "name": "onLoadFinished", "descriptor": "(Landroid/support/v4/content/Loader;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.app.Fragment",
+        "kind": "method",
+        "name": "getLoaderManager",
+        "descriptor": "()Landroid/support/v4/app/LoaderManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "loaderManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 76,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.Fragment",
+            "kind": "method",
+            "name": "getLoaderManager",
+            "descriptor": "()Landroid/support/v4/app/LoaderManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "loaderManager"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.app.LoaderManager.LoaderCallbacks",
+        "kind": "method",
+        "name": "onLoadFinished",
+        "descriptor": "(Landroid/support/v4/content/Loader;Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.battlelancer.seriesguide.ui.people.PersonFragment",
+          "functionName": "onLoadFinished",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 160,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.LoaderManager.LoaderCallbacks",
+            "kind": "method",
+            "name": "onLoadFinished",
+            "descriptor": "(Landroid/support/v4/content/Loader;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "getContext",
+        "descriptor": "()Landroid/content/Context;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/Context!",
+          "expectType": "android/content/Context",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "getContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "view.context"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.battlelancer.seriesguide.ui.people.PersonLoader",
+        "kind": "constructor",
+        "name": "PersonLoader",
+        "descriptor": "(Landroid/content/Context;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/ui/people/PersonLoader.java",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 18,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 157,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.battlelancer.seriesguide.ui.people.PersonLoader",
+            "kind": "constructor",
+            "name": "PersonLoader",
+            "descriptor": "(Landroid/content/Context;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "PersonLoader(context, personTmdbId)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.battlelancer.seriesguide.util.ServiceUtils",
+        "kind": "method",
+        "name": "loadWithPicasso",
+        "descriptor": "(Landroid/content/Context;Ljava/lang/String;)Lcom/squareup/picasso/RequestCreator;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/ServiceUtils.java",
+          "calledFunctionName": "loadWithPicasso",
+          "calledFunctionStartLine": 43,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 129,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.battlelancer.seriesguide.util.ServiceUtils",
+            "kind": "method",
+            "name": "loadWithPicasso",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/String;)Lcom/squareup/picasso/RequestCreator;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "loadWithPicasso(activity,\n                    TmdbTools.buildProfileImageUrl(activity, person.profile_path,\n                            TmdbTools.ProfileImageSize.H632))"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.battlelancer.seriesguide.util.ServiceUtils",
+        "kind": "method",
+        "name": "performWebSearch",
+        "descriptor": "(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/ServiceUtils.java",
+          "calledFunctionName": "performWebSearch",
+          "calledFunctionStartLine": 173,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 102,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.battlelancer.seriesguide.util.ServiceUtils",
+            "kind": "method",
+            "name": "performWebSearch",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "performWebSearch(activity, it.name, TAG)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.battlelancer.seriesguide.util.TmdbTools",
+        "kind": "method",
+        "name": "buildPersonUrl",
+        "descriptor": "(I)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/CharSequence",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.battlelancer.seriesguide.util.TmdbTools",
+            "kind": "method",
+            "name": "buildPersonUrl",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "TmdbTools.buildPersonUrl(it.id)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.battlelancer.seriesguide.util.TmdbTools",
+        "kind": "method",
+        "name": "buildProfileImageUrl",
+        "descriptor": "(Landroid/content/Context;Ljava/lang/String;Lcom/battlelancer/seriesguide/util/TmdbTools$ProfileImageSize;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/TmdbTools.java",
+          "calledFunctionName": "buildProfileImageUrl",
+          "calledFunctionStartLine": 59,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "com.battlelancer.seriesguide.util.TmdbTools",
+            "kind": "method",
+            "name": "buildProfileImageUrl",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/String;Lcom/battlelancer/seriesguide/util/TmdbTools$ProfileImageSize;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "buildProfileImageUrl(activity, person.profile_path,\n                            TmdbTools.ProfileImageSize.H632)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.battlelancer.seriesguide.util.TmdbTools",
+        "kind": "method",
+        "name": "openTmdbPerson",
+        "descriptor": "(Landroid/content/Context;ILjava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0276-A02/parent/checkout/app/src/main/java/com/battlelancer/seriesguide/util/TmdbTools.java",
+          "calledFunctionName": "openTmdbPerson",
+          "calledFunctionStartLine": 40,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 88,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "com.battlelancer.seriesguide.util.TmdbTools",
+            "kind": "method",
+            "name": "openTmdbPerson",
+            "descriptor": "(Landroid/content/Context;ILjava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "openTmdbPerson(activity, it.id, TAG)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.uwetrottmann.tmdb2.entities.BasePerson",
+        "kind": "field",
+        "name": "id",
+        "descriptor": "Ljava/lang/Integer;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Int!",
+          "expectType": "kotlin/Int",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 88,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "com.uwetrottmann.tmdb2.entities.BasePerson",
+            "kind": "field",
+            "name": "id",
+            "descriptor": "Ljava/lang/Integer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "it.id"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Int!",
+          "expectType": "kotlin/Int",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 72,
+          "anchor": {
+            "language": "java",
+            "owner": "com.uwetrottmann.tmdb2.entities.BasePerson",
+            "kind": "field",
+            "name": "id",
+            "descriptor": "Ljava/lang/Integer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "it.id"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.uwetrottmann.tmdb2.entities.Person",
+        "kind": "field",
+        "name": "biography",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "@EnhancedNullability kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 123,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.uwetrottmann.tmdb2.entities.Person",
+            "kind": "field",
+            "name": "biography",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/battlelancer/seriesguide/ui/people/PersonFragment.kt"
+          ],
+          "content": "{\n            person.biography\n        }"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:31:12.856838645+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0044-A03/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:54:43.447536155+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0044-A03/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,14 +22,55 @@
     "IssueStatistics": {
       "Excessive Parameters": 1,
       "Missing Nullability Annotation On Java": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 1,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
+    "Missing Nullability Annotation On Java": [
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.javascriptengine.JavaScriptConsoleCallback.ConsoleMessage", "functionName": "toString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 166, "startColumn": 16, "anchor": {"language": "java", "owner": "androidx.javascriptengine.JavaScriptConsoleCallback.ConsoleMessage", "kind": "method", "name": "toString", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/javascriptengine/javascriptengine/src/main/java/androidx/javascriptengine/JavaScriptConsoleCallback.java"]}
+    ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 6, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "ConsoleMessage(@Level int level,@NonNull String message,@NonNull String source,int line,int column,@Nullable String trace)", "layer": "MEMBER", "valueParamList": ["@Level int level", "@NonNull String message", "@NonNull String source", "int line", "int column", "@Nullable String trace"], "startLine": 81, "startColumn": 9, "affectedFiles": ["/javascriptengine/javascriptengine/src/main/java/androidx/javascriptengine/JavaScriptConsoleCallback.java"]}
-    ],
-    "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.javascriptengine.JavaScriptConsoleCallback.ConsoleMessage", "functionName": "toString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 166, "startColumn": 16, "affectedFiles": ["/javascriptengine/javascriptengine/src/main/java/androidx/javascriptengine/JavaScriptConsoleCallback.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.javascriptengine.JavaScriptConsoleCallback.ConsoleMessage",
+        "kind": "method",
+        "name": "toString",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.javascriptengine.JavaScriptConsoleCallback.ConsoleMessage",
+          "functionName": "toString",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 166,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.javascriptengine.JavaScriptConsoleCallback.ConsoleMessage",
+            "kind": "method",
+            "name": "toString",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/javascriptengine/javascriptengine/src/main/java/androidx/javascriptengine/JavaScriptConsoleCallback.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

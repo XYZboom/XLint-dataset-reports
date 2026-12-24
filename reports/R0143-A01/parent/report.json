@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:51:31.433608772+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0143-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:41:10.107649043+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0143-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,39 +20,536 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Expression Usage": 1,
       "Uncertain Nullable Platform Caller": 1,
+      "Uncertain Nullable Platform Expression Usage": 1,
       "Non-Null Assertion On Nullable Type": 13,
       "Kotlin Inherit Java Nullability Inconsistency": 4
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 19,
+      "AnchorCount": 8,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "getError", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 158, "startColumn": 30, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onPageFailure", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 191, "startColumn": 9, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageSuccess", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 200, "startColumn": 48, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageFailure", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 204, "startColumn": 48, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "getError", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 158, "startColumn": 30, "anchor": {"language": "java", "owner": "com.hippo.glgallery.GalleryProvider", "kind": "method", "name": "getError", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageFailure", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 204, "startColumn": 48, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener", "kind": "method", "name": "onGetImageFailure", "descriptor": "(ILjava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onGetImageSuccess", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 200, "startColumn": 48, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener", "kind": "method", "name": "onGetImageSuccess", "descriptor": "(ILcom/hippo/image/Image;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider", "functionName": "onPageFailure", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 191, "startColumn": 9, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener", "kind": "method", "name": "onPageFailure", "descriptor": "(ILjava/lang/String;III)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 118, "startColumn": 34, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 160, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 32, "startColumn": 9, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 104, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 65, "startColumn": 29, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 211, "startColumn": 48, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 47, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 136, "startColumn": 34, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 154, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 88, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 88, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 154, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 211, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider.ReleaseTask", "kind": "property", "name": "mSpiderQueen"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 65, "startColumn": 29, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 136, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 110, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 47, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 104, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 32, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 160, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 118, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider", "kind": "property", "name": "mSpiderQueen", "descriptor": "SpiderQueen?"}, "anchorRole": "base", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "mSpiderQueen!!"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SimpleHandler.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 13, "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SimpleHandler.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 13, "anchor": {"language": "java", "owner": "com.hippo.yorozuya.SimpleHandler", "kind": "method", "name": "getInstance", "descriptor": "()Landroid/os/Handler;"}, "anchorRole": "receiver", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "SimpleHandler.getInstance()"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 13, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.spider.SpiderQueen", "kind": "method", "name": "getError", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"], "content": "{\n            mSpiderQueen!!.error\n        }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener",
+        "kind": "method",
+        "name": "onGetImageFailure",
+        "descriptor": "(ILjava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+          "functionName": "onGetImageFailure",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 204,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener",
+            "kind": "method",
+            "name": "onGetImageFailure",
+            "descriptor": "(ILjava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener",
+        "kind": "method",
+        "name": "onGetImageSuccess",
+        "descriptor": "(ILcom/hippo/image/Image;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+          "functionName": "onGetImageSuccess",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 200,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener",
+            "kind": "method",
+            "name": "onGetImageSuccess",
+            "descriptor": "(ILcom/hippo/image/Image;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener",
+        "kind": "method",
+        "name": "onPageFailure",
+        "descriptor": "(ILjava/lang/String;III)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+          "functionName": "onPageFailure",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 191,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.spider.SpiderQueen.OnSpiderListener",
+            "kind": "method",
+            "name": "onPageFailure",
+            "descriptor": "(ILjava/lang/String;III)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.spider.SpiderQueen",
+        "kind": "method",
+        "name": "getError",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 160,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.spider.SpiderQueen",
+            "kind": "method",
+            "name": "getError",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "{\n            mSpiderQueen!!.error\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.glgallery.GalleryProvider",
+        "kind": "method",
+        "name": "getError",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+          "functionName": "getError",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 158,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.glgallery.GalleryProvider",
+            "kind": "method",
+            "name": "getError",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.yorozuya.SimpleHandler",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "()Landroid/os/Handler;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SimpleHandler.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 40,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.yorozuya.SimpleHandler",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Landroid/os/Handler;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "SimpleHandler.getInstance()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider.ReleaseTask",
+        "kind": "property",
+        "name": "mSpiderQueen"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 211,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider.ReleaseTask",
+            "kind": "property",
+            "name": "mSpiderQueen"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+        "kind": "property",
+        "name": "mSpiderQueen",
+        "descriptor": "SpiderQueen?"
+      },
+      "issueCount": 12,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 32,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 38,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 47,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 65,
+          "startColumn": 29,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 88,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 96,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 104,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 136,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 154,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 160,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.hippo.ehviewer.gallery.EhGalleryProvider",
+            "kind": "property",
+            "name": "mSpiderQueen",
+            "descriptor": "SpiderQueen?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/hippo/ehviewer/gallery/EhGalleryProvider.kt"
+          ],
+          "content": "mSpiderQueen!!"
+        }
+      ]
+    }
+  ]
 }

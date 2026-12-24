@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:02:46.369088490+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0059-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:02:22.012820015+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0059-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,17 +21,246 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 7
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 7,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "focusToNextAction", "parameterIndex": 1, "parameterName": "action", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 73, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "mAdapters", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 63, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "updateTextIntoAction", "parameterIndex": 1, "parameterName": "v", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 188, "startColumn": 85, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "focusToNextAction", "parameterIndex": 0, "parameterName": "adapter", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 51, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "mEditListener", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 26, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "TAG_EDIT", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 33, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "updateTextIntoAction", "parameterIndex": 0, "parameterName": "avh", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 188, "startColumn": 71, "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "updateTextIntoAction", "parameterIndex": 1, "parameterName": "v", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 188, "startColumn": 85, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "method", "name": "updateTextIntoAction", "descriptor": "(Landroidx/leanback/widget/GuidedActionsStylist$ViewHolder;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "updateTextIntoAction", "parameterIndex": 0, "parameterName": "avh", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 188, "startColumn": 71, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "method", "name": "updateTextIntoAction", "descriptor": "(Landroidx/leanback/widget/GuidedActionsStylist$ViewHolder;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "TAG_EDIT", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 33, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "field", "name": "TAG_EDIT", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "focusToNextAction", "parameterIndex": 1, "parameterName": "action", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 73, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "method", "name": "focusToNextAction", "descriptor": "(Landroidx/leanback/widget/GuidedActionAdapter;Landroidx/leanback/widget/GuidedAction;J)Z"}, "anchorRole": "parameter", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "mAdapters", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 63, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "field", "name": "mAdapters", "descriptor": "Ljava/util/ArrayList;"}, "anchorRole": "field", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "mEditListener", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 26, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "field", "name": "mEditListener", "descriptor": "Landroidx/leanback/widget/GuidedActionAdapter$EditListener;"}, "anchorRole": "field", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup", "functionName": "focusToNextAction", "parameterIndex": 0, "parameterName": "adapter", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 51, "anchor": {"language": "java", "owner": "androidx.leanback.widget.GuidedActionAdapterGroup", "kind": "method", "name": "focusToNextAction", "descriptor": "(Landroidx/leanback/widget/GuidedActionAdapter;Landroidx/leanback/widget/GuidedAction;J)Z"}, "anchorRole": "parameter", "affectedFiles": ["/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+        "kind": "field",
+        "name": "TAG_EDIT",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "TAG_EDIT",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 40,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "field",
+            "name": "TAG_EDIT",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+        "kind": "field",
+        "name": "mAdapters",
+        "descriptor": "Ljava/util/ArrayList;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "mAdapters",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 43,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "field",
+            "name": "mAdapters",
+            "descriptor": "Ljava/util/ArrayList;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+        "kind": "field",
+        "name": "mEditListener",
+        "descriptor": "Landroidx/leanback/widget/GuidedActionAdapter$EditListener;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "mEditListener",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 46,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "field",
+            "name": "mEditListener",
+            "descriptor": "Landroidx/leanback/widget/GuidedActionAdapter$EditListener;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+        "kind": "method",
+        "name": "focusToNextAction",
+        "descriptor": "(Landroidx/leanback/widget/GuidedActionAdapter;Landroidx/leanback/widget/GuidedAction;J)Z"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "focusToNextAction",
+          "parameterIndex": 0,
+          "parameterName": "adapter",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "method",
+            "name": "focusToNextAction",
+            "descriptor": "(Landroidx/leanback/widget/GuidedActionAdapter;Landroidx/leanback/widget/GuidedAction;J)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "focusToNextAction",
+          "parameterIndex": 1,
+          "parameterName": "action",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 73,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "method",
+            "name": "focusToNextAction",
+            "descriptor": "(Landroidx/leanback/widget/GuidedActionAdapter;Landroidx/leanback/widget/GuidedAction;J)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+        "kind": "method",
+        "name": "updateTextIntoAction",
+        "descriptor": "(Landroidx/leanback/widget/GuidedActionsStylist$ViewHolder;Ljava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "updateTextIntoAction",
+          "parameterIndex": 0,
+          "parameterName": "avh",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 188,
+          "startColumn": 71,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "method",
+            "name": "updateTextIntoAction",
+            "descriptor": "(Landroidx/leanback/widget/GuidedActionsStylist$ViewHolder;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.leanback.widget.GuidedActionAdapterGroup",
+          "functionName": "updateTextIntoAction",
+          "parameterIndex": 1,
+          "parameterName": "v",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 188,
+          "startColumn": 85,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.leanback.widget.GuidedActionAdapterGroup",
+            "kind": "method",
+            "name": "updateTextIntoAction",
+            "descriptor": "(Landroidx/leanback/widget/GuidedActionsStylist$ViewHolder;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/leanback/leanback/src/main/java/androidx/leanback/widget/GuidedActionAdapterGroup.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

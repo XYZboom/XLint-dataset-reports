@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:22:23.596846041+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-yr7dwf7n/R0075-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:30:29.454942575+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0075-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,13 +21,126 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.concurrent.futures.ResolvableFuture", "functionName": "setException", "parameterIndex": 0, "parameterName": "throwable", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 43, "affectedFiles": ["/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.concurrent.futures.ResolvableFuture", "functionName": "setFuture", "parameterIndex": 0, "parameterName": "future", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 60, "affectedFiles": ["/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.concurrent.futures.ResolvableFuture", "functionName": "create", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 23, "affectedFiles": ["/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.concurrent.futures.ResolvableFuture", "functionName": "create", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 23, "anchor": {"language": "java", "owner": "androidx.concurrent.futures.ResolvableFuture", "kind": "method", "name": "create", "descriptor": "()Landroidx/concurrent/futures/ResolvableFuture;"}, "anchorRole": "return", "affectedFiles": ["/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.concurrent.futures.ResolvableFuture", "functionName": "setException", "parameterIndex": 0, "parameterName": "throwable", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 43, "anchor": {"language": "java", "owner": "androidx.concurrent.futures.ResolvableFuture", "kind": "method", "name": "setException", "descriptor": "(Ljava/lang/Throwable;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.concurrent.futures.ResolvableFuture", "functionName": "setFuture", "parameterIndex": 0, "parameterName": "future", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 60, "anchor": {"language": "java", "owner": "androidx.concurrent.futures.ResolvableFuture", "kind": "method", "name": "setFuture", "descriptor": "(Lcom/google/common/util/concurrent/ListenableFuture;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.concurrent.futures.ResolvableFuture",
+        "kind": "method",
+        "name": "create",
+        "descriptor": "()Landroidx/concurrent/futures/ResolvableFuture;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.concurrent.futures.ResolvableFuture",
+          "functionName": "create",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 44,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.concurrent.futures.ResolvableFuture",
+            "kind": "method",
+            "name": "create",
+            "descriptor": "()Landroidx/concurrent/futures/ResolvableFuture;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.concurrent.futures.ResolvableFuture",
+        "kind": "method",
+        "name": "setException",
+        "descriptor": "(Ljava/lang/Throwable;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.concurrent.futures.ResolvableFuture",
+          "functionName": "setException",
+          "parameterIndex": 0,
+          "parameterName": "throwable",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 54,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.concurrent.futures.ResolvableFuture",
+            "kind": "method",
+            "name": "setException",
+            "descriptor": "(Ljava/lang/Throwable;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.concurrent.futures.ResolvableFuture",
+        "kind": "method",
+        "name": "setFuture",
+        "descriptor": "(Lcom/google/common/util/concurrent/ListenableFuture;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.concurrent.futures.ResolvableFuture",
+          "functionName": "setFuture",
+          "parameterIndex": 0,
+          "parameterName": "future",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 59,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.concurrent.futures.ResolvableFuture",
+            "kind": "method",
+            "name": "setFuture",
+            "descriptor": "(Lcom/google/common/util/concurrent/ListenableFuture;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/concurrent/concurrent-futures/src/main/java/androidx/concurrent/futures/ResolvableFuture.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

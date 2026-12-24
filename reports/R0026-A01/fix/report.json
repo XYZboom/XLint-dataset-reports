@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:49:47.005766392+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0026-A01/fix/checkout/libsignal-service/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:53:23.340601064+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0026-A01/fix/checkout/libsignal-service/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,56 +20,624 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
+      "Uncertain Nullable Platform Caller": 7,
       "Uncertain Nullable Platform Expression Usage": 4,
-      "Uncertain Nullable Platform Caller": 6,
       "Unused Import": 6,
       "Non-Null Assertion On Nullable Type": 5,
+      "Optional In Kotlin": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 4,
-      "Optimized Tail Recursion": 1,
-      "Optional In Kotlin": 1
+      "Optimized Tail Recursion": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 18,
+      "AnchorCount": 14,
+      "UnanchoredIssueCount": 10
     }
   },
   "Issues": {
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 235, "startColumn": 7, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 297, "startColumn": 7, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 301, "startColumn": 19, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 265, "startColumn": 7, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 268, "startColumn": 56, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onIncomingMessage", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 365, "startColumn": 36, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onIncomingMessage", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 365, "startColumn": 58, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onQueueEmpty", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 390, "startColumn": 31, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onConnectionInterrupted", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 382, "startColumn": 42, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.LinkedBlockingQueue"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.IOException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicLong"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 35, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.IOException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.TimeoutException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 34, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.locks.ReentrantLock"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ConcurrentHashMap"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 31, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.TimeoutException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 34, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ConcurrentHashMap"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 31, "startColumn": 1, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "expectType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 332, "startColumn": 12, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/signal/libsignal/internal/CompletableFuture<org/signal/libsignal/net/AuthenticatedChatConnection!>!", "expectType": "org/signal/libsignal/internal/CompletableFuture<out org/signal/libsignal/net/ChatConnection>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 9, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/signal/libsignal/internal/CompletableFuture<org/signal/libsignal/net/UnauthenticatedChatConnection!>!", "expectType": "org/signal/libsignal/internal/CompletableFuture<out org/signal/libsignal/net/ChatConnection>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 9, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "expectType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 346, "startColumn": 14, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 268, "startColumn": 56, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "method", "name": "sendRequest", "descriptor": "(WebSocketRequestMessage):Single<WebsocketResponse>"}, "anchorRole": "base", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "response!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 265, "startColumn": 7, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "property", "name": "chatConnection", "descriptor": "ChatConnection?"}, "anchorRole": "base", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "chatConnection!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 301, "startColumn": 19, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "method", "name": "sendKeepAlive", "descriptor": "():Unit"}, "anchorRole": "base", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "response!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 235, "startColumn": 7, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "property", "name": "chatConnection", "descriptor": "ChatConnection?"}, "anchorRole": "base", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "chatConnection!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 297, "startColumn": 7, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "property", "name": "chatConnection", "descriptor": "ChatConnection?"}, "anchorRole": "base", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "chatConnection!!"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "this.body", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 9, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "credentialsProvider.username", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 14, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "this.headers", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 9, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response.message", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 351, "startColumn": 35, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parts", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 15, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "credentialsProvider.password", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 14, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
-    ],
-    "Optimized Tail Recursion": [
-      {"issueName": "Optimized Tail Recursion", "severity": "suggestion", "confidenceLevel": "HIGH", "functionSignature": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.readRequestInternal(timeoutMillis,originalTimeoutMillis)", "layer": "MEMBER", "valueParamList": ["timeoutMillis", "originalTimeoutMillis"], "startLine": 335, "startColumn": 3, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response.message", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 351, "startColumn": 35, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "response.message"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parts", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 15, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.Companion.toLibSignalRequest", "kind": "property", "name": "parts"}, "anchorRole": "receiver", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "parts"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "credentialsProvider.password", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 14, "anchor": {"language": "java", "owner": "org.whispersystems.signalservice.api.util.CredentialsProvider", "kind": "method", "name": "getPassword", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "credentialsProvider.password"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Instant.now()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 35, "anchor": {"language": "java", "owner": "java.time.Instant", "kind": "method", "name": "now", "descriptor": "()Ljava/time/Instant;"}, "anchorRole": "receiver", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "Instant.now()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "this.headers", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 9, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "this.headers"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "this.body", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 9, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.ChatConnection.Response", "kind": "method", "name": "body", "descriptor": "()[B"}, "anchorRole": "receiver", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "this.body"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "credentialsProvider.username", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 14, "anchor": {"language": "java", "owner": "org.whispersystems.signalservice.api.util.CredentialsProvider", "kind": "method", "name": "getUsername", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "credentialsProvider.username"}
     ],
     "Optional In Kotlin": [
       {"issueName": "Optional In Kotlin", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "functionName": "readRequestIfAvailable", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 326, "startColumn": 3, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "position": "return"}
+    ],
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onIncomingMessage", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 365, "startColumn": 36, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.ChatConnectionListener", "kind": "method", "name": "onIncomingMessage", "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;[BJLorg/signal/libsignal/net/ChatConnectionListener$ServerMessageAck;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onConnectionInterrupted", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 382, "startColumn": 42, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.ChatConnectionListener", "kind": "method", "name": "onConnectionInterrupted", "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;Lorg/signal/libsignal/net/ChatServiceException;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onQueueEmpty", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 390, "startColumn": 31, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.ChatConnectionListener", "kind": "method", "name": "onQueueEmpty", "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener", "functionName": "onIncomingMessage", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 365, "startColumn": 58, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.ChatConnectionListener", "kind": "method", "name": "onIncomingMessage", "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;[BJLorg/signal/libsignal/net/ChatConnectionListener$ServerMessageAck;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/signal/libsignal/internal/CompletableFuture<org/signal/libsignal/net/AuthenticatedChatConnection!>!", "expectType": "org/signal/libsignal/internal/CompletableFuture<out org/signal/libsignal/net/ChatConnection>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 9, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.Network", "kind": "method", "name": "connectAuthChat", "descriptor": "(Ljava/lang/String;Ljava/lang/String;ZLorg/signal/libsignal/net/ChatConnectionListener;)Lorg/signal/libsignal/internal/CompletableFuture;"}, "anchorRole": "return", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "{\n        network.connectAuthChat(credentialsProvider.username, credentialsProvider.password, receiveStories, listener)\n      }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/signal/libsignal/internal/CompletableFuture<org/signal/libsignal/net/UnauthenticatedChatConnection!>!", "expectType": "org/signal/libsignal/internal/CompletableFuture<out org/signal/libsignal/net/ChatConnection>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 9, "anchor": {"language": "java", "owner": "org.signal.libsignal.net.Network", "kind": "method", "name": "connectUnauthChat", "descriptor": "(Lorg/signal/libsignal/net/ChatConnectionListener;)Lorg/signal/libsignal/internal/CompletableFuture;"}, "anchorRole": "return", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "{\n        network.connectUnauthChat(listener)\n      }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "expectType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 332, "startColumn": 12, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "method", "name": "readRequestInternal", "descriptor": "(Long, Long):WebSocketRequestMessage"}, "anchorRole": "return", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "readRequestInternal(timeoutMillis, timeoutMillis)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "expectType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 346, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection", "kind": "method", "name": "readRequestInternal", "descriptor": "(Long, Long):WebSocketRequestMessage"}, "anchorRole": "return", "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"], "content": "readRequestInternal(timeoutRemainingMillis, originalTimeoutMillis)"}
+    ],
+    "Optimized Tail Recursion": [
+      {"issueName": "Optimized Tail Recursion", "severity": "suggestion", "confidenceLevel": "HIGH", "functionSignature": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.readRequestInternal(timeoutMillis,originalTimeoutMillis)", "layer": "MEMBER", "valueParamList": ["timeoutMillis", "originalTimeoutMillis"], "startLine": 335, "startColumn": 3, "affectedFiles": ["/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.time.Instant",
+        "kind": "method",
+        "name": "now",
+        "descriptor": "()Ljava/time/Instant;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Instant.now()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 304,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "java.time.Instant",
+            "kind": "method",
+            "name": "now",
+            "descriptor": "()Ljava/time/Instant;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "Instant.now()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.libsignal.net.ChatConnection.Response",
+        "kind": "method",
+        "name": "body",
+        "descriptor": "()[B"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "this.body",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.ChatConnection.Response",
+            "kind": "method",
+            "name": "body",
+            "descriptor": "()[B"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "this.body"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.libsignal.net.ChatConnectionListener",
+        "kind": "method",
+        "name": "onConnectionInterrupted",
+        "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;Lorg/signal/libsignal/net/ChatServiceException;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener",
+          "functionName": "onConnectionInterrupted",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 382,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.ChatConnectionListener",
+            "kind": "method",
+            "name": "onConnectionInterrupted",
+            "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;Lorg/signal/libsignal/net/ChatServiceException;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.libsignal.net.ChatConnectionListener",
+        "kind": "method",
+        "name": "onIncomingMessage",
+        "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;[BJLorg/signal/libsignal/net/ChatConnectionListener$ServerMessageAck;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener",
+          "functionName": "onIncomingMessage",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 365,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.ChatConnectionListener",
+            "kind": "method",
+            "name": "onIncomingMessage",
+            "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;[BJLorg/signal/libsignal/net/ChatConnectionListener$ServerMessageAck;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener",
+          "functionName": "onIncomingMessage",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 365,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.ChatConnectionListener",
+            "kind": "method",
+            "name": "onIncomingMessage",
+            "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;[BJLorg/signal/libsignal/net/ChatConnectionListener$ServerMessageAck;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.libsignal.net.ChatConnectionListener",
+        "kind": "method",
+        "name": "onQueueEmpty",
+        "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.LibSignalChatListener",
+          "functionName": "onQueueEmpty",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 390,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.ChatConnectionListener",
+            "kind": "method",
+            "name": "onQueueEmpty",
+            "descriptor": "(Lorg/signal/libsignal/net/ChatConnection;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.libsignal.net.Network",
+        "kind": "method",
+        "name": "connectAuthChat",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/String;ZLorg/signal/libsignal/net/ChatConnectionListener;)Lorg/signal/libsignal/internal/CompletableFuture;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/signal/libsignal/internal/CompletableFuture<org/signal/libsignal/net/AuthenticatedChatConnection!>!",
+          "expectType": "org/signal/libsignal/internal/CompletableFuture<out org/signal/libsignal/net/ChatConnection>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.Network",
+            "kind": "method",
+            "name": "connectAuthChat",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;ZLorg/signal/libsignal/net/ChatConnectionListener;)Lorg/signal/libsignal/internal/CompletableFuture;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "{\n        network.connectAuthChat(credentialsProvider.username, credentialsProvider.password, receiveStories, listener)\n      }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.signal.libsignal.net.Network",
+        "kind": "method",
+        "name": "connectUnauthChat",
+        "descriptor": "(Lorg/signal/libsignal/net/ChatConnectionListener;)Lorg/signal/libsignal/internal/CompletableFuture;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/signal/libsignal/internal/CompletableFuture<org/signal/libsignal/net/UnauthenticatedChatConnection!>!",
+          "expectType": "org/signal/libsignal/internal/CompletableFuture<out org/signal/libsignal/net/ChatConnection>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 159,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "org.signal.libsignal.net.Network",
+            "kind": "method",
+            "name": "connectUnauthChat",
+            "descriptor": "(Lorg/signal/libsignal/net/ChatConnectionListener;)Lorg/signal/libsignal/internal/CompletableFuture;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "{\n        network.connectUnauthChat(listener)\n      }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.signalservice.api.util.CredentialsProvider",
+        "kind": "method",
+        "name": "getPassword",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "credentialsProvider.password",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 148,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.signalservice.api.util.CredentialsProvider",
+            "kind": "method",
+            "name": "getPassword",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "credentialsProvider.password"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.signalservice.api.util.CredentialsProvider",
+        "kind": "method",
+        "name": "getUsername",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "credentialsProvider.username",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 147,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.signalservice.api.util.CredentialsProvider",
+            "kind": "method",
+            "name": "getUsername",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "credentialsProvider.username"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.Companion.toLibSignalRequest",
+        "kind": "property",
+        "name": "parts"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parts",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 15,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection.Companion.toLibSignalRequest",
+            "kind": "property",
+            "name": "parts"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "parts"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+        "kind": "method",
+        "name": "readRequestInternal",
+        "descriptor": "(Long, Long):WebSocketRequestMessage"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage",
+          "expectType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 332,
+          "startColumn": 12,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "method",
+            "name": "readRequestInternal",
+            "descriptor": "(Long, Long):WebSocketRequestMessage"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "readRequestInternal(timeoutMillis, timeoutMillis)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage",
+          "expectType": "ERROR CLASS: Symbol not found for WebSocketRequestMessage",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 346,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "method",
+            "name": "readRequestInternal",
+            "descriptor": "(Long, Long):WebSocketRequestMessage"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "readRequestInternal(timeoutRemainingMillis, originalTimeoutMillis)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+        "kind": "method",
+        "name": "sendKeepAlive",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 301,
+          "startColumn": 19,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "method",
+            "name": "sendKeepAlive",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "response!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+        "kind": "method",
+        "name": "sendRequest",
+        "descriptor": "(WebSocketRequestMessage):Single<WebsocketResponse>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 268,
+          "startColumn": 56,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "method",
+            "name": "sendRequest",
+            "descriptor": "(WebSocketRequestMessage):Single<WebsocketResponse>"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "response!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+        "kind": "property",
+        "name": "chatConnection",
+        "descriptor": "ChatConnection?"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 235,
+          "startColumn": 7,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "property",
+            "name": "chatConnection",
+            "descriptor": "ChatConnection?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "chatConnection!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 265,
+          "startColumn": 7,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "property",
+            "name": "chatConnection",
+            "descriptor": "ChatConnection?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "chatConnection!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 297,
+          "startColumn": 7,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.whispersystems.signalservice.internal.websocket.LibSignalChatConnection",
+            "kind": "property",
+            "name": "chatConnection",
+            "descriptor": "ChatConnection?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/whispersystems/signalservice/internal/websocket/LibSignalChatConnection.kt"
+          ],
+          "content": "chatConnection!!"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:53:18.071096534+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0193-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:48:38.661300121+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0193-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,16 +21,235 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 6
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "setAccessibilityDescription", "parameterIndex": 0, "parameterName": "accessibilityDescription", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 50, "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "AccessibleClickableSpan", "parameterIndex": 0, "parameterName": "accessibilityDescription", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 14, "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "mAccessibilityDescription", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 31, "startColumn": 18, "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "setAccessibilityRole", "parameterIndex": 0, "parameterName": "accessibilityRole", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 55, "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "AccessibleClickableSpan", "parameterIndex": 0, "parameterName": "accessibilityDescription", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 41, "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "getAccessibilityDescription", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 10, "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "setAccessibilityRole", "parameterIndex": 0, "parameterName": "accessibilityRole", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 55, "anchor": {"language": "java", "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "kind": "method", "name": "setAccessibilityRole", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "AccessibleClickableSpan", "parameterIndex": 0, "parameterName": "accessibilityDescription", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "kind": "constructor", "name": "AccessibleClickableSpan", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "mAccessibilityDescription", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 31, "startColumn": 18, "anchor": {"language": "java", "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "kind": "field", "name": "mAccessibilityDescription", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "getAccessibilityDescription", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "kind": "method", "name": "getAccessibilityDescription", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "setAccessibilityDescription", "parameterIndex": 0, "parameterName": "accessibilityDescription", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "kind": "method", "name": "setAccessibilityDescription", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "functionName": "AccessibleClickableSpan", "parameterIndex": 0, "parameterName": "accessibilityDescription", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 14, "anchor": {"language": "java", "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan", "kind": "constructor", "name": "AccessibleClickableSpan", "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+        "kind": "constructor",
+        "name": "AccessibleClickableSpan",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+          "functionName": "AccessibleClickableSpan",
+          "parameterIndex": 0,
+          "parameterName": "accessibilityDescription",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 52,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+            "kind": "constructor",
+            "name": "AccessibleClickableSpan",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+        "kind": "constructor",
+        "name": "AccessibleClickableSpan",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+          "functionName": "AccessibleClickableSpan",
+          "parameterIndex": 0,
+          "parameterName": "accessibilityDescription",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 57,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+            "kind": "constructor",
+            "name": "AccessibleClickableSpan",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+        "kind": "field",
+        "name": "mAccessibilityDescription",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+          "functionName": "mAccessibilityDescription",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 31,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+            "kind": "field",
+            "name": "mAccessibilityDescription",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+        "kind": "method",
+        "name": "getAccessibilityDescription",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+          "functionName": "getAccessibilityDescription",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 34,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+            "kind": "method",
+            "name": "getAccessibilityDescription",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+        "kind": "method",
+        "name": "setAccessibilityDescription",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+          "functionName": "setAccessibilityDescription",
+          "parameterIndex": 0,
+          "parameterName": "accessibilityDescription",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+            "kind": "method",
+            "name": "setAccessibilityDescription",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+        "kind": "method",
+        "name": "setAccessibilityRole",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+          "functionName": "setAccessibilityRole",
+          "parameterIndex": 0,
+          "parameterName": "accessibilityRole",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 48,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.widget.accessibility.delegates.AccessibleClickableSpan",
+            "kind": "method",
+            "name": "setAccessibilityRole",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-widget/src/main/java/com/facebook/litho/widget/accessibility/AccessibleClickableSpan.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

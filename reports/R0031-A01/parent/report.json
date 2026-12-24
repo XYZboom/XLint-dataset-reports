@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T19:25:09.131716313+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-dvqqs9pa/R0031-A01/parent/checkout/fragment/fragment/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T12:31:43.680273077+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-kvqbulcu/R0031-A01/parent/checkout/fragment/fragment/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -26,49 +26,637 @@
       "Non-Null Assertion On Nullable Type": 1,
       "Nullable Passed To Platform Parameter": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 11
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 19,
+      "AnchorCount": 12,
+      "UnanchoredIssueCount": 10
     }
   },
   "Issues": {
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "removeView", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 278, "startColumn": 36, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "removeView", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "dispatchApplyWindowInsets", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 74, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "dispatchApplyWindowInsets", "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"}, "anchorRole": "return", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "setOnApplyWindowInsetsListener", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 182, "startColumn": 56, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "setOnApplyWindowInsetsListener", "descriptor": "(Landroid/view/View$OnApplyWindowInsetsListener;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "addView", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 259, "startColumn": 33, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "addView", "descriptor": "(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "onApplyWindowInsets", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 187, "startColumn": 45, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "onApplyWindowInsets", "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "endViewTransition", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 239, "startColumn": 43, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "endViewTransition", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "onApplyWindowInsets", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 187, "startColumn": 68, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "onApplyWindowInsets", "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"}, "anchorRole": "return", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "dispatchApplyWindowInsets", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 51, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "dispatchApplyWindowInsets", "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "removeViewInLayout", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 273, "startColumn": 44, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "removeViewInLayout", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "drawChild", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 222, "startColumn": 54, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "drawChild", "descriptor": "(Landroid/graphics/Canvas;Landroid/view/View;J)Z"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "startViewTransition", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 232, "startColumn": 45, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "startViewTransition", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]}
+    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 29, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 45, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 49, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 34, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 38, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 49, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 29, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 38, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 34, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 45, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 45, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 49, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 45, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 38, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 49, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 29, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 34, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 29, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 38, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 34, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "R"}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 301, "startColumn": 13, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 268, "startColumn": 9, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 293, "startColumn": 13, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 285, "startColumn": 13, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "propertyType": "local"}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 200, "startColumn": 51, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 268, "startColumn": 9, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "getChildAt", "descriptor": "(I)Landroid/view/View;"}, "anchorRole": "property", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "val view = getChildAt(index)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 285, "startColumn": 13, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "getChildAt", "descriptor": "(I)Landroid/view/View;"}, "anchorRole": "property", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "val view = getChildAt(i)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 301, "startColumn": 13, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "getChildAt", "descriptor": "(I)Landroid/view/View;"}, "anchorRole": "property", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "val view = getChildAt(i)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/view/View", "propertyName": "view", "upperBound": "android/view/View?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 293, "startColumn": 13, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "getChildAt", "descriptor": "(I)Landroid/view/View;"}, "anchorRole": "property", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "val view = getChildAt(i)", "propertyType": "local"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/ClassLoader!", "expectType": "@EnhancedNullability @R|org/jspecify/annotations/NonNull|()  java/lang/ClassLoader", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 48, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "@EnhancedNullability android/view/View", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 54, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "drawChild", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 222, "startColumn": 54, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "dispatchApplyWindowInsets", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 74, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "removeViewInLayout", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 273, "startColumn": 44, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "startViewTransition", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 232, "startColumn": 45, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "dispatchApplyWindowInsets", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 51, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "removeView", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 278, "startColumn": 36, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "onApplyWindowInsets", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 187, "startColumn": 45, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "addView", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 259, "startColumn": 33, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "endViewTransition", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 239, "startColumn": 43, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "setOnApplyWindowInsetsListener", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 182, "startColumn": 56, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.fragment.app.FragmentContainerView", "functionName": "onApplyWindowInsets", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 187, "startColumn": 68, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/ClassLoader!", "expectType": "@EnhancedNullability @R|org/jspecify/annotations/NonNull|()  java/lang/ClassLoader", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 48, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getClassLoader", "descriptor": "()Ljava/lang/ClassLoader;"}, "anchorRole": "return", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "context.classLoader"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "@EnhancedNullability android/view/View", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 207, "startColumn": 54, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "getChildAt", "descriptor": "(I)Landroid/view/View;"}, "anchorRole": "return", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "getChildAt(i)"}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 37, "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 37, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "addView", "descriptor": "(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "addView(child, index, params)"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 200, "startColumn": 51, "anchor": {"language": "kotlin", "owner": "androidx.fragment.app.FragmentContainerView", "kind": "property", "name": "applyWindowInsetsListener", "descriptor": "OnApplyWindowInsetsListener?"}, "anchorRole": "base", "affectedFiles": ["/androidx/fragment/app/FragmentContainerView.kt"], "content": "applyWindowInsetsListener!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getClassLoader",
+        "descriptor": "()Ljava/lang/ClassLoader;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/lang/ClassLoader!",
+          "expectType": "@EnhancedNullability @R|org/jspecify/annotations/NonNull|()  java/lang/ClassLoader",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 148,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getClassLoader",
+            "descriptor": "()Ljava/lang/ClassLoader;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "context.classLoader"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "addView",
+        "descriptor": "(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "addView",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 259,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "addView",
+            "descriptor": "(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/view/ViewGroup.class",
+          "calledFunctionName": "addView",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 264,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "addView",
+            "descriptor": "(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "addView(child, index, params)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "dispatchApplyWindowInsets",
+        "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "dispatchApplyWindowInsets",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 195,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "dispatchApplyWindowInsets",
+            "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "dispatchApplyWindowInsets",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 195,
+          "startColumn": 74,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "dispatchApplyWindowInsets",
+            "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "drawChild",
+        "descriptor": "(Landroid/graphics/Canvas;Landroid/view/View;J)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "drawChild",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 222,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "drawChild",
+            "descriptor": "(Landroid/graphics/Canvas;Landroid/view/View;J)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "endViewTransition",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "endViewTransition",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 239,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "endViewTransition",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "getChildAt",
+        "descriptor": "(I)Landroid/view/View;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/view/View!",
+          "expectType": "@EnhancedNullability android/view/View",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 207,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Landroid/view/View;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "getChildAt(i)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/view/View",
+          "propertyName": "view",
+          "upperBound": "android/view/View?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 268,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Landroid/view/View;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "val view = getChildAt(index)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/view/View",
+          "propertyName": "view",
+          "upperBound": "android/view/View?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 285,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Landroid/view/View;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "val view = getChildAt(i)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/view/View",
+          "propertyName": "view",
+          "upperBound": "android/view/View?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 293,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Landroid/view/View;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "val view = getChildAt(i)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/view/View",
+          "propertyName": "view",
+          "upperBound": "android/view/View?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 301,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Landroid/view/View;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "val view = getChildAt(i)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "removeViewInLayout",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "removeViewInLayout",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 273,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "removeViewInLayout",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "removeView",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "removeView",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 278,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "removeView",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "startViewTransition",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "startViewTransition",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 232,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "startViewTransition",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "onApplyWindowInsets",
+        "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "onApplyWindowInsets",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 187,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "onApplyWindowInsets",
+            "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "onApplyWindowInsets",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 187,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "onApplyWindowInsets",
+            "descriptor": "(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "setOnApplyWindowInsetsListener",
+        "descriptor": "(Landroid/view/View$OnApplyWindowInsetsListener;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.fragment.app.FragmentContainerView",
+          "functionName": "setOnApplyWindowInsetsListener",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 182,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "setOnApplyWindowInsetsListener",
+            "descriptor": "(Landroid/view/View$OnApplyWindowInsetsListener;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.fragment.app.FragmentContainerView",
+        "kind": "property",
+        "name": "applyWindowInsetsListener",
+        "descriptor": "OnApplyWindowInsetsListener?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 200,
+          "startColumn": 51,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.fragment.app.FragmentContainerView",
+            "kind": "property",
+            "name": "applyWindowInsetsListener",
+            "descriptor": "OnApplyWindowInsetsListener?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/fragment/app/FragmentContainerView.kt"
+          ],
+          "content": "applyWindowInsetsListener!!"
+        }
+      ]
+    }
+  ]
 }

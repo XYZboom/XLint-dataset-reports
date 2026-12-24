@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:15:49.016567107+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-oha0n_0w/R0009-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:38:24.442920967+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0009-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,44 +22,387 @@
     "IssueStatistics": {
       "Complex Kotlin Function": 1,
       "Uncertain Nullable Platform Type In Property": 1,
+      "Uncertain Nullable Platform Caller": 5,
       "Uncertain Nullable Platform Expression Usage": 1,
-      "Uncertain Nullable Platform Caller": 4,
       "Unused Import": 1,
       "Implicit Single Expression Function": 2,
       "Nullable Passed To Platform Parameter": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 10,
+      "AnchorCount": 9,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.HardwareSensorEventListener.onSensorChanged(event)", "layer": "MEMBER", "valueParamList": ["event"], "startLine": 109, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/hardware/SensorManager!", "expectType": "android/hardware/SensorManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
-    ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.isPlayerActive()", "layer": "MEMBER", "valueParamList": [], "startLine": 71, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.isActivityResumed()", "layer": "MEMBER", "valueParamList": [], "startLine": 69, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/56c308b3ec816fe2eb9a6423c08b419875b582a302abf5922fa27e064a370b42/android.jar!/android/hardware/SensorManager.class", "calledFunctionName": "registerListener", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 71, "anchor": {"language": "java", "owner": "android.hardware.SensorManager", "kind": "method", "name": "registerListener", "descriptor": "(Landroid/hardware/SensorEventListener;Landroid/hardware/Sensor;I)Z"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "registerListener(hardwareSensorEventListener, proximitySensor, SensorManager.SENSOR_DELAY_NORMAL)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/4c96734d8ba295bc8542b56a59b171b37bff0d56fe0e9a2bbbf0aa945095b253/media-1.0.0-1ad05b65eb-classes.jar!/android/support/v4/media/session/MediaControllerCompat.class", "calledFunctionName": "sendCommand", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 91, "anchor": {"language": "java", "owner": "android.support.v4.media.session.MediaControllerCompat", "kind": "method", "name": "sendCommand", "descriptor": "(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/ResultReceiver;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "sendCommand(VoiceNotePlaybackService.ACTION_SET_AUDIO_STREAM, params, null)"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServiceUtil.getPowerManager(activity)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 33, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.sensor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mediaController.playbackState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 34, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mediaController.playbackState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "TAG", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 21, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "propertyType": "topLevel"}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 21, "startColumn": 19, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mediaController.playbackState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 5, "anchor": {"language": "java", "owner": "android.support.v4.media.session.MediaControllerCompat", "kind": "method", "name": "getPlaybackState", "descriptor": "()Landroid/support/v4/media/session/PlaybackStateCompat;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "mediaController.playbackState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mediaController.playbackState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 34, "anchor": {"language": "java", "owner": "android.support.v4.media.session.MediaControllerCompat", "kind": "method", "name": "getPlaybackState", "descriptor": "()Landroid/support/v4/media/session/PlaybackStateCompat;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "mediaController.playbackState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.sensor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 9, "anchor": {"language": "java", "owner": "android.hardware.SensorEvent", "kind": "field", "name": "sensor", "descriptor": "Landroid/hardware/Sensor;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "event.sensor"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServiceUtil.getPowerManager(activity)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 33, "startColumn": 5, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.util.ServiceUtil", "kind": "method", "name": "getPowerManager", "descriptor": "(Landroid/content/Context;)Landroid/os/PowerManager;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "ServiceUtil.getPowerManager(activity)"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.HardwareSensorEventListener", "functionName": "onSensorChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 109, "startColumn": 34, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.MediaControllerCallback", "functionName": "onPlaybackStateChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 92, "startColumn": 41, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.HardwareSensorEventListener", "functionName": "onSensorChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 109, "startColumn": 34, "anchor": {"language": "java", "owner": "android.hardware.SensorEventListener", "kind": "method", "name": "onSensorChanged", "descriptor": "(Landroid/hardware/SensorEvent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.MediaControllerCallback", "functionName": "onPlaybackStateChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 92, "startColumn": 41, "anchor": {"language": "java", "owner": "android.support.v4.media.session.MediaControllerCompat.Callback", "kind": "method", "name": "onPlaybackStateChanged", "descriptor": "(Landroid/support/v4/media/session/PlaybackStateCompat;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.isActivityResumed()", "layer": "MEMBER", "valueParamList": [], "startLine": 69, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "private fun isActivityResumed() = activity.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.isPlayerActive()", "layer": "MEMBER", "valueParamList": [], "startLine": 71, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "private fun isPlayerActive() = mediaController.playbackState.state == PlaybackStateCompat.STATE_BUFFERING ||\n    mediaController.playbackState.state == PlaybackStateCompat.STATE_PLAYING"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/hardware/SensorManager!", "expectType": "android/hardware/SensorManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 46, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.util.ServiceUtil", "kind": "method", "name": "getSensorManager", "descriptor": "(Landroid/content/Context;)Landroid/hardware/SensorManager;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "ServiceUtil.getSensorManager(activity)"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: tag", "propertyName": "TAG", "upperBound": "ERROR CLASS: Unresolved name: tag", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 21, "startColumn": 1, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.components.voice", "kind": "property", "name": "TAG"}, "anchorRole": "property", "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"], "content": "private val TAG = Log.tag(VoiceNoteProximityWakeLockManager::class.java)", "propertyType": "topLevel"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Bundle"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/hardware/SensorManager.class", "calledFunctionName": "registerListener", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 71, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-gradle-home-legacy-1792276/caches/transforms-2/files-2.1/5f62e0e8e67aa8ebf0088db217d05f4b/media-1.0.0-api.jar!/android/support/v4/media/session/MediaControllerCompat.class", "calledFunctionName": "sendCommand", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 91, "affectedFiles": ["/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.hardware.SensorEventListener",
+        "kind": "method",
+        "name": "onSensorChanged",
+        "descriptor": "(Landroid/hardware/SensorEvent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.HardwareSensorEventListener",
+          "functionName": "onSensorChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 109,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "android.hardware.SensorEventListener",
+            "kind": "method",
+            "name": "onSensorChanged",
+            "descriptor": "(Landroid/hardware/SensorEvent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.hardware.SensorEvent",
+        "kind": "field",
+        "name": "sensor",
+        "descriptor": "Landroid/hardware/Sensor;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "event.sensor",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 114,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.hardware.SensorEvent",
+            "kind": "field",
+            "name": "sensor",
+            "descriptor": "Landroid/hardware/Sensor;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "event.sensor"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.hardware.SensorManager",
+        "kind": "method",
+        "name": "registerListener",
+        "descriptor": "(Landroid/hardware/SensorEventListener;Landroid/hardware/Sensor;I)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/56c308b3ec816fe2eb9a6423c08b419875b582a302abf5922fa27e064a370b42/android.jar!/android/hardware/SensorManager.class",
+          "calledFunctionName": "registerListener",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 100,
+          "startColumn": 71,
+          "anchor": {
+            "language": "java",
+            "owner": "android.hardware.SensorManager",
+            "kind": "method",
+            "name": "registerListener",
+            "descriptor": "(Landroid/hardware/SensorEventListener;Landroid/hardware/Sensor;I)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "registerListener(hardwareSensorEventListener, proximitySensor, SensorManager.SENSOR_DELAY_NORMAL)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.media.session.MediaControllerCompat.Callback",
+        "kind": "method",
+        "name": "onPlaybackStateChanged",
+        "descriptor": "(Landroid/support/v4/media/session/PlaybackStateCompat;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.components.voice.VoiceNoteProximityWakeLockManager.MediaControllerCallback",
+          "functionName": "onPlaybackStateChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 92,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.media.session.MediaControllerCompat.Callback",
+            "kind": "method",
+            "name": "onPlaybackStateChanged",
+            "descriptor": "(Landroid/support/v4/media/session/PlaybackStateCompat;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.media.session.MediaControllerCompat",
+        "kind": "method",
+        "name": "getPlaybackState",
+        "descriptor": "()Landroid/support/v4/media/session/PlaybackStateCompat;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mediaController.playbackState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.media.session.MediaControllerCompat",
+            "kind": "method",
+            "name": "getPlaybackState",
+            "descriptor": "()Landroid/support/v4/media/session/PlaybackStateCompat;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "mediaController.playbackState"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mediaController.playbackState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.media.session.MediaControllerCompat",
+            "kind": "method",
+            "name": "getPlaybackState",
+            "descriptor": "()Landroid/support/v4/media/session/PlaybackStateCompat;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "mediaController.playbackState"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.media.session.MediaControllerCompat",
+        "kind": "method",
+        "name": "sendCommand",
+        "descriptor": "(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/ResultReceiver;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/4c96734d8ba295bc8542b56a59b171b37bff0d56fe0e9a2bbbf0aa945095b253/media-1.0.0-1ad05b65eb-classes.jar!/android/support/v4/media/session/MediaControllerCompat.class",
+          "calledFunctionName": "sendCommand",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 88,
+          "startColumn": 91,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.media.session.MediaControllerCompat",
+            "kind": "method",
+            "name": "sendCommand",
+            "descriptor": "(Ljava/lang/String;Landroid/os/Bundle;Landroid/os/ResultReceiver;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "sendCommand(VoiceNotePlaybackService.ACTION_SET_AUDIO_STREAM, params, null)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+        "kind": "method",
+        "name": "getPowerManager",
+        "descriptor": "(Landroid/content/Context;)Landroid/os/PowerManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ServiceUtil.getPowerManager(activity)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 33,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+            "kind": "method",
+            "name": "getPowerManager",
+            "descriptor": "(Landroid/content/Context;)Landroid/os/PowerManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "ServiceUtil.getPowerManager(activity)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+        "kind": "method",
+        "name": "getSensorManager",
+        "descriptor": "(Landroid/content/Context;)Landroid/hardware/SensorManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/hardware/SensorManager!",
+          "expectType": "android/hardware/SensorManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 38,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+            "kind": "method",
+            "name": "getSensorManager",
+            "descriptor": "(Landroid/content/Context;)Landroid/hardware/SensorManager;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "ServiceUtil.getSensorManager(activity)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.thoughtcrime.securesms.components.voice",
+        "kind": "property",
+        "name": "TAG"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: tag",
+          "propertyName": "TAG",
+          "upperBound": "ERROR CLASS: Unresolved name: tag",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 21,
+          "startColumn": 1,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.components.voice",
+            "kind": "property",
+            "name": "TAG"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/voice/VoiceNoteProximityWakeLockManager.kt"
+          ],
+          "content": "private val TAG = Log.tag(VoiceNoteProximityWakeLockManager::class.java)",
+          "propertyType": "topLevel"
+        }
+      ]
+    }
+  ]
 }

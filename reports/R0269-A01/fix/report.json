@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:15:51.858522298+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0269-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:24:29.734000143+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0269-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,32 +20,362 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Expression Usage": 1,
-      "Uncertain Nullable Platform Caller": 1,
+      "Uncertain Nullable Platform Type In Property": 1,
+      "Uncertain Nullable Platform Caller": 3,
+      "Uncertain Nullable Platform Expression Usage": 2,
       "Unused Import": 1,
-      "Implicit Single Expression Function": 1,
-      "Non-Null Assertion On Nullable Type": 5
+      "Non-Null Assertion On Platform Type": 5,
+      "Implicit Single Expression Function": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 11,
+      "AnchorCount": 7,
+      "UnanchoredIssueCount": 2
     }
   },
   "Issues": {
+    "Non-Null Assertion On Platform Type": [
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 70, "startColumn": 29, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "base", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "it.group(6)!!"},
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 66, "startColumn": 36, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "base", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "it.group(2)!!"},
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 67, "startColumn": 29, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "base", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "it.group(3)!!"},
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 69, "startColumn": 29, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "base", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "it.group(5)!!"},
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 29, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "base", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "it.group(4)!!"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MATCHER", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 51, "anchor": {"language": "kotlin", "owner": "com.todoroo.astrid.backup.BackupConstants", "kind": "property", "name": "MATCHER"}, "anchorRole": "receiver", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "MATCHER"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MATCHER.matcher(it)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 51, "anchor": {"language": "java", "owner": "java.util.regex.Pattern", "kind": "method", "name": "matcher", "descriptor": "(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;"}, "anchorRole": "receiver", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "MATCHER.matcher(it)"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 41, "anchor": {"language": "java", "owner": "com.google.api.services.drive.model.File", "kind": "method", "name": "getName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "file.name"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 49, "startColumn": 41, "anchor": {"language": "java", "owner": "java.io.File", "kind": "method", "name": "getName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "file.name"}
+    ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.todoroo.astrid.backup.BackupConstants.isBackupFile(name)", "layer": "MEMBER", "valueParamList": ["name"], "startLine": 46, "startColumn": 5, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.todoroo.astrid.backup.BackupConstants.isBackupFile(name)", "layer": "MEMBER", "valueParamList": ["name"], "startLine": 46, "startColumn": 5, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "fun isBackupFile(name: String?) = name?.let { MATCHER.matcher(it).matches() } ?: false"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/util/regex/Pattern", "propertyName": "MATCHER", "upperBound": "java/util/regex/Pattern?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 44, "startColumn": 5, "anchor": {"language": "java", "owner": "java.util.regex.Pattern", "kind": "method", "name": "compile", "descriptor": "(Ljava/lang/String;)Ljava/util/regex/Pattern;"}, "anchorRole": "property", "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"], "content": "private val MATCHER = Pattern.compile(\"(auto|user)\\\\.(\\\\d{2})(\\\\d{2})(\\\\d{2})-(\\\\d{2})(\\\\d{2})\\\\.json\")", "propertyType": "member"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.time.DateTime"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 41, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 67, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 70, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 69, "startColumn": 29, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 66, "startColumn": 36, "affectedFiles": ["/com/todoroo/astrid/backup/BackupConstants.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.api.services.drive.model.File",
+        "kind": "method",
+        "name": "getName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 53,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.api.services.drive.model.File",
+            "kind": "method",
+            "name": "getName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "file.name"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.io.File",
+        "kind": "method",
+        "name": "getName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 49,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "java.io.File",
+            "kind": "method",
+            "name": "getName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "file.name"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.regex.Matcher",
+        "kind": "method",
+        "name": "group",
+        "descriptor": "(I)Ljava/lang/String;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Platform Type",
+          "severity": "possible bug",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 66,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "it.group(2)!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Platform Type",
+          "severity": "possible bug",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "it.group(3)!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Platform Type",
+          "severity": "possible bug",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "it.group(4)!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Platform Type",
+          "severity": "possible bug",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "it.group(5)!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Platform Type",
+          "severity": "possible bug",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "it.group(6)!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.regex.Pattern",
+        "kind": "method",
+        "name": "compile",
+        "descriptor": "(Ljava/lang/String;)Ljava/util/regex/Pattern;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "java/util/regex/Pattern",
+          "propertyName": "MATCHER",
+          "upperBound": "java/util/regex/Pattern?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 44,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Pattern",
+            "kind": "method",
+            "name": "compile",
+            "descriptor": "(Ljava/lang/String;)Ljava/util/regex/Pattern;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "private val MATCHER = Pattern.compile(\"(auto|user)\\\\.(\\\\d{2})(\\\\d{2})(\\\\d{2})-(\\\\d{2})(\\\\d{2})\\\\.json\")",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.regex.Pattern",
+        "kind": "method",
+        "name": "matcher",
+        "descriptor": "(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MATCHER.matcher(it)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 46,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Pattern",
+            "kind": "method",
+            "name": "matcher",
+            "descriptor": "(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "MATCHER.matcher(it)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 63,
+          "startColumn": 27,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.todoroo.astrid.backup.BackupConstants",
+        "kind": "property",
+        "name": "MATCHER"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MATCHER",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 46,
+          "startColumn": 51,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.todoroo.astrid.backup.BackupConstants",
+            "kind": "property",
+            "name": "MATCHER"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/todoroo/astrid/backup/BackupConstants.kt"
+          ],
+          "content": "MATCHER"
+        }
+      ]
+    }
+  ]
 }

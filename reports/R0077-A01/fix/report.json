@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:36:19.443606122+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0077-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:02:54.581228868+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0077-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,18 +22,175 @@
     "IssueStatistics": {
       "Excessive Parameters": 1,
       "Missing Nullability Annotation On Java": 5
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onGetEpicenter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 98, "startColumn": 24, "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.transition.FragmentTransitionSupport", "functionName": "replaceTargets", "parameterIndex": 2, "parameterName": "newTargets", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 315, "startColumn": 62, "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.transition.FragmentTransitionSupport", "functionName": "hasSimpleTarget", "parameterIndex": 0, "parameterName": "transition", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 130, "startColumn": 55, "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.transition.FragmentTransitionSupport", "functionName": "replaceTargets", "parameterIndex": 1, "parameterName": "oldTargets", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 314, "startColumn": 62, "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onGetEpicenter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 362, "startColumn": 24, "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.transition.FragmentTransitionSupport", "functionName": "replaceTargets", "parameterIndex": 1, "parameterName": "oldTargets", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 314, "startColumn": 62, "anchor": {"language": "java", "owner": "androidx.transition.FragmentTransitionSupport", "kind": "method", "name": "replaceTargets", "descriptor": "(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V"}, "anchorRole": "parameter", "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onGetEpicenter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 98, "startColumn": 24, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "onGetEpicenter", "descriptor": "(Landroidx/transition/Transition;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.transition.FragmentTransitionSupport", "functionName": "hasSimpleTarget", "parameterIndex": 0, "parameterName": "transition", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 130, "startColumn": 55, "anchor": {"language": "java", "owner": "androidx.transition.FragmentTransitionSupport", "kind": "method", "name": "hasSimpleTarget", "descriptor": "(Landroidx/transition/Transition;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onGetEpicenter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 362, "startColumn": 24, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "onGetEpicenter", "descriptor": "(Landroidx/transition/Transition;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.transition.FragmentTransitionSupport", "functionName": "replaceTargets", "parameterIndex": 2, "parameterName": "newTargets", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 315, "startColumn": 62, "anchor": {"language": "java", "owner": "androidx.transition.FragmentTransitionSupport", "kind": "method", "name": "replaceTargets", "descriptor": "(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V"}, "anchorRole": "parameter", "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]}
     ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 7, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "scheduleRemoveTargets(final @NonNull Object overallTransitionObj,final @Nullable Object enterTransition,final @Nullable ArrayList<View> enteringViews,final @Nullable Object exitTransition,final @Nullable ArrayList<View> exitingViews,final @Nullable Object sharedElementTransition,final @Nullable ArrayList<View> sharedElementsIn)", "layer": "MEMBER", "valueParamList": ["final @NonNull Object overallTransitionObj", "final @Nullable Object enterTransition", "final @Nullable ArrayList<View> enteringViews", "final @Nullable Object exitTransition", "final @Nullable ArrayList<View> exitingViews", "final @Nullable Object sharedElementTransition", "final @Nullable ArrayList<View> sharedElementsIn"], "startLine": 231, "startColumn": 5, "affectedFiles": ["/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "onGetEpicenter",
+        "descriptor": "(Landroidx/transition/Transition;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "onGetEpicenter",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 98,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "onGetEpicenter",
+            "descriptor": "(Landroidx/transition/Transition;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "onGetEpicenter",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 362,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "onGetEpicenter",
+            "descriptor": "(Landroidx/transition/Transition;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.transition.FragmentTransitionSupport",
+        "kind": "method",
+        "name": "hasSimpleTarget",
+        "descriptor": "(Landroidx/transition/Transition;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.transition.FragmentTransitionSupport",
+          "functionName": "hasSimpleTarget",
+          "parameterIndex": 0,
+          "parameterName": "transition",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 130,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.transition.FragmentTransitionSupport",
+            "kind": "method",
+            "name": "hasSimpleTarget",
+            "descriptor": "(Landroidx/transition/Transition;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.transition.FragmentTransitionSupport",
+        "kind": "method",
+        "name": "replaceTargets",
+        "descriptor": "(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.transition.FragmentTransitionSupport",
+          "functionName": "replaceTargets",
+          "parameterIndex": 1,
+          "parameterName": "oldTargets",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 314,
+          "startColumn": 62,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.transition.FragmentTransitionSupport",
+            "kind": "method",
+            "name": "replaceTargets",
+            "descriptor": "(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.transition.FragmentTransitionSupport",
+          "functionName": "replaceTargets",
+          "parameterIndex": 2,
+          "parameterName": "newTargets",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 315,
+          "startColumn": 62,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.transition.FragmentTransitionSupport",
+            "kind": "method",
+            "name": "replaceTargets",
+            "descriptor": "(Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/transition/transition/src/main/java/androidx/transition/FragmentTransitionSupport.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

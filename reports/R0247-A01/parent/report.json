@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T22:22:03.508698364+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-mw55mt_q/R0247-A01/parent/checkout/wire-gson-support/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T19:05:00.055841586+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-jsn04077/R0247-A01/parent/checkout/wire-gson-support/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -26,39 +26,600 @@
       "Unused Import": 1,
       "Nullable Passed To Platform Parameter": 4,
       "Kotlin Inherit Java Nullability Inconsistency": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 18,
+      "AnchorCount": 12,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "valueAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 13, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "jsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 14, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "jsonObject.entrySet()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 14, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "elementAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 23, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 39, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "element.asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 14, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 27, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]}
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "getAdapter", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 42, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "getAdapter", "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"}, "anchorRole": "parameter", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "getAdapter(valueType)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "fromJson", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 35, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "fromJson", "descriptor": "(Lcom/google/gson/JsonElement;Ljava/lang/Class;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "fromJson(element, elementType)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "getAdapter", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 37, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "getAdapter", "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"}, "anchorRole": "parameter", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "getAdapter(itemType)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "fromJson", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 35, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "fromJson", "descriptor": "(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "fromJson(it.key, keyType)"}
     ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.squareup.wire.MessageTypeAdapter", "functionName": "read", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 21, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.squareup.wire.MessageTypeAdapter", "functionName": "write", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 22, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/google/gson/JsonElement", "propertyName": "element", "upperBound": "com/google/gson/JsonElement?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 103, "startColumn": 9, "anchor": {"language": "java", "owner": "com.google.gson.TypeAdapter", "kind": "method", "name": "read", "descriptor": "(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;"}, "anchorRole": "property", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "val element = elementAdapter.read(input)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "name", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 97, "startColumn": 7, "anchor": {"language": "java", "owner": "com.google.gson.stream.JsonReader", "kind": "method", "name": "nextName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "property", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "val name = input.nextName()", "propertyType": "local"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "element.asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 14, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonArray", "descriptor": "()Lcom/google/gson/JsonArray;"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "element.asJsonArray"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "valueAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 13, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "getAdapter", "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "valueAdapter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "elementAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 23, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "getAdapter", "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "elementAdapter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "jsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 14, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "jsonObject"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 27, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "jsonObject.entrySet()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 14, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "entrySet", "descriptor": "()Ljava/util/Set;"}, "anchorRole": "receiver", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "jsonObject.entrySet()"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "CapturedType(out kotlin/Any)!", "expectType": "kotlin/Any", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 12, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/Class<in M!>!", "expectType": "java/lang/Class<M>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 36, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/stream/JsonWriter!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 9, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.8.1/2a8e0aa38a2e21cb39e2f5a7d6704cbdc941da0/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "getAdapter", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 37, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.8.1/2a8e0aa38a2e21cb39e2f5a7d6704cbdc941da0/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "getAdapter", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 42, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.8.1/2a8e0aa38a2e21cb39e2f5a7d6704cbdc941da0/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "fromJson", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 35, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.8.1/2a8e0aa38a2e21cb39e2f5a7d6704cbdc941da0/gson-2.8.1.jar!/com/google/gson/Gson.class", "calledFunctionName": "fromJson", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 35, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/Class<in M!>!", "expectType": "java/lang/Class<M>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 36, "anchor": {"language": "java", "owner": "com.google.gson.reflect.TypeToken", "kind": "method", "name": "getRawType", "descriptor": "()Ljava/lang/Class;"}, "anchorRole": "return", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "type.rawType as Class<M>"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "CapturedType(out kotlin/Any)!", "expectType": "kotlin/Any", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 12, "anchor": {"language": "java", "owner": "com.google.gson.Gson", "kind": "method", "name": "fromJson", "descriptor": "(Lcom/google/gson/JsonElement;Ljava/lang/Class;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "gson.fromJson(element, elementType)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/stream/JsonWriter!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 9, "anchor": {"language": "java", "owner": "com.google.gson.stream.JsonWriter", "kind": "method", "name": "endArray", "descriptor": "()Lcom/google/gson/stream/JsonWriter;"}, "anchorRole": "return", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "content": "{\n        val longs = value as List<Long>\n        out.beginArray()\n        for (i in 0 until longs.size) {\n          emitUint64(longs[i], out)\n        }\n        out.endArray()\n      }"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.google.gson.TypeAdapter"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "name", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 97, "startColumn": 7, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/google/gson/JsonElement", "propertyName": "element", "upperBound": "com/google/gson/JsonElement?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 103, "startColumn": 9, "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"], "propertyType": "local"}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.squareup.wire.MessageTypeAdapter", "functionName": "write", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 22, "anchor": {"language": "java", "owner": "com.google.gson.TypeAdapter", "kind": "method", "name": "write", "descriptor": "(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.squareup.wire.MessageTypeAdapter", "functionName": "read", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 21, "anchor": {"language": "java", "owner": "com.google.gson.TypeAdapter", "kind": "method", "name": "read", "descriptor": "(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/com/squareup/wire/MessageTypeAdapter.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.Gson",
+        "kind": "method",
+        "name": "fromJson",
+        "descriptor": "(Lcom/google/gson/JsonElement;Ljava/lang/Class;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class",
+          "calledFunctionName": "fromJson",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 140,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "fromJson",
+            "descriptor": "(Lcom/google/gson/JsonElement;Ljava/lang/Class;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "fromJson(element, elementType)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "CapturedType(out kotlin/Any)!",
+          "expectType": "kotlin/Any",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 140,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "fromJson",
+            "descriptor": "(Lcom/google/gson/JsonElement;Ljava/lang/Class;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "gson.fromJson(element, elementType)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.Gson",
+        "kind": "method",
+        "name": "fromJson",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class",
+          "calledFunctionName": "fromJson",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 134,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "fromJson",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "fromJson(it.key, keyType)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.Gson",
+        "kind": "method",
+        "name": "getAdapter",
+        "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class",
+          "calledFunctionName": "getAdapter",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 119,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "getAdapter",
+            "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "getAdapter(itemType)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/33232ba1454449c3bf3d0f7dd1d4b9374c8848d567dd769fa6a757bb8b071cac/gson-2.8.1.jar!/com/google/gson/Gson.class",
+          "calledFunctionName": "getAdapter",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "getAdapter",
+            "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "getAdapter(valueType)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "elementAdapter",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 103,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "getAdapter",
+            "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "elementAdapter"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "valueAdapter",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.Gson",
+            "kind": "method",
+            "name": "getAdapter",
+            "descriptor": "(Ljava/lang/Class;)Lcom/google/gson/TypeAdapter;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "valueAdapter"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsJsonArray",
+        "descriptor": "()Lcom/google/gson/JsonArray;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "element.asJsonArray",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonArray",
+            "descriptor": "()Lcom/google/gson/JsonArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "element.asJsonArray"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsJsonObject",
+        "descriptor": "()Lcom/google/gson/JsonObject;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "jsonObject",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 133,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "jsonObject"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonObject",
+        "kind": "method",
+        "name": "entrySet",
+        "descriptor": "()Ljava/util/Set;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "jsonObject.entrySet()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 133,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "entrySet",
+            "descriptor": "()Ljava/util/Set;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "jsonObject.entrySet()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.TypeAdapter",
+        "kind": "method",
+        "name": "read",
+        "descriptor": "(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.squareup.wire.MessageTypeAdapter",
+          "functionName": "read",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 86,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.TypeAdapter",
+            "kind": "method",
+            "name": "read",
+            "descriptor": "(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ]
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/google/gson/JsonElement",
+          "propertyName": "element",
+          "upperBound": "com/google/gson/JsonElement?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 103,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.TypeAdapter",
+            "kind": "method",
+            "name": "read",
+            "descriptor": "(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "val element = elementAdapter.read(input)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.TypeAdapter",
+        "kind": "method",
+        "name": "write",
+        "descriptor": "(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.squareup.wire.MessageTypeAdapter",
+          "functionName": "write",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 44,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.TypeAdapter",
+            "kind": "method",
+            "name": "write",
+            "descriptor": "(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.reflect.TypeToken",
+        "kind": "method",
+        "name": "getRawType",
+        "descriptor": "()Ljava/lang/Class;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/lang/Class<in M!>!",
+          "expectType": "java/lang/Class<M>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 39,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.reflect.TypeToken",
+            "kind": "method",
+            "name": "getRawType",
+            "descriptor": "()Ljava/lang/Class;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "type.rawType as Class<M>"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.stream.JsonReader",
+        "kind": "method",
+        "name": "nextName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "name",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 97,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.stream.JsonReader",
+            "kind": "method",
+            "name": "nextName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "val name = input.nextName()",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.stream.JsonWriter",
+        "kind": "method",
+        "name": "endArray",
+        "descriptor": "()Lcom/google/gson/stream/JsonWriter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/gson/stream/JsonWriter!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.stream.JsonWriter",
+            "kind": "method",
+            "name": "endArray",
+            "descriptor": "()Lcom/google/gson/stream/JsonWriter;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "{\n        val longs = value as List<Long>\n        out.beginArray()\n        for (i in 0 until longs.size) {\n          emitUint64(longs[i], out)\n        }\n        out.endArray()\n      }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 134,
+          "startColumn": 27,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/squareup/wire/MessageTypeAdapter.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    }
+  ]
 }

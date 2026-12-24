@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:42:11.964736416+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0194-A02/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:53:56.598043990+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0194-A02/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,39 +21,936 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 29
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 29,
+      "AnchorCount": 18,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateLazy", "parameterIndex": 0, "parameterName": "stateUpdate", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 106, "startColumn": 43, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mKeyHandler", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 22, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateAsync", "parameterIndex": 0, "parameterName": "stateUpdate", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 44, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 15, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateSync", "parameterIndex": 0, "parameterName": "stateUpdate", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 90, "startColumn": 43, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withScope", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 57, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 33, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 2, "parameterName": "logger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 24, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mSectionTree", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 35, "startColumn": 23, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateSync", "parameterIndex": 1, "parameterName": "attribution", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 90, "startColumn": 63, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "setTreeProps", "parameterIndex": 0, "parameterName": "treeProps", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 173, "startColumn": 38, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "getKeyHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 3, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withSectionTree", "parameterIndex": 1, "parameterName": "sectionTree", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 67, "startColumn": 84, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "getSectionScope", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 10, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mScope", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 34, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "getTreeLoadingEventHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 3, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventTrigger", "parameterIndex": 0, "parameterName": "childKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 148, "startColumn": 46, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withSectionTree", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 67, "startColumn": 63, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventTrigger", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 148, "startColumn": 7, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateAsync", "parameterIndex": 1, "parameterName": "attribution", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 64, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 14, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withSectionTree", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 67, "startColumn": 17, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withScope", "parameterIndex": 1, "parameterName": "scope", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 74, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withScope", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 17, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 33, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventHandler", "parameterIndex": 1, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 63, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 2, "parameterName": "logger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 84, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mTreeLoadingEventHandler", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 37, "startColumn": 38, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 42, "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withScope", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "withScope", "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 14, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "newEventHandler", "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mTreeLoadingEventHandler", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 37, "startColumn": 38, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "field", "name": "mTreeLoadingEventHandler", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "getKeyHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 160, "startColumn": 3, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "getKeyHandler", "descriptor": "()Lcom/facebook/litho/sections/KeyHandler;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withSectionTree", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 67, "startColumn": 63, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "withSectionTree", "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventTrigger", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 148, "startColumn": 7, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "newEventTrigger", "descriptor": "(Ljava/lang/String;I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "setTreeProps", "parameterIndex": 0, "parameterName": "treeProps", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 173, "startColumn": 38, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "setTreeProps", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateAsync", "parameterIndex": 0, "parameterName": "stateUpdate", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 44, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "updateStateAsync", "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateSync", "parameterIndex": 1, "parameterName": "attribution", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 90, "startColumn": 63, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "updateStateSync", "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mSectionTree", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 35, "startColumn": 23, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "field", "name": "mSectionTree", "descriptor": "Lcom/facebook/litho/sections/SectionTree;"}, "anchorRole": "field", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mKeyHandler", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 22, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "field", "name": "mKeyHandler", "descriptor": "Lcom/facebook/litho/sections/KeyHandler;"}, "anchorRole": "field", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateAsync", "parameterIndex": 1, "parameterName": "attribution", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 64, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "updateStateAsync", "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "constructor", "name": "SectionContext", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 15, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "constructor", "name": "SectionContext", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 2, "parameterName": "logger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 24, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "constructor", "name": "SectionContext", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withScope", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 57, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "withScope", "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withSectionTree", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 67, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "withSectionTree", "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withScope", "parameterIndex": 1, "parameterName": "scope", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 74, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "withScope", "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 2, "parameterName": "logger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 84, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "constructor", "name": "SectionContext", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "getTreeLoadingEventHandler", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 3, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "getTreeLoadingEventHandler", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateSync", "parameterIndex": 0, "parameterName": "stateUpdate", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 90, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "updateStateSync", "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "withSectionTree", "parameterIndex": 1, "parameterName": "sectionTree", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 67, "startColumn": 84, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "withSectionTree", "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 44, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "constructor", "name": "SectionContext", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "getSectionScope", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "getSectionScope", "descriptor": "()Lcom/facebook/litho/sections/Section;"}, "anchorRole": "return", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "SectionContext", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "constructor", "name": "SectionContext", "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventTrigger", "parameterIndex": 0, "parameterName": "childKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 148, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "newEventTrigger", "descriptor": "(Ljava/lang/String;I)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "newEventHandler", "parameterIndex": 1, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 63, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "newEventHandler", "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "updateStateLazy", "parameterIndex": 0, "parameterName": "stateUpdate", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 106, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "method", "name": "updateStateLazy", "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.sections.SectionContext", "functionName": "mScope", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 34, "anchor": {"language": "java", "owner": "com.facebook.litho.sections.SectionContext", "kind": "field", "name": "mScope", "descriptor": "Ljava/lang/ref/WeakReference;"}, "anchorRole": "field", "affectedFiles": ["/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "constructor",
+        "name": "SectionContext",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "SectionContext",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 40,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "constructor",
+            "name": "SectionContext",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "SectionContext",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 44,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "constructor",
+            "name": "SectionContext",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "constructor",
+        "name": "SectionContext",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "SectionContext",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 52,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "constructor",
+            "name": "SectionContext",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "SectionContext",
+          "parameterIndex": 2,
+          "parameterName": "logger",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 52,
+          "startColumn": 84,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "constructor",
+            "name": "SectionContext",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "constructor",
+        "name": "SectionContext",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "SectionContext",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 57,
+          "startColumn": 15,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "constructor",
+            "name": "SectionContext",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "SectionContext",
+          "parameterIndex": 2,
+          "parameterName": "logger",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 59,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "constructor",
+            "name": "SectionContext",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "field",
+        "name": "mKeyHandler",
+        "descriptor": "Lcom/facebook/litho/sections/KeyHandler;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "mKeyHandler",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "field",
+            "name": "mKeyHandler",
+            "descriptor": "Lcom/facebook/litho/sections/KeyHandler;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "field",
+        "name": "mScope",
+        "descriptor": "Ljava/lang/ref/WeakReference;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "mScope",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "field",
+            "name": "mScope",
+            "descriptor": "Ljava/lang/ref/WeakReference;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "field",
+        "name": "mSectionTree",
+        "descriptor": "Lcom/facebook/litho/sections/SectionTree;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "mSectionTree",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 35,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "field",
+            "name": "mSectionTree",
+            "descriptor": "Lcom/facebook/litho/sections/SectionTree;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "field",
+        "name": "mTreeLoadingEventHandler",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "mTreeLoadingEventHandler",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 37,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "field",
+            "name": "mTreeLoadingEventHandler",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "getKeyHandler",
+        "descriptor": "()Lcom/facebook/litho/sections/KeyHandler;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "getKeyHandler",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 160,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "getKeyHandler",
+            "descriptor": "()Lcom/facebook/litho/sections/KeyHandler;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "getSectionScope",
+        "descriptor": "()Lcom/facebook/litho/sections/Section;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "getSectionScope",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 154,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "getSectionScope",
+            "descriptor": "()Lcom/facebook/litho/sections/Section;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "getTreeLoadingEventHandler",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "getTreeLoadingEventHandler",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 168,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "getTreeLoadingEventHandler",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "newEventHandler",
+        "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "newEventHandler",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 138,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "newEventHandler",
+            "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "newEventHandler",
+          "parameterIndex": 1,
+          "parameterName": "params",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 138,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "newEventHandler",
+            "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "newEventTrigger",
+        "descriptor": "(Ljava/lang/String;I)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "newEventTrigger",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 148,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "newEventTrigger",
+            "descriptor": "(Ljava/lang/String;I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "newEventTrigger",
+          "parameterIndex": 0,
+          "parameterName": "childKey",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 148,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "newEventTrigger",
+            "descriptor": "(Ljava/lang/String;I)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "setTreeProps",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "setTreeProps",
+          "parameterIndex": 0,
+          "parameterName": "treeProps",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 173,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "setTreeProps",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "updateStateAsync",
+        "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "updateStateAsync",
+          "parameterIndex": 0,
+          "parameterName": "stateUpdate",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 118,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "updateStateAsync",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "updateStateAsync",
+          "parameterIndex": 1,
+          "parameterName": "attribution",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 118,
+          "startColumn": 64,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "updateStateAsync",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "updateStateLazy",
+        "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "updateStateLazy",
+          "parameterIndex": 0,
+          "parameterName": "stateUpdate",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 106,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "updateStateLazy",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "updateStateSync",
+        "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "updateStateSync",
+          "parameterIndex": 0,
+          "parameterName": "stateUpdate",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 90,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "updateStateSync",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "updateStateSync",
+          "parameterIndex": 1,
+          "parameterName": "attribution",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 90,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "updateStateSync",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionLifecycle$StateUpdate;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "withScope",
+        "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "withScope",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "withScope",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "withScope",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "withScope",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "withScope",
+          "parameterIndex": 1,
+          "parameterName": "scope",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 74,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "withScope",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/Section;)Lcom/facebook/litho/sections/SectionContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.sections.SectionContext",
+        "kind": "method",
+        "name": "withSectionTree",
+        "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "withSectionTree",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 67,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "withSectionTree",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "withSectionTree",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 67,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "withSectionTree",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.sections.SectionContext",
+          "functionName": "withSectionTree",
+          "parameterIndex": 1,
+          "parameterName": "sectionTree",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 67,
+          "startColumn": 84,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.sections.SectionContext",
+            "kind": "method",
+            "name": "withSectionTree",
+            "descriptor": "(Lcom/facebook/litho/sections/SectionContext;Lcom/facebook/litho/sections/SectionTree;)Lcom/facebook/litho/sections/SectionContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-sections-core/src/main/java/com/facebook/litho/sections/SectionContext.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

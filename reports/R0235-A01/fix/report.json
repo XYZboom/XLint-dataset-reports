@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:46:28.113310745+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0235-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:02:56.012461554+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0235-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,13 +21,104 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 1, "parameterName": "parameters", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 35, "startColumn": 108, "affectedFiles": ["/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 0, "parameterName": "executionResult", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 89, "affectedFiles": ["/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 2, "parameterName": "state", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 94, "affectedFiles": ["/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 0, "parameterName": "executionResult", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 89, "anchor": {"language": "java", "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "kind": "method", "name": "instrumentExecutionResult", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "parameter", "affectedFiles": ["/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 2, "parameterName": "state", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 94, "anchor": {"language": "java", "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "kind": "method", "name": "instrumentExecutionResult", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "parameter", "affectedFiles": ["/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 1, "parameterName": "parameters", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 35, "startColumn": 108, "anchor": {"language": "java", "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation", "kind": "method", "name": "instrumentExecutionResult", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "parameter", "affectedFiles": ["/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+        "kind": "method",
+        "name": "instrumentExecutionResult",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+          "functionName": "instrumentExecutionResult",
+          "parameterIndex": 0,
+          "parameterName": "executionResult",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 34,
+          "startColumn": 89,
+          "anchor": {
+            "language": "java",
+            "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+            "kind": "method",
+            "name": "instrumentExecutionResult",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+          "functionName": "instrumentExecutionResult",
+          "parameterIndex": 1,
+          "parameterName": "parameters",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 35,
+          "startColumn": 108,
+          "anchor": {
+            "language": "java",
+            "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+            "kind": "method",
+            "name": "instrumentExecutionResult",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+          "functionName": "instrumentExecutionResult",
+          "parameterIndex": 2,
+          "parameterName": "state",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 94,
+          "anchor": {
+            "language": "java",
+            "owner": "com.netflix.graphql.dgs.example.datafetcher.MyInstrumentation",
+            "kind": "method",
+            "name": "instrumentExecutionResult",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/graphql-dgs-example-java/src/main/java/com/netflix/graphql/dgs/example/datafetcher/MyInstrumentation.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

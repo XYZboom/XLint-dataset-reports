@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T21:09:38.218403188+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-mn9y2j0h/R0268-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:26:12.168819178+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0268-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,49 +20,373 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 2,
-      "Uncertain Nullable Platform Caller": 25,
+      "Uncertain Nullable Platform Caller": 14,
       "Unused Import": 1,
       "Ignored Exception": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 12,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 4
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "client.newCall(Request.Builder().get().url(url).build())", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 32, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 43, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "client", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 32, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonParser\n                        .parseString(json).asJsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 17, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 43, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Request", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 47, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 42, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"place_name\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 31, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 59, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 39, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "builder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 34, "startColumn": 30, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 37, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"text\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 32, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"place_type\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Request.Builder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 47, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonParser\n                        .parseString(json)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 17, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it[1]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 60, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"center\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it[0]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 44, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Request.Builder().get().url(url)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 47, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "OkHttpClient()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 31, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 35, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]}
-    ],
-    "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "java.io.IOException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 40, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.io.IOException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: newBuilder", "propertyName": "builder", "upperBound": "ERROR CLASS: Unresolved name: newBuilder", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 30, "startColumn": 17, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "it", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 38, "startColumn": 50, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "propertyType": "local"}
+    "Ignored Exception": [
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "java.io.IOException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 40, "startColumn": 21, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "throw IOException(\"${response.code} ${response.message}\")"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it[1]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 60, "anchor": {"language": "java", "owner": "com.google.gson.JsonArray", "kind": "method", "name": "get", "descriptor": "(I)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "it[1]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonParser\n                        .parseString(json)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonParser", "kind": "method", "name": "parseString", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "JsonParser\n                        .parseString(json)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 21, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonArray", "descriptor": "()Lcom/google/gson/JsonArray;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "asJsonArray"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it[0]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 44, "anchor": {"language": "java", "owner": "com.google.gson.JsonArray", "kind": "method", "name": "get", "descriptor": "(I)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "it[0]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"text\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 32, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "feature.get(\"text\")"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"center\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 21, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "feature.get(\"center\")"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonParser\n                        .parseString(json).asJsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "JsonParser\n                        .parseString(json).asJsonObject"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 43, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"place_name\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 31, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "feature.get(\"place_name\")"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 35, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 21, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonArray", "descriptor": "()Lcom/google/gson/JsonArray;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "asJsonArray"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 43, "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "feature.get(\"place_type\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/location/GeocoderMapbox.kt"], "content": "feature.get(\"place_type\")"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonArray",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(I)Lcom/google/gson/JsonElement;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it[0]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonArray",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(I)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "it[0]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it[1]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonArray",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(I)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "it[1]"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsJsonArray",
+        "descriptor": "()Lcom/google/gson/JsonArray;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "asJsonArray",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonArray",
+            "descriptor": "()Lcom/google/gson/JsonArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "asJsonArray"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "asJsonArray",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonArray",
+            "descriptor": "()Lcom/google/gson/JsonArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "asJsonArray"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsJsonObject",
+        "descriptor": "()Lcom/google/gson/JsonObject;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "JsonParser\n                        .parseString(json).asJsonObject",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 46,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "JsonParser\n                        .parseString(json).asJsonObject"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonObject",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "feature.get(\"place_type\")",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 53,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "feature.get(\"place_type\")"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "feature.get(\"text\")",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 54,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "feature.get(\"text\")"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "feature.get(\"place_name\")",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 63,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "feature.get(\"place_name\")"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "feature.get(\"center\")",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 64,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "feature.get(\"center\")"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonParser",
+        "kind": "method",
+        "name": "parseString",
+        "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "JsonParser\n                        .parseString(json)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 46,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonParser",
+            "kind": "method",
+            "name": "parseString",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "JsonParser\n                        .parseString(json)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 48,
+          "startColumn": 35,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/location/GeocoderMapbox.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    }
+  ]
 }

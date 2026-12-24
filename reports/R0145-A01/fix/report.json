@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:49:27.800297575+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-j8fl14vo/R0145-A01/fix/checkout/facebook-common/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:48:36.875685797+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0145-A01/fix/checkout/facebook-common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,35 +20,229 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Expression Usage": 5,
-      "Uncertain Nullable Platform Caller": 1,
+      "Uncertain Nullable Platform Caller": 4,
+      "Uncertain Nullable Platform Expression Usage": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 3,
       "Non JVM Static Companion Function": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 4
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 28, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/facebook/login/DefaultAudience!", "expectType": "com/facebook/login/DefaultAudience", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 13, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableSet<kotlin/String!>, kotlin/collections/Set<kotlin/String!>?>", "expectType": "kotlin/collections/Collection<kotlin/String?>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 48, "startColumn": 13, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 47, "startColumn": 13, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 13, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServerProtocol", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 21, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "ServerProtocol"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "behavior", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 13, "anchor": {"language": "java", "owner": "com.facebook.login.LoginClient.Request", "kind": "method", "name": "getLoginBehavior", "descriptor": "()Lcom/facebook/login/LoginBehavior;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "behavior"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "intents", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "com.facebook.login.KatanaProxyLoginMethodHandler.tryAuthorize", "kind": "property", "name": "intents"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "intents"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FacebookSdk", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 10, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "FacebookSdk"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler", "functionName": "createFromParcel", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 83, "startColumn": 58, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler", "functionName": "newArray", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 87, "startColumn": 45, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler", "functionName": "createFromParcel", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 83, "startColumn": 41, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler", "functionName": "newArray", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 87, "startColumn": 45, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "newArray", "descriptor": "(I)[Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler", "functionName": "createFromParcel", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 83, "startColumn": 58, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "createFromParcel", "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler", "functionName": "createFromParcel", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 83, "startColumn": 41, "anchor": {"language": "java", "owner": "android.os.Parcelable.Creator", "kind": "method", "name": "createFromParcel", "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 83, "startColumn": 11, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 87, "startColumn": 11, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 87, "startColumn": 11, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "override fun newArray(size: Int): Array<KatanaProxyLoginMethodHandler?> {\n            return arrayOfNulls(size)\n          }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 83, "startColumn": 11, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "override fun createFromParcel(source: Parcel): KatanaProxyLoginMethodHandler {\n            return KatanaProxyLoginMethodHandler(source)\n          }"}
     ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "behavior", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 13, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "e2e", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 43, "startColumn": 5, "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "propertyType": "local"}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 28, "anchor": {"language": "java", "owner": "com.facebook.login.LoginClient.Request", "kind": "method", "name": "getAuthId", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/login/KatanaProxyLoginMethodHandler.kt"], "content": "request.authId"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable.Creator",
+        "kind": "method",
+        "name": "createFromParcel",
+        "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler",
+          "functionName": "createFromParcel",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 83,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "createFromParcel",
+            "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/login/KatanaProxyLoginMethodHandler.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler",
+          "functionName": "createFromParcel",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 83,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "createFromParcel",
+            "descriptor": "(Landroid/os/Parcel;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/login/KatanaProxyLoginMethodHandler.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Parcelable.Creator",
+        "kind": "method",
+        "name": "newArray",
+        "descriptor": "(I)[Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.facebook.login.KatanaProxyLoginMethodHandler",
+          "functionName": "newArray",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 87,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Parcelable.Creator",
+            "kind": "method",
+            "name": "newArray",
+            "descriptor": "(I)[Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/login/KatanaProxyLoginMethodHandler.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.login.LoginClient.Request",
+        "kind": "method",
+        "name": "getAuthId",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 53,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.login.LoginClient.Request",
+            "kind": "method",
+            "name": "getAuthId",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/login/KatanaProxyLoginMethodHandler.kt"
+          ],
+          "content": "request.authId"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.login.LoginClient.Request",
+        "kind": "method",
+        "name": "getLoginBehavior",
+        "descriptor": "()Lcom/facebook/login/LoginBehavior;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "behavior",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 42,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.login.LoginClient.Request",
+            "kind": "method",
+            "name": "getLoginBehavior",
+            "descriptor": "()Lcom/facebook/login/LoginBehavior;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/login/KatanaProxyLoginMethodHandler.kt"
+          ],
+          "content": "behavior"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.login.KatanaProxyLoginMethodHandler.tryAuthorize",
+        "kind": "property",
+        "name": "intents"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "intents",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 64,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.login.KatanaProxyLoginMethodHandler.tryAuthorize",
+            "kind": "property",
+            "name": "intents"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/login/KatanaProxyLoginMethodHandler.kt"
+          ],
+          "content": "intents"
+        }
+      ]
+    }
+  ]
 }

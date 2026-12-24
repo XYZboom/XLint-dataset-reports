@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:11:34.209834926+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0115-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T19:05:58.926878745+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-3a0671bm/R0115-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,14 +22,56 @@
     "IssueStatistics": {
       "Unused Import": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 1,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.overview.notifications.DismissNotificationService", "functionName": "onHandleIntent", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 33, "anchor": {"language": "java", "owner": "android.app.IntentService", "kind": "method", "name": "onHandleIntent", "descriptor": "(Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/general/overview/notifications/DismissNotificationService.kt"]}
+    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["dagger.android.DaggerIntentService"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 4, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/overview/notifications/DismissNotificationService.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "info.nightscout.androidaps.plugins.general.overview.notifications.DismissNotificationService", "functionName": "onHandleIntent", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/general/overview/notifications/DismissNotificationService.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.IntentService",
+        "kind": "method",
+        "name": "onHandleIntent",
+        "descriptor": "(Landroid/content/Intent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "info.nightscout.androidaps.plugins.general.overview.notifications.DismissNotificationService",
+          "functionName": "onHandleIntent",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 12,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.IntentService",
+            "kind": "method",
+            "name": "onHandleIntent",
+            "descriptor": "(Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/general/overview/notifications/DismissNotificationService.kt"
+          ]
+        }
+      ]
+    }
+  ]
 }

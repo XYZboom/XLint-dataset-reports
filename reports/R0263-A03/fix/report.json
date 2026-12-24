@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T21:40:34.629017879+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-1w6mfgq9/R0263-A03/fix/checkout/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:18:59.439269359+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0263-A03/fix/checkout/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,83 +20,927 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Complex Kotlin Function": 2,
       "Uncertain Nullable Platform Type In Property": 2,
+      "Complex Kotlin Function": 2,
       "Uncertain Nullable Platform Caller": 19,
-      "Uncertain Nullable Platform Expression Usage": 2,
+      "Uncertain Nullable Platform Expression Usage": 4,
       "Unused Import": 7,
-      "Use When Instead Of Cascade If": 2,
-      "Non-Null Assertion On Nullable Type": 5,
       "Implicit Single Expression Function": 1,
+      "Non-Null Assertion On Nullable Type": 5,
+      "Use When Instead Of Cascade If": 2,
       "Non JVM Field Companion Value": 4,
       "Non JVM Static Companion Function": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 30,
+      "AnchorCount": 16,
+      "UnanchoredIssueCount": 17
     }
   },
   "Issues": {
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.formatTime(timePerCompost1)", "layer": "MEMBER", "valueParamList": ["timePerCompost1"], "startLine": 231, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "private fun formatTime(timePerCompost1: Duration) =\n        TimeUtils.formatDuration(timePerCompost1.toLong(DurationUnit.MILLISECONDS), maxUnits = 2)"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 445, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "internalName"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 447, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "internalName"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 410, "startColumn": 28, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay", "kind": "property", "name": "config"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "config"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NotEnoughUpdates.INSTANCE.manager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 442, "startColumn": 35, "anchor": {"language": "java", "owner": "io.github.moulberry.notenoughupdates.NotEnoughUpdates", "kind": "field", "name": "manager", "descriptor": "Lio/github/moulberry/notenoughupdates/NEUManager;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "NotEnoughUpdates.INSTANCE.manager"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "locationData[0]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonArray", "kind": "method", "name": "get", "descriptor": "(I)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "locationData[0]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config.composterOverlayFuelExtrasPos", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 473, "startColumn": 13, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.features.Garden", "kind": "field", "name": "composterOverlayFuelExtrasPos", "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "config.composterOverlayFuelExtrasPos"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 65, "startColumn": 14, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "misc", "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "SkyHanniMod.feature.misc"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 9, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "misc", "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "SkyHanniMod.feature.misc"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "locationData[1]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonArray", "kind": "method", "name": "get", "descriptor": "(I)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "locationData[1]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc.crimsonIsleReputationHelperPos", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 9, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.features.MiscConfig", "kind": "field", "name": "crimsonIsleReputationHelperPos", "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "SkyHanniMod.feature.misc.crimsonIsleReputationHelperPos"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 448, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "internalName"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay", "kind": "property", "name": "config"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "config"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 446, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "internalName"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NotEnoughUpdates.INSTANCE", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 442, "startColumn": 35, "anchor": {"language": "java", "owner": "io.github.moulberry.notenoughupdates.NotEnoughUpdates", "kind": "field", "name": "INSTANCE", "descriptor": "Lio/github/moulberry/notenoughupdates/NotEnoughUpdates;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "NotEnoughUpdates.INSTANCE"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 14, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "misc", "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "SkyHanniMod.feature.misc"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "locationData[2]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonArray", "kind": "method", "name": "get", "descriptor": "(I)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "locationData[2]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config.composterOverlayOrganicMatterPos", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 469, "startColumn": 13, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.features.Garden", "kind": "field", "name": "composterOverlayOrganicMatterPos", "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "config.composterOverlayOrganicMatterPos"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 473, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay", "kind": "property", "name": "config"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "config"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 469, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay", "kind": "property", "name": "config"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "config"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<kotlin/collections/List<kotlin/String>!>, kotlin/collections/List<kotlin/collections/List<kotlin/String>!>?>", "expectType": "kotlin/collections/List<kotlin/collections/List<kotlin/Any>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 17, "anchor": {"language": "java", "owner": "java.util.Collections", "kind": "method", "name": "singletonList", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "Collections.singletonList(\n                    listOf(\n                        \"§cSkyHanni composter error:\", \"§cRepo data not loaded!\",\n                        \"§7(organicMatterFactors is empty)\"\n                    )\n                )"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<kotlin/collections/List<kotlin/String>!>, kotlin/collections/List<kotlin/collections/List<kotlin/String>!>?>", "expectType": "kotlin/collections/List<kotlin/collections/List<kotlin/Any>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 17, "anchor": {"language": "java", "owner": "java.util.Collections", "kind": "method", "name": "singletonList", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "Collections.singletonList(\n                    listOf(\n                        \"§cSkyHanni composter error:\", \"§cRepo data not loaded!\",\n                        \"§7(fuelFactors is empty)\"\n                    )\n                )"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Double!>, kotlin/collections/Map<kotlin/String!, kotlin/Double!>?>", "expectType": "kotlin/collections/Map<kotlin/String, kotlin/Double>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 431, "startColumn": 63, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.utils.jsonobjects.GardenJson", "kind": "field", "name": "organic_matter", "descriptor": "Ljava/util/Map;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "garden.organic_matter"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Double!>, kotlin/collections/Map<kotlin/String!, kotlin/Double!>?>", "expectType": "kotlin/collections/Map<kotlin/String, kotlin/Double>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 432, "startColumn": 27, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.utils.jsonobjects.GardenJson", "kind": "field", "name": "fuel", "descriptor": "Ljava/util/Map;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "garden.fuel"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "internalName", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 442, "startColumn": 15, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "internalName", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "at/hannibal2/skyhanni/config/features/Garden", "propertyName": "config", "upperBound": "at/hannibal2/skyhanni/config/features/Garden?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 38, "startColumn": 5, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "garden", "descriptor": "Lat/hannibal2/skyhanni/config/features/Garden;"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "private val config get() = SkyHanniMod.feature.garden", "propertyType": "member"}
+    ],
+    "Non JVM Field Companion Value": [
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.currentOrganicMatterItem", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 55, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "var currentOrganicMatterItem: String?\n            get() = GardenAPI.config?.composterCurrentOrganicMatterItem\n            private set(value) {\n                GardenAPI.config?.composterCurrentOrganicMatterItem = value\n            }"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.currentFuelItem", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 61, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "var currentFuelItem: String?\n            get() = GardenAPI.config?.composterCurrentFuelItem\n            private set(value) {\n                GardenAPI.config?.composterCurrentFuelItem = value\n            }"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.inInventory", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 78, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "var inInventory = false"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.testOffset", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 67, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "var testOffset = 0"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.nether.reputationhelper.dailykuudra.DailyKuudraBossHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.nether.reputationhelper.miniboss.DailyMiniBossHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.utils.TabListData"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 17, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.nether.reputationhelper.dailyquest.DailyQuestHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.utils.renderables.Renderable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 24, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.SkyHanniMod"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.bazaar.BazaarApi"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
+    ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.addExtraData(newList)", "layer": "MEMBER", "valueParamList": ["newList"], "startLine": 274, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 12, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.updateOrganicMatterFactors(baseValues)", "layer": "MEMBER", "valueParamList": ["baseValues"], "startLine": 440, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
     ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 446, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 14, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 448, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NotEnoughUpdates.INSTANCE", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 442, "startColumn": 35, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 65, "startColumn": 14, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "locationData[1]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 473, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 469, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "locationData[0]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config.composterOverlayFuelExtrasPos", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 473, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 445, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "internalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 447, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 410, "startColumn": 28, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc.crimsonIsleReputationHelperPos", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "locationData[2]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NotEnoughUpdates.INSTANCE.manager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 442, "startColumn": 35, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "config.composterOverlayOrganicMatterPos", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 469, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.misc", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 14, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]}
-    ],
-    "Non JVM Field Companion Value": [
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.currentOrganicMatterItem", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 55, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.inInventory", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 78, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.currentFuelItem", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 61, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.testOffset", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 67, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 169, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 75, "startColumn": 35, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]}
-    ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.bazaar.BazaarApi"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.nether.reputationhelper.dailyquest.DailyQuestHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.nether.reputationhelper.dailykuudra.DailyKuudraBossHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.nether.reputationhelper.miniboss.DailyMiniBossHelper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.utils.renderables.Renderable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 24, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.SkyHanniMod"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.utils.TabListData"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 17, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "internalName", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 442, "startColumn": 15, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "at/hannibal2/skyhanni/config/features/Garden", "propertyName": "config", "upperBound": "at/hannibal2/skyhanni/config/features/Garden?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 38, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "propertyType": "member"}
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.onCommand(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "fun onCommand(args: Array<String>) {\n            if (args.size != 1) {\n                LorenzUtils.chat(\"§cUsage: /shtestcomposter <offset>\")\n                return\n            }\n            testOffset = args[0].toInt()\n            LorenzUtils.chat(\"§e[SkyHanni] Composter test offset set to $testOffset.\")\n        }"}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 331, "startColumn": 26, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 378, "startColumn": 26, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 406, "startColumn": 16, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 322, "startColumn": 35, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 381, "startColumn": 28, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 406, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.fillList", "kind": "property", "name": "first", "descriptor": "String?"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "first!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 378, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "kotlin.collections.Map", "kind": "method", "name": "get"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "factors[internalName]!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 322, "startColumn": 35, "anchor": {"language": "kotlin", "owner": "kotlin.collections.Map", "kind": "method", "name": "get"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "organicMatterFactors[organicMatterItem]!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 331, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "kotlin.collections.Map", "kind": "method", "name": "get"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "fuelFactors[fuelItem]!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 381, "startColumn": 28, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.utils.ItemUtils", "kind": "property", "name": "name", "descriptor": "String?"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "item.name!!"}
     ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.Companion.onCommand(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Double!>, kotlin/collections/Map<kotlin/String!, kotlin/Double!>?>", "expectType": "kotlin/collections/Map<kotlin/String, kotlin/Double>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 431, "startColumn": 63, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Double!>, kotlin/collections/Map<kotlin/String!, kotlin/Double!>?>", "expectType": "kotlin/collections/Map<kotlin/String, kotlin/Double>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 432, "startColumn": 27, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
-    ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.formatTime(timePerCompost1)", "layer": "MEMBER", "valueParamList": ["timePerCompost1"], "startLine": 231, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"]}
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 169, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"], "content": "if (inComposter) {\n            organicMatterDisplay = drawOrganicMatterDisplay()\n            fuelExtraDisplay = drawFuelExtraDisplay()\n        } else if (inComposterUpgrades) {\n            organicMatterDisplay = drawUpgradeStats()\n            fuelExtraDisplay = emptyList()\n        }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 75, "startColumn": 35, "affectedFiles": ["/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"], "content": "if (it.contains(\"Mage\")) {\n                        FactionType.MAGE\n                    } else if (it.contains(\"Barbarian\")) {\n                        FactionType.BARBARIAN\n                    } else {\n                        FactionType.NONE\n                    }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.config.Features",
+        "kind": "field",
+        "name": "garden",
+        "descriptor": "Lat/hannibal2/skyhanni/config/features/Garden;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "at/hannibal2/skyhanni/config/features/Garden",
+          "propertyName": "config",
+          "upperBound": "at/hannibal2/skyhanni/config/features/Garden?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "garden",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/Garden;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "private val config get() = SkyHanniMod.feature.garden",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.config.Features",
+        "kind": "field",
+        "name": "misc",
+        "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.misc",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 65,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "misc",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "SkyHanniMod.feature.misc"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.misc",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 104,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "misc",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "SkyHanniMod.feature.misc"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.misc",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "misc",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/MiscConfig;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "SkyHanniMod.feature.misc"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.config.features.Garden",
+        "kind": "field",
+        "name": "composterOverlayFuelExtrasPos",
+        "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "config.composterOverlayFuelExtrasPos",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 473,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.features.Garden",
+            "kind": "field",
+            "name": "composterOverlayFuelExtrasPos",
+            "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "config.composterOverlayFuelExtrasPos"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.config.features.Garden",
+        "kind": "field",
+        "name": "composterOverlayOrganicMatterPos",
+        "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "config.composterOverlayOrganicMatterPos",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 469,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.features.Garden",
+            "kind": "field",
+            "name": "composterOverlayOrganicMatterPos",
+            "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "config.composterOverlayOrganicMatterPos"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.config.features.MiscConfig",
+        "kind": "field",
+        "name": "crimsonIsleReputationHelperPos",
+        "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.misc.crimsonIsleReputationHelperPos",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.features.MiscConfig",
+            "kind": "field",
+            "name": "crimsonIsleReputationHelperPos",
+            "descriptor": "Lat/hannibal2/skyhanni/config/core/config/Position;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "SkyHanniMod.feature.misc.crimsonIsleReputationHelperPos"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.utils.jsonobjects.GardenJson",
+        "kind": "field",
+        "name": "fuel",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Double!>, kotlin/collections/Map<kotlin/String!, kotlin/Double!>?>",
+          "expectType": "kotlin/collections/Map<kotlin/String, kotlin/Double>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 432,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.utils.jsonobjects.GardenJson",
+            "kind": "field",
+            "name": "fuel",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "garden.fuel"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.utils.jsonobjects.GardenJson",
+        "kind": "field",
+        "name": "organic_matter",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableMap<kotlin/String!, kotlin/Double!>, kotlin/collections/Map<kotlin/String!, kotlin/Double!>?>",
+          "expectType": "kotlin/collections/Map<kotlin/String, kotlin/Double>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 431,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.utils.jsonobjects.GardenJson",
+            "kind": "field",
+            "name": "organic_matter",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "garden.organic_matter"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonArray",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(I)Lcom/google/gson/JsonElement;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "locationData[0]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonArray",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(I)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "locationData[0]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "locationData[1]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 136,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonArray",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(I)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "locationData[1]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "locationData[2]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 137,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonArray",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(I)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/nether/reputationhelper/CrimsonIsleReputationHelper.kt"
+          ],
+          "content": "locationData[2]"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.github.moulberry.notenoughupdates.NotEnoughUpdates",
+        "kind": "field",
+        "name": "INSTANCE",
+        "descriptor": "Lio/github/moulberry/notenoughupdates/NotEnoughUpdates;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "NotEnoughUpdates.INSTANCE",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 442,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "io.github.moulberry.notenoughupdates.NotEnoughUpdates",
+            "kind": "field",
+            "name": "INSTANCE",
+            "descriptor": "Lio/github/moulberry/notenoughupdates/NotEnoughUpdates;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "NotEnoughUpdates.INSTANCE"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.github.moulberry.notenoughupdates.NotEnoughUpdates",
+        "kind": "field",
+        "name": "manager",
+        "descriptor": "Lio/github/moulberry/notenoughupdates/NEUManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "NotEnoughUpdates.INSTANCE.manager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 442,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "io.github.moulberry.notenoughupdates.NotEnoughUpdates",
+            "kind": "field",
+            "name": "manager",
+            "descriptor": "Lio/github/moulberry/notenoughupdates/NEUManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "NotEnoughUpdates.INSTANCE.manager"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.Collections",
+        "kind": "method",
+        "name": "singletonList",
+        "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableList<kotlin/collections/List<kotlin/String>!>, kotlin/collections/List<kotlin/collections/List<kotlin/String>!>?>",
+          "expectType": "kotlin/collections/List<kotlin/collections/List<kotlin/Any>>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 148,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Collections",
+            "kind": "method",
+            "name": "singletonList",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "Collections.singletonList(\n                    listOf(\n                        \"§cSkyHanni composter error:\", \"§cRepo data not loaded!\",\n                        \"§7(organicMatterFactors is empty)\"\n                    )\n                )"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableList<kotlin/collections/List<kotlin/String>!>, kotlin/collections/List<kotlin/collections/List<kotlin/String>!>?>",
+          "expectType": "kotlin/collections/List<kotlin/collections/List<kotlin/Any>>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 158,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Collections",
+            "kind": "method",
+            "name": "singletonList",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "Collections.singletonList(\n                    listOf(\n                        \"§cSkyHanni composter error:\", \"§cRepo data not loaded!\",\n                        \"§7(fuelFactors is empty)\"\n                    )\n                )"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "internalName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 445,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "internalName"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "internalName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 446,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "internalName"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "internalName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 447,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "internalName"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "internalName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 448,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "internalName"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "internalName",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 442,
+          "startColumn": 15,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "internalName",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.fillList",
+        "kind": "property",
+        "name": "first",
+        "descriptor": "String?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 406,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay.fillList",
+            "kind": "property",
+            "name": "first",
+            "descriptor": "String?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "first!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay",
+        "kind": "property",
+        "name": "config"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "config",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 112,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay",
+            "kind": "property",
+            "name": "config"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "config"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "config",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 410,
+          "startColumn": 28,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay",
+            "kind": "property",
+            "name": "config"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "config"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "config",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 469,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay",
+            "kind": "property",
+            "name": "config"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "config"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "config",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 473,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay",
+            "kind": "property",
+            "name": "config"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "config"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.utils.ItemUtils",
+        "kind": "property",
+        "name": "name",
+        "descriptor": "String?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 381,
+          "startColumn": 28,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.utils.ItemUtils",
+            "kind": "property",
+            "name": "name",
+            "descriptor": "String?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "item.name!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlin.collections.Map",
+        "kind": "method",
+        "name": "get"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 322,
+          "startColumn": 35,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.Map",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "organicMatterFactors[organicMatterItem]!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 331,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.Map",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "fuelFactors[fuelItem]!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 378,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.Map",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/garden/composter/ComposterOverlay.kt"
+          ],
+          "content": "factors[internalName]!!"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:03:45.003333139+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0086-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:31:13.484296272+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0086-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,23 +21,454 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 13
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 13,
+      "AnchorCount": 10,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getCallback", "parameterIndex": 0, "parameterName": "object", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 62, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getAdapterName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 208, "startColumn": 19, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getObserverConstructorType", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 143, "startColumn": 60, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "createGeneratedAdapter", "parameterIndex": 0, "parameterName": "constructor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 53, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "createGeneratedAdapter", "parameterIndex": 1, "parameterName": "object", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 73, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "sCallbackCache", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 43, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "createGeneratedAdapter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 20, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "lifecycleEventObserver", "parameterIndex": 0, "parameterName": "object", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 65, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getAdapterName", "parameterIndex": 0, "parameterName": "className", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 208, "startColumn": 48, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "isLifecycleParent", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 201, "startColumn": 55, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "resolveObserverCallbackType", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 153, "startColumn": 61, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "sClassToAdapters", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 81, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "generatedConstructor", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 90, "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "sClassToAdapters", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 81, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "field", "name": "sClassToAdapters", "descriptor": "Ljava/util/Map;"}, "anchorRole": "field", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "createGeneratedAdapter", "parameterIndex": 1, "parameterName": "object", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 73, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "createGeneratedAdapter", "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "createGeneratedAdapter", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 20, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "createGeneratedAdapter", "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"}, "anchorRole": "return", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getObserverConstructorType", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 143, "startColumn": 60, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "getObserverConstructorType", "descriptor": "(Ljava/lang/Class;)I"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "generatedConstructor", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 90, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "generatedConstructor", "descriptor": "(Ljava/lang/Class;)Ljava/lang/reflect/Constructor;"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getAdapterName", "parameterIndex": 0, "parameterName": "className", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 208, "startColumn": 48, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "getAdapterName", "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "resolveObserverCallbackType", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 153, "startColumn": 61, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "resolveObserverCallbackType", "descriptor": "(Ljava/lang/Class;)I"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getCallback", "parameterIndex": 0, "parameterName": "object", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 62, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "getCallback", "descriptor": "(Ljava/lang/Object;)Landroidx/lifecycle/GenericLifecycleObserver;"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "sCallbackCache", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 43, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "field", "name": "sCallbackCache", "descriptor": "Ljava/util/Map;"}, "anchorRole": "field", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "isLifecycleParent", "parameterIndex": 0, "parameterName": "klass", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 201, "startColumn": 55, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "isLifecycleParent", "descriptor": "(Ljava/lang/Class;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "lifecycleEventObserver", "parameterIndex": 0, "parameterName": "object", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 65, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "lifecycleEventObserver", "descriptor": "(Ljava/lang/Object;)Landroidx/lifecycle/LifecycleEventObserver;"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "getAdapterName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 208, "startColumn": 19, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "getAdapterName", "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.lifecycle.Lifecycling", "functionName": "createGeneratedAdapter", "parameterIndex": 0, "parameterName": "constructor", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 53, "anchor": {"language": "java", "owner": "androidx.lifecycle.Lifecycling", "kind": "method", "name": "createGeneratedAdapter", "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"}, "anchorRole": "parameter", "affectedFiles": ["/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "field",
+        "name": "sCallbackCache",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "sCallbackCache",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 42,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "field",
+            "name": "sCallbackCache",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "field",
+        "name": "sClassToAdapters",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "sClassToAdapters",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 43,
+          "startColumn": 81,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "field",
+            "name": "sClassToAdapters",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "createGeneratedAdapter",
+        "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "createGeneratedAdapter",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 102,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "createGeneratedAdapter",
+            "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "createGeneratedAdapter",
+          "parameterIndex": 0,
+          "parameterName": "constructor",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 103,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "createGeneratedAdapter",
+            "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "createGeneratedAdapter",
+          "parameterIndex": 1,
+          "parameterName": "object",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 103,
+          "startColumn": 73,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "createGeneratedAdapter",
+            "descriptor": "(Ljava/lang/reflect/Constructor;Ljava/lang/Object;)Landroidx/lifecycle/GeneratedAdapter;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "generatedConstructor",
+        "descriptor": "(Ljava/lang/Class;)Ljava/lang/reflect/Constructor;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "generatedConstructor",
+          "parameterIndex": 0,
+          "parameterName": "klass",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 118,
+          "startColumn": 90,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "generatedConstructor",
+            "descriptor": "(Ljava/lang/Class;)Ljava/lang/reflect/Constructor;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "getAdapterName",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "getAdapterName",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 208,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "getAdapterName",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "getAdapterName",
+          "parameterIndex": 0,
+          "parameterName": "className",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 208,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "getAdapterName",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "getCallback",
+        "descriptor": "(Ljava/lang/Object;)Landroidx/lifecycle/GenericLifecycleObserver;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "getCallback",
+          "parameterIndex": 0,
+          "parameterName": "object",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 62,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "getCallback",
+            "descriptor": "(Ljava/lang/Object;)Landroidx/lifecycle/GenericLifecycleObserver;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "getObserverConstructorType",
+        "descriptor": "(Ljava/lang/Class;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "getObserverConstructorType",
+          "parameterIndex": 0,
+          "parameterName": "klass",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 143,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "getObserverConstructorType",
+            "descriptor": "(Ljava/lang/Class;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "isLifecycleParent",
+        "descriptor": "(Ljava/lang/Class;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "isLifecycleParent",
+          "parameterIndex": 0,
+          "parameterName": "klass",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 201,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "isLifecycleParent",
+            "descriptor": "(Ljava/lang/Class;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "lifecycleEventObserver",
+        "descriptor": "(Ljava/lang/Object;)Landroidx/lifecycle/LifecycleEventObserver;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "lifecycleEventObserver",
+          "parameterIndex": 0,
+          "parameterName": "object",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "lifecycleEventObserver",
+            "descriptor": "(Ljava/lang/Object;)Landroidx/lifecycle/LifecycleEventObserver;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Lifecycling",
+        "kind": "method",
+        "name": "resolveObserverCallbackType",
+        "descriptor": "(Ljava/lang/Class;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.lifecycle.Lifecycling",
+          "functionName": "resolveObserverCallbackType",
+          "parameterIndex": 0,
+          "parameterName": "klass",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 153,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Lifecycling",
+            "kind": "method",
+            "name": "resolveObserverCallbackType",
+            "descriptor": "(Ljava/lang/Class;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/lifecycle/lifecycle-common/src/main/java/androidx/lifecycle/Lifecycling.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

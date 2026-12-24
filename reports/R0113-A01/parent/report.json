@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:56:47.942961094+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0113-A01/parent/checkout/omnipod-dash/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:31:13.792262988+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0113-A01/parent/checkout/omnipod-dash/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,34 +22,240 @@
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 3,
       "Uncertain Nullable Platform Expression Usage": 2,
-      "Uncertain Nullable Platform Caller": 2,
+      "Uncertain Nullable Platform Caller": 1,
       "Unused Import": 3,
       "Ignored Exception": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 6
     }
   },
   "Issues": {
-    "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.exceptions.BusyException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 185, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.exceptions.ConnectException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 211, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.exceptions.BusyException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 42, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/bluetooth/BluetoothDevice", "propertyName": "podDevice", "upperBound": "android/bluetooth/BluetoothDevice?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 204, "startColumn": 13, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothAdapter", "kind": "method", "name": "getRemoteDevice", "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/BluetoothDevice;"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "val podDevice = bluetoothAdapter.getRemoteDevice(podAddress)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "podAddress", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 197, "startColumn": 13, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothDevice", "kind": "method", "name": "getAddress", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "val podAddress = podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device.address", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/bluetooth/BluetoothDevice", "propertyName": "podDevice", "upperBound": "android/bluetooth/BluetoothDevice?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 126, "startColumn": 17, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothAdapter", "kind": "method", "name": "getRemoteDevice", "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/BluetoothDevice;"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "val podDevice = bluetoothAdapter.getRemoteDevice(podAddress)", "propertyType": "local"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/BluetoothAdapter!", "expectType": "android/bluetooth/BluetoothAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 35, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/bluetooth/BluetoothManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 34, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 220, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/bluetooth/BluetoothDevice", "propertyName": "podDevice", "upperBound": "android/bluetooth/BluetoothDevice?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 204, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/bluetooth/BluetoothDevice", "propertyName": "podDevice", "upperBound": "android/bluetooth/BluetoothDevice?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 126, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "podAddress", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 197, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/BluetoothAdapter!", "expectType": "android/bluetooth/BluetoothAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 35, "startColumn": 54, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothManager", "kind": "method", "name": "getAdapter", "descriptor": "()Landroid/bluetooth/BluetoothAdapter;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "bluetoothManager.adapter"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/bluetooth/BluetoothManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 34, "startColumn": 9, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getSystemService", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "context.getSystemService(Context.BLUETOOTH_SERVICE) as BluetoothManager"}
     ],
     "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.scan.PodScanner"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicBoolean"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.pair.LTKExchanger"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.scan.PodScanner"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 12, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.pair.LTKExchanger"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 30, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanResult", "kind": "method", "name": "getDevice", "descriptor": "()Landroid/bluetooth/BluetoothDevice;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device"}
+    ],
+    "Ignored Exception": [
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.exceptions.ConnectException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 211, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "throw ConnectException(\"Connection lost\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.exceptions.BusyException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 185, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "throw BusyException()"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "info.nightscout.androidaps.plugins.pump.omnipod.dash.driver.comm.exceptions.BusyException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 42, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"], "content": "throw BusyException()"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothAdapter",
+        "kind": "method",
+        "name": "getRemoteDevice",
+        "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/BluetoothDevice;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/bluetooth/BluetoothDevice",
+          "propertyName": "podDevice",
+          "upperBound": "android/bluetooth/BluetoothDevice?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 126,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothAdapter",
+            "kind": "method",
+            "name": "getRemoteDevice",
+            "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/BluetoothDevice;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"
+          ],
+          "content": "val podDevice = bluetoothAdapter.getRemoteDevice(podAddress)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/bluetooth/BluetoothDevice",
+          "propertyName": "podDevice",
+          "upperBound": "android/bluetooth/BluetoothDevice?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 204,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothAdapter",
+            "kind": "method",
+            "name": "getRemoteDevice",
+            "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/BluetoothDevice;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"
+          ],
+          "content": "val podDevice = bluetoothAdapter.getRemoteDevice(podAddress)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothDevice",
+        "kind": "method",
+        "name": "getAddress",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "podAddress",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 197,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothDevice",
+            "kind": "method",
+            "name": "getAddress",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"
+          ],
+          "content": "val podAddress = podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device.address",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothManager",
+        "kind": "method",
+        "name": "getAdapter",
+        "descriptor": "()Landroid/bluetooth/BluetoothAdapter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/bluetooth/BluetoothAdapter!",
+          "expectType": "android/bluetooth/BluetoothAdapter",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 35,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothManager",
+            "kind": "method",
+            "name": "getAdapter",
+            "descriptor": "()Landroid/bluetooth/BluetoothAdapter;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"
+          ],
+          "content": "bluetoothManager.adapter"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanResult",
+        "kind": "method",
+        "name": "getDevice",
+        "descriptor": "()Landroid/bluetooth/BluetoothDevice;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 197,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanResult",
+            "kind": "method",
+            "name": "getDevice",
+            "descriptor": "()Landroid/bluetooth/BluetoothDevice;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"
+          ],
+          "content": "podScanner.scanForPod(\n                PodScanner.SCAN_FOR_SERVICE_UUID,\n                PodScanner.POD_ID_NOT_ACTIVATED\n            ).scanResult.device"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getSystemService",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "android/bluetooth/BluetoothManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 34,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getSystemService",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/omnipod/dash/driver/comm/OmnipodDashBleManagerImpl.kt"
+          ],
+          "content": "context.getSystemService(Context.BLUETOOTH_SERVICE) as BluetoothManager"
+        }
+      ]
+    }
+  ]
 }

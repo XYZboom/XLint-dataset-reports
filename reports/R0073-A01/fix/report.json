@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:03:23.775297813+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0073-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:02:48.086632303+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0073-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,17 +21,254 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 7
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 7,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "mRecyclerViewDelegate", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 121, "startColumn": 49, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "mOriginalItemDelegates", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 122, "startColumn": 56, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate", "functionName": "mItemDelegate", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 32, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate", "functionName": "mRecyclerView", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 24, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "getAndRemoveOriginalDelegateForItem", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 147, "startColumn": 9, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "getAndRemoveOriginalDelegateForItem", "parameterIndex": 0, "parameterName": "itemView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 147, "startColumn": 78, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "saveOriginalDelegate", "parameterIndex": 0, "parameterName": "itemView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 137, "startColumn": 40, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "getAndRemoveOriginalDelegateForItem", "parameterIndex": 0, "parameterName": "itemView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 147, "startColumn": 78, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "kind": "method", "name": "getAndRemoveOriginalDelegateForItem", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate", "functionName": "mRecyclerView", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 24, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate", "kind": "field", "name": "mRecyclerView", "descriptor": "Landroidx/recyclerview/widget/RecyclerView;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "getAndRemoveOriginalDelegateForItem", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 147, "startColumn": 9, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "kind": "method", "name": "getAndRemoveOriginalDelegateForItem", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "mOriginalItemDelegates", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 122, "startColumn": 56, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "kind": "field", "name": "mOriginalItemDelegates", "descriptor": "Ljava/util/Map;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "mRecyclerViewDelegate", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 121, "startColumn": 49, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "kind": "field", "name": "mRecyclerViewDelegate", "descriptor": "Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "functionName": "saveOriginalDelegate", "parameterIndex": 0, "parameterName": "itemView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 137, "startColumn": 40, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate", "kind": "method", "name": "saveOriginalDelegate", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate", "functionName": "mItemDelegate", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 32, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate", "kind": "field", "name": "mItemDelegate", "descriptor": "Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate$ItemDelegate;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+        "kind": "field",
+        "name": "mOriginalItemDelegates",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+          "functionName": "mOriginalItemDelegates",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 122,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+            "kind": "field",
+            "name": "mOriginalItemDelegates",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+        "kind": "field",
+        "name": "mRecyclerViewDelegate",
+        "descriptor": "Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+          "functionName": "mRecyclerViewDelegate",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 121,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+            "kind": "field",
+            "name": "mRecyclerViewDelegate",
+            "descriptor": "Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+        "kind": "method",
+        "name": "getAndRemoveOriginalDelegateForItem",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+          "functionName": "getAndRemoveOriginalDelegateForItem",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 147,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+            "kind": "method",
+            "name": "getAndRemoveOriginalDelegateForItem",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+          "functionName": "getAndRemoveOriginalDelegateForItem",
+          "parameterIndex": 0,
+          "parameterName": "itemView",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 147,
+          "startColumn": 78,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+            "kind": "method",
+            "name": "getAndRemoveOriginalDelegateForItem",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+        "kind": "method",
+        "name": "saveOriginalDelegate",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+          "functionName": "saveOriginalDelegate",
+          "parameterIndex": 0,
+          "parameterName": "itemView",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 137,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate.ItemDelegate",
+            "kind": "method",
+            "name": "saveOriginalDelegate",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate",
+        "kind": "field",
+        "name": "mItemDelegate",
+        "descriptor": "Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate$ItemDelegate;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate",
+          "functionName": "mItemDelegate",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 42,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate",
+            "kind": "field",
+            "name": "mItemDelegate",
+            "descriptor": "Landroidx/recyclerview/widget/RecyclerViewAccessibilityDelegate$ItemDelegate;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate",
+        "kind": "field",
+        "name": "mRecyclerView",
+        "descriptor": "Landroidx/recyclerview/widget/RecyclerView;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate",
+          "functionName": "mRecyclerView",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 41,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate",
+            "kind": "field",
+            "name": "mRecyclerView",
+            "descriptor": "Landroidx/recyclerview/widget/RecyclerView;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/RecyclerViewAccessibilityDelegate.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

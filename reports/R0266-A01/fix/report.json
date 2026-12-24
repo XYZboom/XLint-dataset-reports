@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:13:24.106406555+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0266-A01/fix/checkout/app/src/googleplay/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:28:50.226333620+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0266-A01/fix/checkout/app/src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,24 +21,93 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Expression Usage": 1,
-      "Uncertain Nullable Platform Caller": 2,
       "Unused Import": 1,
-      "Non-Null Assertion On Platform Type": 1
+      "Non-Null Assertion On Nullable Type": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 2,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/app/PendingIntent!", "expectType": "@EnhancedNullability android/app/PendingIntent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 44, "startColumn": 17, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
-    ],
-    "Non-Null Assertion On Platform Type": [
-      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 72, "startColumn": 31, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "geofence.radius", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 75, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "place.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 59, "startColumn": 41, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 72, "startColumn": 31, "anchor": {"language": "kotlin", "owner": "org.tasks.data.MergedGeofence", "kind": "property", "name": "uid", "descriptor": "String?"}, "anchorRole": "base", "affectedFiles": ["/googleplay/java/org/tasks/location/LocationServiceGooglePlay.kt"], "content": "geofence.uid!!"}
     ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/org/tasks/location/LocationServiceGooglePlay.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/googleplay/java/org/tasks/location/LocationServiceGooglePlay.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/app/PendingIntent!", "expectType": "@EnhancedNullability android/app/PendingIntent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 44, "startColumn": 17, "anchor": {"language": "java", "owner": "android.app.PendingIntent", "kind": "method", "name": "getBroadcast", "descriptor": "(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;"}, "anchorRole": "return", "affectedFiles": ["/googleplay/java/org/tasks/location/LocationServiceGooglePlay.kt"], "content": "PendingIntent.getBroadcast(\n                    context,\n                    0,\n                    Intent(context, GoogleGeofenceTransitionIntentService.Broadcast::class.java),\n                    if (atLeastS())\n                        PendingIntent.FLAG_MUTABLE or PendingIntent.FLAG_UPDATE_CURRENT\n                    else\n                        PendingIntent.FLAG_UPDATE_CURRENT\n                )"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.PendingIntent",
+        "kind": "method",
+        "name": "getBroadcast",
+        "descriptor": "(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/app/PendingIntent!",
+          "expectType": "@EnhancedNullability android/app/PendingIntent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 44,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.PendingIntent",
+            "kind": "method",
+            "name": "getBroadcast",
+            "descriptor": "(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/googleplay/java/org/tasks/location/LocationServiceGooglePlay.kt"
+          ],
+          "content": "PendingIntent.getBroadcast(\n                    context,\n                    0,\n                    Intent(context, GoogleGeofenceTransitionIntentService.Broadcast::class.java),\n                    if (atLeastS())\n                        PendingIntent.FLAG_MUTABLE or PendingIntent.FLAG_UPDATE_CURRENT\n                    else\n                        PendingIntent.FLAG_UPDATE_CURRENT\n                )"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.data.MergedGeofence",
+        "kind": "property",
+        "name": "uid",
+        "descriptor": "String?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 31,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.data.MergedGeofence",
+            "kind": "property",
+            "name": "uid",
+            "descriptor": "String?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/googleplay/java/org/tasks/location/LocationServiceGooglePlay.kt"
+          ],
+          "content": "geofence.uid!!"
+        }
+      ]
+    }
+  ]
 }

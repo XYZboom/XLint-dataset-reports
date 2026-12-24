@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:37:07.917796466+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0092-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:03:33.163537227+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0092-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,28 +21,607 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 18
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 18,
+      "AnchorCount": 14,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "trackExecution", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 28, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "createQueueOperation", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 283, "startColumn": 9, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mServiceGetter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 36, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "createQueueOperation", "parameterIndex": 1, "parameterName": "settableFuture", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 70, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter", "functionName": "getService", "parameterIndex": 0, "parameterName": "binder", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 311, "startColumn": 30, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mConnectionConfiguration", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 53, "startColumn": 45, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mRemoteVersionGetter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 47, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "setException", "parameterIndex": 0, "parameterName": "exception", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 74, "startColumn": 56, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onSuccess", "parameterIndex": 0, "parameterName": "remoteVersion", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 139, "startColumn": 51, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "trackExecution", "parameterIndex": 0, "parameterName": "tracker", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 75, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter", "functionName": "getService", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 311, "startColumn": 9, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "getConnectionConfiguration", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 275, "startColumn": 5, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "execute", "parameterIndex": 0, "parameterName": "binder", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 49, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "getConnectionConfiguration", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 82, "startColumn": 28, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "createQueueOperation", "parameterIndex": 0, "parameterName": "operation", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 41, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mConnectionManager", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 39, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "getService", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 305, "startColumn": 5, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "getConnectionManager", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 279, "startColumn": 5, "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mServiceGetter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 36, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "field", "name": "mServiceGetter", "descriptor": "Landroidx/health/platform/client/impl/ipc/Client$ServiceGetter;"}, "anchorRole": "field", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "createQueueOperation", "parameterIndex": 1, "parameterName": "settableFuture", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 70, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "method", "name": "createQueueOperation", "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mConnectionConfiguration", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 53, "startColumn": 45, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "field", "name": "mConnectionConfiguration", "descriptor": "Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"}, "anchorRole": "field", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onSuccess", "parameterIndex": 0, "parameterName": "remoteVersion", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 139, "startColumn": 51, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "onSuccess", "descriptor": "(Ljava/lang/Integer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "setException", "parameterIndex": 0, "parameterName": "exception", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 74, "startColumn": 56, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "setException", "descriptor": "(Ljava/lang/Throwable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "createQueueOperation", "parameterIndex": 0, "parameterName": "operation", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 41, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "method", "name": "createQueueOperation", "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "getConnectionManager", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 279, "startColumn": 5, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "method", "name": "getConnectionManager", "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionManager;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "getConnectionConfiguration", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 82, "startColumn": 28, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "getConnectionConfiguration", "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter", "functionName": "getService", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 311, "startColumn": 9, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter", "kind": "method", "name": "getService", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "getService", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 305, "startColumn": 5, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "method", "name": "getService", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mConnectionManager", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 39, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "field", "name": "mConnectionManager", "descriptor": "Landroidx/health/platform/client/impl/ipc/internal/ConnectionManager;"}, "anchorRole": "field", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "trackExecution", "parameterIndex": 0, "parameterName": "tracker", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 75, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "trackExecution", "descriptor": "(Landroidx/health/platform/client/impl/ipc/internal/ExecutionTracker;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter", "functionName": "getService", "parameterIndex": 0, "parameterName": "binder", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 311, "startColumn": 30, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter", "kind": "method", "name": "getService", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "trackExecution", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 28, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "trackExecution", "descriptor": "(Landroidx/health/platform/client/impl/ipc/internal/ExecutionTracker;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "mRemoteVersionGetter", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 47, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "field", "name": "mRemoteVersionGetter", "descriptor": "Landroidx/health/platform/client/impl/ipc/RemoteOperation;"}, "anchorRole": "field", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "execute", "parameterIndex": 0, "parameterName": "binder", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 49, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "execute", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "createQueueOperation", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 283, "startColumn": 9, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "method", "name": "createQueueOperation", "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.health.platform.client.impl.ipc.Client", "functionName": "getConnectionConfiguration", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 275, "startColumn": 5, "anchor": {"language": "java", "owner": "androidx.health.platform.client.impl.ipc.Client", "kind": "method", "name": "getConnectionConfiguration", "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"}, "anchorRole": "return", "affectedFiles": ["/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "execute",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "execute",
+          "parameterIndex": 0,
+          "parameterName": "binder",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "execute",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "getConnectionConfiguration",
+        "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "getConnectionConfiguration",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 82,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "getConnectionConfiguration",
+            "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "onSuccess",
+        "descriptor": "(Ljava/lang/Integer;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "onSuccess",
+          "parameterIndex": 0,
+          "parameterName": "remoteVersion",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 139,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "onSuccess",
+            "descriptor": "(Ljava/lang/Integer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "setException",
+        "descriptor": "(Ljava/lang/Throwable;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "setException",
+          "parameterIndex": 0,
+          "parameterName": "exception",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 74,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "setException",
+            "descriptor": "(Ljava/lang/Throwable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "trackExecution",
+        "descriptor": "(Landroidx/health/platform/client/impl/ipc/internal/ExecutionTracker;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "trackExecution",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 77,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "trackExecution",
+            "descriptor": "(Landroidx/health/platform/client/impl/ipc/internal/ExecutionTracker;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "trackExecution",
+          "parameterIndex": 0,
+          "parameterName": "tracker",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 77,
+          "startColumn": 75,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "trackExecution",
+            "descriptor": "(Landroidx/health/platform/client/impl/ipc/internal/ExecutionTracker;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter",
+        "kind": "method",
+        "name": "getService",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter",
+          "functionName": "getService",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 311,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter",
+          "functionName": "getService",
+          "parameterIndex": 0,
+          "parameterName": "binder",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 311,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client.ServiceGetter",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "field",
+        "name": "mConnectionConfiguration",
+        "descriptor": "Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "mConnectionConfiguration",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 53,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "field",
+            "name": "mConnectionConfiguration",
+            "descriptor": "Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "field",
+        "name": "mConnectionManager",
+        "descriptor": "Landroidx/health/platform/client/impl/ipc/internal/ConnectionManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "mConnectionManager",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 54,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "field",
+            "name": "mConnectionManager",
+            "descriptor": "Landroidx/health/platform/client/impl/ipc/internal/ConnectionManager;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "field",
+        "name": "mRemoteVersionGetter",
+        "descriptor": "Landroidx/health/platform/client/impl/ipc/RemoteOperation;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "mRemoteVersionGetter",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 56,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "field",
+            "name": "mRemoteVersionGetter",
+            "descriptor": "Landroidx/health/platform/client/impl/ipc/RemoteOperation;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "field",
+        "name": "mServiceGetter",
+        "descriptor": "Landroidx/health/platform/client/impl/ipc/Client$ServiceGetter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "mServiceGetter",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "field",
+            "name": "mServiceGetter",
+            "descriptor": "Landroidx/health/platform/client/impl/ipc/Client$ServiceGetter;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "method",
+        "name": "createQueueOperation",
+        "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "createQueueOperation",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 283,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "method",
+            "name": "createQueueOperation",
+            "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "createQueueOperation",
+          "parameterIndex": 0,
+          "parameterName": "operation",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 284,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "method",
+            "name": "createQueueOperation",
+            "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "createQueueOperation",
+          "parameterIndex": 1,
+          "parameterName": "settableFuture",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 284,
+          "startColumn": 70,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "method",
+            "name": "createQueueOperation",
+            "descriptor": "(Landroidx/health/platform/client/impl/ipc/RemoteFutureOperation;Lcom/google/common/util/concurrent/SettableFuture;)Landroidx/health/platform/client/impl/ipc/internal/QueueOperation;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "method",
+        "name": "getConnectionConfiguration",
+        "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "getConnectionConfiguration",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 275,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "method",
+            "name": "getConnectionConfiguration",
+            "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionConfiguration;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "method",
+        "name": "getConnectionManager",
+        "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionManager;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "getConnectionManager",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 279,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "method",
+            "name": "getConnectionManager",
+            "descriptor": "()Landroidx/health/platform/client/impl/ipc/internal/ConnectionManager;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.health.platform.client.impl.ipc.Client",
+        "kind": "method",
+        "name": "getService",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.health.platform.client.impl.ipc.Client",
+          "functionName": "getService",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 305,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.health.platform.client.impl.ipc.Client",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/health/health-connect-client/src/main/java/androidx/health/platform/client/impl/ipc/Client.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

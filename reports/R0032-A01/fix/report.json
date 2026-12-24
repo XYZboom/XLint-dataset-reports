@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T19:22:39.488240989+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-mn9y2j0h/R0032-A01/fix/checkout/glance/glance-appwidget/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:58:09.241634303+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0032-A01/fix/checkout/glance/glance-appwidget/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,16 +22,22 @@
     "IssueStatistics": {
       "Unused Import": 2,
       "Non JVM Static Companion Function": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 0,
+      "AnchorCount": 0,
+      "UnanchoredIssueCount": 4
     }
   },
   "Issues": {
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.lang.IllegalStateException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.BroadcastReceiver"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.BroadcastReceiver"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.lang.IllegalStateException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.getSession(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.registerSession(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.getSession(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 98, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"], "content": "fun getSession(appWidgetId: Int): AppWidgetSession? =\n            synchronized(UnmanagedSessionReceiver) { activeSessions[appWidgetId]?.session }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.glance.appwidget.UnmanagedSessionReceiver.Companion.registerSession(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/androidx/glance/appwidget/UnmanagedSessionReceiver.kt"], "content": "/**\n         * Registers [session] to handle lambdas created from an unmanaged session running for\n         * [appWidgetId].\n         *\n         * This call will suspend once the session is registered. On cancellation, this session will\n         * be unregistered. That way, the registration is tied to the surrounding coroutine scope\n         * and does not need to be manually unregistered.\n         *\n         * If called from another coroutine with the same [appWidgetId], this call will resume with\n         * an exception, and the new registration will succeed. (i.e., only one session per\n         * [appWidgetId] can be registered at the same time). By default, [runComposition] uses\n         * random fake IDs, so this could only happen if the user calls [runComposition] with two\n         * identical real IDs.\n         */\n        suspend fun registerSession(appWidgetId: Int, session: AppWidgetSession): Nothing =\n            suspendCancellableCoroutine { coroutine ->\n                synchronized(UnmanagedSessionReceiver) {\n                    activeSessions[appWidgetId]\n                        ?.coroutine\n                        ?.resumeWithException(\n                            IllegalStateException(\"Another session for $appWidgetId has started\")\n                        )\n                    activeSessions[appWidgetId] = Registration(session, coroutine)\n                }\n                coroutine.invokeOnCancellation {\n                    synchronized(UnmanagedSessionReceiver) { activeSessions.remove(appWidgetId) }\n                }\n            }"}
     ]
-  }
+  },
+  "AnchorGroups": []
 }

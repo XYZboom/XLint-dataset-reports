@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T22:05:24.092642124+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-cmkhtzqp/R0094-A01/parent/checkout/compose/ui/ui/src/androidMain/kotlin"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:32:07.790260762+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0094-A01/parent/checkout/compose/ui/ui/src/androidMain/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,6 +23,11 @@
       "Uncertain Nullable Platform Caller": 3,
       "Uncertain Nullable Platform Expression Usage": 1,
       "Unused Import": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 1,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
@@ -31,12 +36,49 @@
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.compose.ui.platform.actionmodecallback.FloatingTextActionModeCallback"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TextToolbarStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 18, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TextToolbarStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 35, "startColumn": 46, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TextToolbarStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 22, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TextToolbarStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 35, "startColumn": 46, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"], "content": "TextToolbarStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TextToolbarStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 18, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"], "content": "TextToolbarStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "TextToolbarStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 22, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"], "content": "TextToolbarStatus"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/ActionMode!", "expectType": "android/view/ActionMode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 16, "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/ActionMode!", "expectType": "android/view/ActionMode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 16, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "startActionMode", "descriptor": "(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;"}, "anchorRole": "return", "affectedFiles": ["/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"], "content": "view.startActionMode(\n            actionModeCallback,\n            type\n        )"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "startActionMode",
+        "descriptor": "(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/view/ActionMode!",
+          "expectType": "android/view/ActionMode",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 89,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "startActionMode",
+            "descriptor": "(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/compose/ui/platform/AndroidTextToolbar.android.kt"
+          ],
+          "content": "view.startActionMode(\n            actionModeCallback,\n            type\n        )"
+        }
+      ]
+    }
+  ]
 }

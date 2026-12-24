@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:36:31.384578248+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0081-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:03:06.799238730+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0081-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -14,35 +14,129 @@
       "propertyNumber": "0"
     },
     "JavaStatistics": {
-      "classNumber": "6",
-      "fileNumber": "3",
-      "lineNumber": "939",
-      "methodNumber": "46"
+      "classNumber": "1",
+      "fileNumber": "1",
+      "lineNumber": "359",
+      "methodNumber": "16"
     },
     "IssueStatistics": {
-      "Missing Nullability Annotation On Java": 18
+      "Missing Nullability Annotation On Java": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.SnapHelper", "functionName": "mScrollListener", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 49, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.PagerSnapHelper", "functionName": "isForwardFling", "parameterIndex": 0, "parameterName": "layoutManager", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 145, "startColumn": 63, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/PagerSnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.PagerSnapHelper", "functionName": "findCenterView", "parameterIndex": 1, "parameterName": "helper", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 218, "startColumn": 31, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/PagerSnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.SnapHelper", "functionName": "mGravityScroller", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 22, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.SnapHelper", "functionName": "mRecyclerView", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 18, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.PagerSnapHelper", "functionName": "getOrientationHelper", "parameterIndex": 0, "parameterName": "layoutManager", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 244, "startColumn": 79, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/PagerSnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller", "functionName": "mDisplayMetrics", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 89, "startColumn": 34, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onScrollStateChanged", "parameterIndex": 0, "parameterName": "recyclerView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 47, "startColumn": 63, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onTargetFound", "parameterIndex": 0, "parameterName": "targetView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 232, "startColumn": 47, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller", "functionName": "mDecelerateInterpolator", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 84, "startColumn": 44, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller", "functionName": "mLinearInterpolator", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 82, "startColumn": 40, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onTargetFound", "parameterIndex": 1, "parameterName": "state", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 232, "startColumn": 78, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.PagerSnapHelper", "functionName": "distanceToCenter", "parameterIndex": 1, "parameterName": "helper", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 200, "startColumn": 78, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/PagerSnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "calculateSpeedPerPixel", "parameterIndex": 0, "parameterName": "displayMetrics", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 248, "startColumn": 67, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onScrolled", "parameterIndex": 0, "parameterName": "recyclerView", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 53, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.PagerSnapHelper", "functionName": "isReverseLayout", "parameterIndex": 0, "parameterName": "layoutManager", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 64, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/PagerSnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.PagerSnapHelper", "functionName": "findCenterView", "parameterIndex": 0, "parameterName": "layoutManager", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 217, "startColumn": 60, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/PagerSnapHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "onTargetFound", "parameterIndex": 2, "parameterName": "action", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 232, "startColumn": 92, "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/SnapHelper.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller", "functionName": "mDisplayMetrics", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 89, "startColumn": 34, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.LinearSmoothScroller", "kind": "field", "name": "mDisplayMetrics", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller", "functionName": "mLinearInterpolator", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 82, "startColumn": 40, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.LinearSmoothScroller", "kind": "field", "name": "mLinearInterpolator", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller", "functionName": "mDecelerateInterpolator", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 84, "startColumn": 44, "anchor": {"language": "java", "owner": "androidx.recyclerview.widget.LinearSmoothScroller", "kind": "field", "name": "mDecelerateInterpolator", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.LinearSmoothScroller",
+        "kind": "field",
+        "name": "mDecelerateInterpolator",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller",
+          "functionName": "mDecelerateInterpolator",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 84,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.LinearSmoothScroller",
+            "kind": "field",
+            "name": "mDecelerateInterpolator",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.LinearSmoothScroller",
+        "kind": "field",
+        "name": "mDisplayMetrics",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller",
+          "functionName": "mDisplayMetrics",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 89,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.LinearSmoothScroller",
+            "kind": "field",
+            "name": "mDisplayMetrics",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.recyclerview.widget.LinearSmoothScroller",
+        "kind": "field",
+        "name": "mLinearInterpolator",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.recyclerview.widget.LinearSmoothScroller",
+          "functionName": "mLinearInterpolator",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 82,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.recyclerview.widget.LinearSmoothScroller",
+            "kind": "field",
+            "name": "mLinearInterpolator",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/recyclerview/recyclerview/src/main/java/androidx/recyclerview/widget/LinearSmoothScroller.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

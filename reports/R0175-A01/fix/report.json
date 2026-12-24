@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:53:15.183732701+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0175-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:53:07.998455291+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0175-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,82 +22,2231 @@
     "IssueStatistics": {
       "Excessive Parameters": 1,
       "Missing Nullability Annotation On Java": 69
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 69,
+      "AnchorCount": 42,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 380, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unbind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onAttached", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 376, "startColumn": 46, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unmount", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 141, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEvent", "parameterIndex": 0, "parameterName": "eventTrigger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 226, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "mount", "parameterIndex": 1, "parameterName": "convertContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 95, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unmount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 140, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordEventTrigger", "parameterIndex": 1, "parameterName": "container", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 77, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 379, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "render", "parameterIndex": 0, "parameterName": "renderStateContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 179, "startColumn": 26, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getFirstNonSimpleNameDelegate", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 18, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordEventTrigger", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 51, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateLayoutWithSizeSpec", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 209, "startColumn": 13, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordRenderData", "parameterIndex": 1, "parameterName": "toRecycle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 499, "startColumn": 82, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "prepare", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 97, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createInitialState", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 261, "startColumn": 54, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasure", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 430, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createPoolableContent", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 517, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEventImpl", "parameterIndex": 1, "parameterName": "eventState", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 41, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getFirstNonSimpleNameDelegate", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 68, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "mSimpleName", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 24, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createContent", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 512, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "render", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 13, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onError", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 414, "startColumn": 43, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnmount", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 488, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "applyPreviousRenderData", "parameterIndex": 0, "parameterName": "previousRenderData", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 245, "startColumn": 53, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "prepare", "parameterIndex": 0, "parameterName": "renderStateContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 60, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 466, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnExitedRange", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 275, "startColumn": 57, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordRenderData", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 499, "startColumn": 68, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnEnteredRange", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 271, "startColumn": 58, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "mount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 94, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onError", "parameterIndex": 1, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 414, "startColumn": 56, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasure", "parameterIndex": 1, "parameterName": "layout", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 431, "startColumn": 29, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnbind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 474, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getTreePropsForChildren", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 319, "startColumn": 24, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unbind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 123, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getPoolableContentType", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 528, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createPoolableContent", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 517, "startColumn": 47, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onDetached", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 403, "startColumn": 46, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getExtraAccessibilityNodeAt", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 288, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateLayout", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 205, "startColumn": 65, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onPrepare", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 214, "startColumn": 45, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getSimpleName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 16, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getExtraAccessibilityNodesCount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 302, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getInterStagePropsContainer", "parameterIndex": 0, "parameterName": "scopedContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 307, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "bind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEvent", "parameterIndex": 2, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 226, "startColumn": 62, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "SpecGeneratedComponent", "parameterIndex": 0, "parameterName": "simpleName", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 43, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasureBaseline", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 451, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBoundsDefined", "parameterIndex": 1, "parameterName": "layout", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 395, "startColumn": 29, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateMountContentPool", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 553, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "bind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getPrepareInterStagePropsContainer", "parameterIndex": 0, "parameterName": "scopedContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 313, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "SpecGeneratedComponent", "parameterIndex": 1, "parameterName": "simpleName", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 65, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnmount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 487, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasure", "parameterIndex": 4, "parameterName": "size", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 434, "startColumn": 18, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createContent", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 512, "startColumn": 39, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnExitedRange", "parameterIndex": 1, "parameterName": "name", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 275, "startColumn": 67, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnbind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 473, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateLayoutWithSizeSpec", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 210, "startColumn": 24, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMount", "parameterIndex": 1, "parameterName": "convertContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 467, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBoundsDefined", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 394, "startColumn": 30, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEvent", "parameterIndex": 1, "parameterName": "eventState", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 226, "startColumn": 41, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "render", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 179, "startColumn": 63, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnEnteredRange", "parameterIndex": 1, "parameterName": "name", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 271, "startColumn": 68, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEventImpl", "parameterIndex": 2, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 62, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEventImpl", "parameterIndex": 0, "parameterName": "eventTrigger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 20, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "bindDynamicProp", "parameterIndex": 2, "parameterName": "content", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 247, "startColumn": 87, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getInterStagePropsContainer", "parameterIndex": 0, "parameterName": "scopedContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 307, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getInterStagePropsContainer", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/InterStagePropsContainer;)Lcom/facebook/litho/InterStagePropsContainer;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getSimpleName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 16, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getSimpleName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onPrepare", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 214, "startColumn": 45, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onPrepare", "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "bind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "bind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEvent", "parameterIndex": 2, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 226, "startColumn": 62, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "acceptTriggerEvent", "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateLayout", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 205, "startColumn": 65, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onCreateLayout", "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/Component;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getExtraAccessibilityNodesCount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 302, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getExtraAccessibilityNodesCount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/InterStagePropsContainer;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasure", "parameterIndex": 4, "parameterName": "size", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 434, "startColumn": 18, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onMeasure", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "SpecGeneratedComponent", "parameterIndex": 0, "parameterName": "simpleName", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "constructor", "name": "SpecGeneratedComponent", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasureBaseline", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 451, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onMeasureBaseline", "descriptor": "(Lcom/facebook/litho/ComponentContext;IILcom/facebook/litho/InterStagePropsContainer;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnEnteredRange", "parameterIndex": 1, "parameterName": "name", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 271, "startColumn": 68, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "dispatchOnEnteredRange", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnbind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 474, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onUnbind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createPoolableContent", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 517, "startColumn": 47, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "createPoolableContent", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEventImpl", "parameterIndex": 0, "parameterName": "eventTrigger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "acceptTriggerEventImpl", "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnExitedRange", "parameterIndex": 1, "parameterName": "name", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 275, "startColumn": 67, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "dispatchOnExitedRange", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getExtraAccessibilityNodeAt", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 288, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getExtraAccessibilityNodeAt", "descriptor": "(Lcom/facebook/litho/ComponentContext;IILcom/facebook/litho/InterStagePropsContainer;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 466, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onMount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onDetached", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 403, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onDetached", "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getTreePropsForChildren", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 319, "startColumn": 24, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getTreePropsForChildren", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createContent", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 512, "startColumn": 39, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "createContent", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateLayoutWithSizeSpec", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 210, "startColumn": 24, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onCreateLayoutWithSizeSpec", "descriptor": "(Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/Component;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnEnteredRange", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 271, "startColumn": 58, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "dispatchOnEnteredRange", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnbind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 473, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onUnbind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMount", "parameterIndex": 1, "parameterName": "convertContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 467, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onMount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getFirstNonSimpleNameDelegate", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 18, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getFirstNonSimpleNameDelegate", "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/Component;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnmount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 487, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onUnmount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getPrepareInterStagePropsContainer", "parameterIndex": 0, "parameterName": "scopedContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 313, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getPrepareInterStagePropsContainer", "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareInterStagePropsContainer;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "mount", "parameterIndex": 1, "parameterName": "convertContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 95, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "mount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "bind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "bind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEventImpl", "parameterIndex": 1, "parameterName": "eventState", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "acceptTriggerEventImpl", "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "mSimpleName", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 24, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "field", "name": "mSimpleName", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordRenderData", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 499, "startColumn": 68, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "recordRenderData", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/Component$RenderData;)Lcom/facebook/litho/Component$RenderData;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createContent", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 512, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "createContent", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getFirstNonSimpleNameDelegate", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 168, "startColumn": 68, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getFirstNonSimpleNameDelegate", "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/Component;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onError", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 414, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onError", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Exception;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "render", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 13, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "render", "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateMountContentPool", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 553, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onCreateMountContentPool", "descriptor": "()Lcom/facebook/litho/MountContentPool;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unbind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "unbind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onAttached", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 376, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onAttached", "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordEventTrigger", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 51, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "recordEventTrigger", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/EventTriggersContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEvent", "parameterIndex": 0, "parameterName": "eventTrigger", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 226, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "acceptTriggerEvent", "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unmount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 140, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "unmount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "prepare", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 97, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "prepare", "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareResult;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBind", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 380, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onBind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unmount", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 141, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "unmount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 379, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onBind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasure", "parameterIndex": 1, "parameterName": "layout", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 431, "startColumn": 29, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onMeasure", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordEventTrigger", "parameterIndex": 1, "parameterName": "container", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 195, "startColumn": 77, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "recordEventTrigger", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/EventTriggersContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onError", "parameterIndex": 1, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 414, "startColumn": 56, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onError", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Exception;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEventImpl", "parameterIndex": 2, "parameterName": "params", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 240, "startColumn": 62, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "acceptTriggerEventImpl", "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "unbind", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 123, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "unbind", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "getPoolableContentType", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 528, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "getPoolableContentType", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "bindDynamicProp", "parameterIndex": 2, "parameterName": "content", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 247, "startColumn": 87, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "bindDynamicProp", "descriptor": "(ILjava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "render", "parameterIndex": 1, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 179, "startColumn": 63, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "render", "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "prepare", "parameterIndex": 0, "parameterName": "renderStateContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 60, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "prepare", "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareResult;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "applyPreviousRenderData", "parameterIndex": 0, "parameterName": "previousRenderData", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 245, "startColumn": 53, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "applyPreviousRenderData", "descriptor": "(Lcom/facebook/litho/Component$RenderData;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "dispatchOnExitedRange", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 275, "startColumn": 57, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "dispatchOnExitedRange", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onUnmount", "parameterIndex": 1, "parameterName": "mountedContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 488, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onUnmount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "acceptTriggerEvent", "parameterIndex": 1, "parameterName": "eventState", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 226, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "acceptTriggerEvent", "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "mount", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 94, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "mount", "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "recordRenderData", "parameterIndex": 1, "parameterName": "toRecycle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 499, "startColumn": 82, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "recordRenderData", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/Component$RenderData;)Lcom/facebook/litho/Component$RenderData;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "render", "parameterIndex": 0, "parameterName": "renderStateContext", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 179, "startColumn": 26, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "render", "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onCreateLayoutWithSizeSpec", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 209, "startColumn": 13, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onCreateLayoutWithSizeSpec", "descriptor": "(Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/Component;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createPoolableContent", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 517, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "createPoolableContent", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBoundsDefined", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 394, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onBoundsDefined", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "SpecGeneratedComponent", "parameterIndex": 1, "parameterName": "simpleName", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 65, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "constructor", "name": "SpecGeneratedComponent", "descriptor": "(ILjava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onMeasure", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 430, "startColumn": 30, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onMeasure", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "onBoundsDefined", "parameterIndex": 1, "parameterName": "layout", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 395, "startColumn": 29, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "onBoundsDefined", "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;Lcom/facebook/litho/InterStagePropsContainer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.SpecGeneratedComponent", "functionName": "createInitialState", "parameterIndex": 0, "parameterName": "c", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 261, "startColumn": 54, "anchor": {"language": "java", "owner": "com.facebook.litho.SpecGeneratedComponent", "kind": "method", "name": "createInitialState", "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]}
     ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 6, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "onMeasure(final ComponentContext c,final ComponentLayout layout,final int widthSpec,final int heightSpec,final Size size,final @Nullable InterStagePropsContainer interStagePropsContainer)", "layer": "MEMBER", "valueParamList": ["final ComponentContext c", "final ComponentLayout layout", "final int widthSpec", "final int heightSpec", "final Size size", "final @Nullable InterStagePropsContainer interStagePropsContainer"], "startLine": 429, "startColumn": 3, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "constructor",
+        "name": "SpecGeneratedComponent",
+        "descriptor": "(ILjava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "SpecGeneratedComponent",
+          "parameterIndex": 1,
+          "parameterName": "simpleName",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 48,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "constructor",
+            "name": "SpecGeneratedComponent",
+            "descriptor": "(ILjava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "constructor",
+        "name": "SpecGeneratedComponent",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "SpecGeneratedComponent",
+          "parameterIndex": 0,
+          "parameterName": "simpleName",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 43,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "constructor",
+            "name": "SpecGeneratedComponent",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "field",
+        "name": "mSimpleName",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "mSimpleName",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 41,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "field",
+            "name": "mSimpleName",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "acceptTriggerEventImpl",
+        "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "acceptTriggerEventImpl",
+          "parameterIndex": 0,
+          "parameterName": "eventTrigger",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 240,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "acceptTriggerEventImpl",
+            "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "acceptTriggerEventImpl",
+          "parameterIndex": 1,
+          "parameterName": "eventState",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 240,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "acceptTriggerEventImpl",
+            "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "acceptTriggerEventImpl",
+          "parameterIndex": 2,
+          "parameterName": "params",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 240,
+          "startColumn": 62,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "acceptTriggerEventImpl",
+            "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "acceptTriggerEvent",
+        "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "acceptTriggerEvent",
+          "parameterIndex": 0,
+          "parameterName": "eventTrigger",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 226,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "acceptTriggerEvent",
+            "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "acceptTriggerEvent",
+          "parameterIndex": 1,
+          "parameterName": "eventState",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 226,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "acceptTriggerEvent",
+            "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "acceptTriggerEvent",
+          "parameterIndex": 2,
+          "parameterName": "params",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 226,
+          "startColumn": 62,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "acceptTriggerEvent",
+            "descriptor": "(Lcom/facebook/litho/EventTrigger;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "applyPreviousRenderData",
+        "descriptor": "(Lcom/facebook/litho/Component$RenderData;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "applyPreviousRenderData",
+          "parameterIndex": 0,
+          "parameterName": "previousRenderData",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 245,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "applyPreviousRenderData",
+            "descriptor": "(Lcom/facebook/litho/Component$RenderData;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "bindDynamicProp",
+        "descriptor": "(ILjava/lang/Object;Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "bindDynamicProp",
+          "parameterIndex": 2,
+          "parameterName": "content",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 247,
+          "startColumn": 87,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "bindDynamicProp",
+            "descriptor": "(ILjava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "bind",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "bind",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "bind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "bind",
+          "parameterIndex": 1,
+          "parameterName": "mountedContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 66,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "bind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "createContent",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "createContent",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 512,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "createContent",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "createContent",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 512,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "createContent",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "createInitialState",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "createInitialState",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 261,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "createInitialState",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "createPoolableContent",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "createPoolableContent",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 517,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "createPoolableContent",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "createPoolableContent",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 517,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "createPoolableContent",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "dispatchOnEnteredRange",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "dispatchOnEnteredRange",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 271,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "dispatchOnEnteredRange",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "dispatchOnEnteredRange",
+          "parameterIndex": 1,
+          "parameterName": "name",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 271,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "dispatchOnEnteredRange",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "dispatchOnExitedRange",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "dispatchOnExitedRange",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 275,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "dispatchOnExitedRange",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "dispatchOnExitedRange",
+          "parameterIndex": 1,
+          "parameterName": "name",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 275,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "dispatchOnExitedRange",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getExtraAccessibilityNodeAt",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;IILcom/facebook/litho/InterStagePropsContainer;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getExtraAccessibilityNodeAt",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 288,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getExtraAccessibilityNodeAt",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;IILcom/facebook/litho/InterStagePropsContainer;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getExtraAccessibilityNodesCount",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/InterStagePropsContainer;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getExtraAccessibilityNodesCount",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 302,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getExtraAccessibilityNodesCount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/InterStagePropsContainer;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getFirstNonSimpleNameDelegate",
+        "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/Component;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getFirstNonSimpleNameDelegate",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 168,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getFirstNonSimpleNameDelegate",
+            "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/Component;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getFirstNonSimpleNameDelegate",
+          "parameterIndex": 0,
+          "parameterName": "component",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 168,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getFirstNonSimpleNameDelegate",
+            "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/Component;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getInterStagePropsContainer",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/InterStagePropsContainer;)Lcom/facebook/litho/InterStagePropsContainer;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getInterStagePropsContainer",
+          "parameterIndex": 0,
+          "parameterName": "scopedContext",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 307,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getInterStagePropsContainer",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/InterStagePropsContainer;)Lcom/facebook/litho/InterStagePropsContainer;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getPoolableContentType",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getPoolableContentType",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 528,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getPoolableContentType",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getPrepareInterStagePropsContainer",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareInterStagePropsContainer;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getPrepareInterStagePropsContainer",
+          "parameterIndex": 0,
+          "parameterName": "scopedContext",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 313,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getPrepareInterStagePropsContainer",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareInterStagePropsContainer;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getSimpleName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getSimpleName",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getSimpleName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "getTreePropsForChildren",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "getTreePropsForChildren",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 319,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "getTreePropsForChildren",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "mount",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "mount",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 94,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "mount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "mount",
+          "parameterIndex": 1,
+          "parameterName": "convertContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 95,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "mount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onAttached",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onAttached",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 376,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onAttached",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onBind",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onBind",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 379,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onBind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onBind",
+          "parameterIndex": 1,
+          "parameterName": "mountedContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 380,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onBind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onBoundsDefined",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onBoundsDefined",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 394,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onBoundsDefined",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onBoundsDefined",
+          "parameterIndex": 1,
+          "parameterName": "layout",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 395,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onBoundsDefined",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onCreateLayoutWithSizeSpec",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/Component;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onCreateLayoutWithSizeSpec",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 209,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onCreateLayoutWithSizeSpec",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/Component;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onCreateLayoutWithSizeSpec",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 210,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onCreateLayoutWithSizeSpec",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/Component;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onCreateLayout",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/Component;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onCreateLayout",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 205,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onCreateLayout",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/Component;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onCreateMountContentPool",
+        "descriptor": "()Lcom/facebook/litho/MountContentPool;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onCreateMountContentPool",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 553,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onCreateMountContentPool",
+            "descriptor": "()Lcom/facebook/litho/MountContentPool;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onDetached",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onDetached",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 403,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onDetached",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onError",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Exception;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onError",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 414,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onError",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Exception;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onError",
+          "parameterIndex": 1,
+          "parameterName": "e",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 414,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onError",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Exception;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onMeasureBaseline",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;IILcom/facebook/litho/InterStagePropsContainer;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onMeasureBaseline",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 451,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onMeasureBaseline",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;IILcom/facebook/litho/InterStagePropsContainer;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onMeasure",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onMeasure",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 430,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onMeasure",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onMeasure",
+          "parameterIndex": 1,
+          "parameterName": "layout",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 431,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onMeasure",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onMeasure",
+          "parameterIndex": 4,
+          "parameterName": "size",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 434,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onMeasure",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/ComponentLayout;IILcom/facebook/litho/Size;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onMount",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onMount",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 466,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onMount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onMount",
+          "parameterIndex": 1,
+          "parameterName": "convertContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 467,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onMount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onPrepare",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onPrepare",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 214,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onPrepare",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onUnbind",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onUnbind",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 473,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onUnbind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onUnbind",
+          "parameterIndex": 1,
+          "parameterName": "mountedContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 474,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onUnbind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "onUnmount",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onUnmount",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 487,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onUnmount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "onUnmount",
+          "parameterIndex": 1,
+          "parameterName": "mountedContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 488,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "onUnmount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "prepare",
+        "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareResult;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "prepare",
+          "parameterIndex": 0,
+          "parameterName": "renderStateContext",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 189,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "prepare",
+            "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareResult;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "prepare",
+          "parameterIndex": 1,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 189,
+          "startColumn": 97,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "prepare",
+            "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/PrepareResult;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "recordEventTrigger",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/EventTriggersContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "recordEventTrigger",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 195,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "recordEventTrigger",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/EventTriggersContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "recordEventTrigger",
+          "parameterIndex": 1,
+          "parameterName": "container",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 195,
+          "startColumn": 77,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "recordEventTrigger",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/EventTriggersContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "recordRenderData",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/Component$RenderData;)Lcom/facebook/litho/Component$RenderData;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "recordRenderData",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 499,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "recordRenderData",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/Component$RenderData;)Lcom/facebook/litho/Component$RenderData;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "recordRenderData",
+          "parameterIndex": 1,
+          "parameterName": "toRecycle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 499,
+          "startColumn": 82,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "recordRenderData",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Lcom/facebook/litho/Component$RenderData;)Lcom/facebook/litho/Component$RenderData;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "render",
+        "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "render",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 178,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "render",
+            "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "render",
+          "parameterIndex": 0,
+          "parameterName": "renderStateContext",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 179,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "render",
+            "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "render",
+          "parameterIndex": 1,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 179,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "render",
+            "descriptor": "(Lcom/facebook/litho/RenderStateContext;Lcom/facebook/litho/ComponentContext;II)Lcom/facebook/litho/RenderResult;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "unbind",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "unbind",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 123,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "unbind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "unbind",
+          "parameterIndex": 1,
+          "parameterName": "mountedContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 124,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "unbind",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.SpecGeneratedComponent",
+        "kind": "method",
+        "name": "unmount",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "unmount",
+          "parameterIndex": 0,
+          "parameterName": "c",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 140,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "unmount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.SpecGeneratedComponent",
+          "functionName": "unmount",
+          "parameterIndex": 1,
+          "parameterName": "mountedContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 141,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.SpecGeneratedComponent",
+            "kind": "method",
+            "name": "unmount",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;Ljava/lang/Object;Lcom/facebook/litho/InterStagePropsContainer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/SpecGeneratedComponent.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

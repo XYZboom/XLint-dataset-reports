@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:52:51.399289931+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0190-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:51:20.818389193+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0190-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,13 +21,124 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.DefaultDiffNode", "functionName": "mChildren", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 32, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.DefaultDiffNode", "functionName": "getChildren", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.DefaultDiffNode", "functionName": "addChild", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 107, "startColumn": 33, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.DefaultDiffNode", "functionName": "mChildren", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 32, "anchor": {"language": "java", "owner": "com.facebook.litho.DefaultDiffNode", "kind": "field", "name": "mChildren", "descriptor": "Ljava/util/List;"}, "anchorRole": "field", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.DefaultDiffNode", "functionName": "addChild", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 107, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.litho.DefaultDiffNode", "kind": "method", "name": "addChild", "descriptor": "(Lcom/facebook/litho/DiffNode;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.DefaultDiffNode", "functionName": "getChildren", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.DefaultDiffNode", "kind": "method", "name": "getChildren", "descriptor": "()Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.DefaultDiffNode",
+        "kind": "field",
+        "name": "mChildren",
+        "descriptor": "Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.DefaultDiffNode",
+          "functionName": "mChildren",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.DefaultDiffNode",
+            "kind": "field",
+            "name": "mChildren",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.DefaultDiffNode",
+        "kind": "method",
+        "name": "addChild",
+        "descriptor": "(Lcom/facebook/litho/DiffNode;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.DefaultDiffNode",
+          "functionName": "addChild",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 107,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.DefaultDiffNode",
+            "kind": "method",
+            "name": "addChild",
+            "descriptor": "(Lcom/facebook/litho/DiffNode;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.DefaultDiffNode",
+        "kind": "method",
+        "name": "getChildren",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.DefaultDiffNode",
+          "functionName": "getChildren",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 102,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.DefaultDiffNode",
+            "kind": "method",
+            "name": "getChildren",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/DefaultDiffNode.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

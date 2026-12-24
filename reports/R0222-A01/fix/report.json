@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:59:40.069017961+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0222-A01/fix/checkout/examples/stub/src/main/kotlin"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:00:04.483679485+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0222-A01/fix/checkout/examples/stub/src/main/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,14 +21,87 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Caller": 4
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 2,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 2
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonFormat.parser()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 25, "startColumn": 13, "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "featureDatabaseBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 13, "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "featureDatabaseBuilder.build()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 13, "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FeatureDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 24, "startColumn": 42, "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FeatureDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 24, "startColumn": 42, "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"], "content": "FeatureDatabase"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "featureDatabaseBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "io.grpc.examples.routeguide.Database.features", "kind": "property", "name": "featureDatabaseBuilder"}, "anchorRole": "receiver", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"], "content": "featureDatabaseBuilder"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "featureDatabaseBuilder.build()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 13, "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"], "content": "featureDatabaseBuilder.build()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "JsonFormat.parser()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 25, "startColumn": 13, "anchor": {"language": "java", "owner": "com.google.protobuf.util.JsonFormat", "kind": "method", "name": "parser", "descriptor": "()Lcom/google/protobuf/util/JsonFormat$Parser;"}, "anchorRole": "receiver", "affectedFiles": ["/io/grpc/examples/routeguide/Database.kt"], "content": "JsonFormat.parser()"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.protobuf.util.JsonFormat",
+        "kind": "method",
+        "name": "parser",
+        "descriptor": "()Lcom/google/protobuf/util/JsonFormat$Parser;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "JsonFormat.parser()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 25,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.protobuf.util.JsonFormat",
+            "kind": "method",
+            "name": "parser",
+            "descriptor": "()Lcom/google/protobuf/util/JsonFormat$Parser;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/io/grpc/examples/routeguide/Database.kt"
+          ],
+          "content": "JsonFormat.parser()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "io.grpc.examples.routeguide.Database.features",
+        "kind": "property",
+        "name": "featureDatabaseBuilder"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "featureDatabaseBuilder",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 26,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "io.grpc.examples.routeguide.Database.features",
+            "kind": "property",
+            "name": "featureDatabaseBuilder"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/io/grpc/examples/routeguide/Database.kt"
+          ],
+          "content": "featureDatabaseBuilder"
+        }
+      ]
+    }
+  ]
 }

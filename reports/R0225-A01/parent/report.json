@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T18:32:26.371382947+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-51cycy6s/R0225-A01/parent/checkout/kotlin-reference-server/src/main/kotlin"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:03:17.043989951+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0225-A01/parent/checkout/kotlin-reference-server/src/main/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,49 +21,499 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 17,
+      "Uncertain Nullable Platform Caller": 18,
       "Unused Import": 7,
       "Non-Null Assertion On Nullable Type": 5
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 16,
+      "AnchorCount": 10,
+      "UnanchoredIssueCount": 15
     }
   },
   "Issues": {
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Memo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 19, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "Memo"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PaymentOperation.Builder(destinationAddress, asset, amount.toPlainString())", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 11, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "PaymentOperation.Builder(destinationAddress, asset, amount.toPlainString())"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Base64.getDecoder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 51, "anchor": {"language": "java", "owner": "java.util.Base64", "kind": "method", "name": "getDecoder", "descriptor": "()Ljava/util/Base64$Decoder;"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "Base64.getDecoder()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transactionBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 23, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction", "kind": "property", "name": "transactionBuilder"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transactionBuilder"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Network", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 37, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "Network"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resp", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 12, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction", "kind": "property", "name": "resp"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "resp"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resp", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 10, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction", "kind": "property", "name": "resp"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "resp"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(paymentSum - amountIn).stripTrailingZeros()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 83, "anchor": {"language": "java", "owner": "java.math.BigDecimal", "kind": "method", "name": "stripTrailingZeros", "descriptor": "()Ljava/math/BigDecimal;"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "(paymentSum - amountIn).stripTrailingZeros()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Memo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "Memo"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "server", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper", "kind": "property", "name": "server"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "server"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Asset", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 17, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "Asset"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transaction", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction", "kind": "property", "name": "transaction"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transaction"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "server.accounts()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "server.accounts()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PaymentOperation", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 11, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "PaymentOperation"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "server", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper", "kind": "property", "name": "server"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "server"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cfg.sep24.keyPair", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 47, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.data.Sep24", "kind": "property", "name": "keyPair"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "cfg.sep24.keyPair"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transactionBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 7, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction", "kind": "property", "name": "transactionBuilder"}, "anchorRole": "receiver", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transactionBuilder"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Memo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "Memo"}
+    ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 135, "startColumn": 7, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 137, "startColumn": 51, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 141, "startColumn": 20, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 141, "startColumn": 20, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 138, "startColumn": 16, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 138, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.data.Amount", "kind": "property", "name": "amount"}, "anchorRole": "base", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "it.amount.amount!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 141, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.data.Transaction", "kind": "property", "name": "amountIn"}, "anchorRole": "base", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transaction.amountIn!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 137, "startColumn": 51, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.data.Transaction", "kind": "property", "name": "amountIn"}, "anchorRole": "base", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transaction.amountIn!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 135, "startColumn": 7, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.data.Transaction", "kind": "property", "name": "stellarTransactions"}, "anchorRole": "base", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transaction.stellarTransactions!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 141, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.data.Amount", "kind": "property", "name": "amount"}, "anchorRole": "base", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "transaction.amountIn!!.amount!!"}
     ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.client.plugins.contentnegotiation.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.http.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.serialization.kotlinx.json.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.client.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.client.plugins.contentnegotiation.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.http.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.client.request.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.client.statement.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 7, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.ktor.client.call.*"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 4, "startColumn": 1, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]}
     ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "server", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transactionBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 7, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "server.accounts()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Network", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 37, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transactionBuilder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 23, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PaymentOperation", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 11, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Asset", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 17, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Memo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 19, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "server", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 16, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "PaymentOperation.Builder(destinationAddress, asset, amount.toPlainString())", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 11, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Base64.getDecoder()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 51, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "transaction", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 5, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resp", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 12, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "resp", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 10, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cfg.sep24.keyPair", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 47, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Memo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Memo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 21, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"]}
-    ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: Server", "propertyName": "server", "upperBound": "ERROR CLASS: Unresolved name: Server", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 30, "startColumn": 3, "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "propertyType": "member"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: Server", "propertyName": "server", "upperBound": "ERROR CLASS: Unresolved name: Server", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 30, "startColumn": 3, "anchor": {"language": "kotlin", "owner": "org.stellar.reference.sep24.Sep24Helper", "kind": "property", "name": "server"}, "anchorRole": "property", "affectedFiles": ["/org/stellar/reference/sep24/Sep24Helper.kt"], "content": "val server = Server(cfg.sep24.horizonUrl)", "propertyType": "member"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.math.BigDecimal",
+        "kind": "method",
+        "name": "stripTrailingZeros",
+        "descriptor": "()Ljava/math/BigDecimal;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "(paymentSum - amountIn).stripTrailingZeros()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 145,
+          "startColumn": 83,
+          "anchor": {
+            "language": "java",
+            "owner": "java.math.BigDecimal",
+            "kind": "method",
+            "name": "stripTrailingZeros",
+            "descriptor": "()Ljava/math/BigDecimal;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "(paymentSum - amountIn).stripTrailingZeros()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.Base64",
+        "kind": "method",
+        "name": "getDecoder",
+        "descriptor": "()Ljava/util/Base64$Decoder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Base64.getDecoder()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 91,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Base64",
+            "kind": "method",
+            "name": "getDecoder",
+            "descriptor": "()Ljava/util/Base64$Decoder;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "Base64.getDecoder()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.data.Amount",
+        "kind": "property",
+        "name": "amount"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 138,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.data.Amount",
+            "kind": "property",
+            "name": "amount"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "it.amount.amount!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 141,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.data.Amount",
+            "kind": "property",
+            "name": "amount"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transaction.amountIn!!.amount!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.data.Sep24",
+        "kind": "property",
+        "name": "keyPair"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cfg.sep24.keyPair",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 75,
+          "startColumn": 47,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.data.Sep24",
+            "kind": "property",
+            "name": "keyPair"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "cfg.sep24.keyPair"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.data.Transaction",
+        "kind": "property",
+        "name": "amountIn"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 137,
+          "startColumn": 51,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.data.Transaction",
+            "kind": "property",
+            "name": "amountIn"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transaction.amountIn!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 141,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.data.Transaction",
+            "kind": "property",
+            "name": "amountIn"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transaction.amountIn!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.data.Transaction",
+        "kind": "property",
+        "name": "stellarTransactions"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 7,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.data.Transaction",
+            "kind": "property",
+            "name": "stellarTransactions"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transaction.stellarTransactions!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+        "kind": "property",
+        "name": "resp"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "resp",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 103,
+          "startColumn": 10,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+            "kind": "property",
+            "name": "resp"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "resp"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "resp",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 12,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+            "kind": "property",
+            "name": "resp"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "resp"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+        "kind": "property",
+        "name": "transactionBuilder"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transactionBuilder",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 7,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+            "kind": "property",
+            "name": "transactionBuilder"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transactionBuilder"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transactionBuilder",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 97,
+          "startColumn": 23,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+            "kind": "property",
+            "name": "transactionBuilder"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transactionBuilder"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+        "kind": "property",
+        "name": "transaction"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "transaction",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 99,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper.sendStellarTransaction",
+            "kind": "property",
+            "name": "transaction"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "transaction"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.stellar.reference.sep24.Sep24Helper",
+        "kind": "property",
+        "name": "server"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "server",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 75,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper",
+            "kind": "property",
+            "name": "server"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "server"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "server",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 101,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper",
+            "kind": "property",
+            "name": "server"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "server"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: Server",
+          "propertyName": "server",
+          "upperBound": "ERROR CLASS: Unresolved name: Server",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 30,
+          "startColumn": 3,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.stellar.reference.sep24.Sep24Helper",
+            "kind": "property",
+            "name": "server"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/stellar/reference/sep24/Sep24Helper.kt"
+          ],
+          "content": "val server = Server(cfg.sep24.horizonUrl)",
+          "propertyType": "member"
+        }
+      ]
+    }
+  ]
 }

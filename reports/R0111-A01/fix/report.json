@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:36:30.191137588+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0111-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:25:52.415864867+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0111-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,18 +22,226 @@
     "IssueStatistics": {
       "Uncertain Nullable Platform Expression Usage": 3,
       "Nullable Passed To Platform Parameter": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/widget/AdapterView.class", "calledFunctionName": "onItemSelected", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/widget/AdapterView.class", "calledFunctionName": "onItemSelected", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/widget/AdapterView.class", "calledFunctionName": "onNothingSelected", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"]}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Any", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Any", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/SpinnerAdapter!", "expectType": "android/widget/SpinnerAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/SpinnerAdapter!", "expectType": "android/widget/SpinnerAdapter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 17, "anchor": {"language": "java", "owner": "android.widget.AbsSpinner", "kind": "method", "name": "getAdapter", "descriptor": "()Landroid/widget/SpinnerAdapter;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"], "content": "spinner.adapter"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Any", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 13, "anchor": {"language": "java", "owner": "android.widget.AdapterView", "kind": "method", "name": "getSelectedItem", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"], "content": "{\n            spinner.selectedItem\n        }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/Any", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 129, "startColumn": 49, "anchor": {"language": "java", "owner": "android.widget.AdapterView", "kind": "method", "name": "getItemAtPosition", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"], "content": "spinner.getItemAtPosition(position)"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/widget/AdapterView.class", "calledFunctionName": "onItemSelected", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 65, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onItemSelected", "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"], "content": "onItemSelected(parent, view, position, id)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/widget/AdapterView.class", "calledFunctionName": "onNothingSelected", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 60, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onNothingSelected", "descriptor": "(Landroid/widget/AdapterView;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"], "content": "onNothingSelected(parent)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/widget/AdapterView.class", "calledFunctionName": "onItemSelected", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 57, "anchor": {"language": "java", "owner": "android.widget.AdapterView.OnItemSelectedListener", "kind": "method", "name": "onItemSelected", "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"], "content": "onItemSelected(parent, view, position, id)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AbsSpinner",
+        "kind": "method",
+        "name": "getAdapter",
+        "descriptor": "()Landroid/widget/SpinnerAdapter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/SpinnerAdapter!",
+          "expectType": "android/widget/SpinnerAdapter",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AbsSpinner",
+            "kind": "method",
+            "name": "getAdapter",
+            "descriptor": "()Landroid/widget/SpinnerAdapter;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"
+          ],
+          "content": "spinner.adapter"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView.OnItemSelectedListener",
+        "kind": "method",
+        "name": "onItemSelected",
+        "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/widget/AdapterView.class",
+          "calledFunctionName": "onItemSelected",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 106,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onItemSelected",
+            "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"
+          ],
+          "content": "onItemSelected(parent, view, position, id)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/widget/AdapterView.class",
+          "calledFunctionName": "onItemSelected",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 106,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onItemSelected",
+            "descriptor": "(Landroid/widget/AdapterView;Landroid/view/View;IJ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"
+          ],
+          "content": "onItemSelected(parent, view, position, id)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView.OnItemSelectedListener",
+        "kind": "method",
+        "name": "onNothingSelected",
+        "descriptor": "(Landroid/widget/AdapterView;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/widget/AdapterView.class",
+          "calledFunctionName": "onNothingSelected",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 113,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView.OnItemSelectedListener",
+            "kind": "method",
+            "name": "onNothingSelected",
+            "descriptor": "(Landroid/widget/AdapterView;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"
+          ],
+          "content": "onNothingSelected(parent)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView",
+        "kind": "method",
+        "name": "getItemAtPosition",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Any",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 129,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView",
+            "kind": "method",
+            "name": "getItemAtPosition",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"
+          ],
+          "content": "spinner.getItemAtPosition(position)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.AdapterView",
+        "kind": "method",
+        "name": "getSelectedItem",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/Any",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.AdapterView",
+            "kind": "method",
+            "name": "getSelectedItem",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/utils/ui/SpinnerHelper.kt"
+          ],
+          "content": "{\n            spinner.selectedItem\n        }"
+        }
+      ]
+    }
+  ]
 }

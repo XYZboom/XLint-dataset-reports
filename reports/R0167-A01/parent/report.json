@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:41:32.238165821+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0167-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:47:56.897038581+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0167-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,37 +21,978 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 27
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 27,
+      "AnchorCount": 25,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "createDefaultConfiguredTextStyle", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 105, "startColumn": 17, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps", "functionName": "RoundedBackgroundProps", "parameterIndex": 0, "parameterName": "padding", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 302, "startColumn": 41, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetTextAlignment", "parameterIndex": 1, "parameterName": "textAlign", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 112, "startColumn": 85, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetTextDirection", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 133, "startColumn": 23, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setEllipsize", "parameterIndex": 0, "parameterName": "end", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 230, "startColumn": 49, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "textDirection", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 32, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetMaxNumberOfLines", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 166, "startColumn": 23, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetLineHeight", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 57, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetLineHeightMultiplier", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 161, "startColumn": 23, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetTextAlignment", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 112, "startColumn": 60, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetLineHeightMultiplier", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 174, "startColumn": 23, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setTextColorStateList", "parameterIndex": 0, "parameterName": "textColorStateList", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 247, "startColumn": 52, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "alignment", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 17, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "makeCopy", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 97, "startColumn": 10, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setLineHeightMultiplier", "parameterIndex": 0, "parameterName": "lineHeightMultiplier", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 202, "startColumn": 45, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "verticalGravity", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 19, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setAccessibilityLabel", "parameterIndex": 0, "parameterName": "accessibilityLabel", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 80, "startColumn": 44, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setTextDirection", "parameterIndex": 0, "parameterName": "textDirection", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 210, "startColumn": 61, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "addThemedTextStyleForContextToCache", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 292, "startColumn": 66, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "createDefaultConfiguredTextStyle", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 105, "startColumn": 74, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "roundedBackgroundProps", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 26, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setAlignment", "parameterIndex": 0, "parameterName": "textAlignment", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 206, "startColumn": 42, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setRoundedBackgroundColor", "parameterIndex": 0, "parameterName": "roundedBackgroundProps", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 64, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setTypeface", "parameterIndex": 0, "parameterName": "typeface", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 186, "startColumn": 36, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setCustomEllipsisText", "parameterIndex": 0, "parameterName": "customEllipsisText", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 252, "startColumn": 50, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setVerticalGravity", "parameterIndex": 0, "parameterName": "verticalGravity", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 214, "startColumn": 50, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps", "functionName": "padding", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 298, "startColumn": 17, "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "textDirection", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 32, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "field", "name": "textDirection", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetMaxNumberOfLines", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 166, "startColumn": 23, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetMaxNumberOfLines", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps", "functionName": "RoundedBackgroundProps", "parameterIndex": 0, "parameterName": "padding", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 302, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps", "kind": "constructor", "name": "RoundedBackgroundProps", "descriptor": "(Ljava/lang/Object;FI)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetLineHeight", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 154, "startColumn": 57, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetLineHeight", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetTextDirection", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 133, "startColumn": 23, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetTextDirection", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/String;Z)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetLineHeightMultiplier", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 174, "startColumn": 23, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetLineHeightMultiplier", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;FZ)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "createDefaultConfiguredTextStyle", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 105, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "createDefaultConfiguredTextStyle", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/rendercore/text/TextStyle;"}, "anchorRole": "return", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setEllipsize", "parameterIndex": 0, "parameterName": "end", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 230, "startColumn": 49, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setEllipsize", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "addThemedTextStyleForContextToCache", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 292, "startColumn": 66, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "addThemedTextStyleForContextToCache", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setTypeface", "parameterIndex": 0, "parameterName": "typeface", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 186, "startColumn": 36, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setTypeface", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setTextColorStateList", "parameterIndex": 0, "parameterName": "textColorStateList", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 247, "startColumn": 52, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setTextColorStateList", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setAlignment", "parameterIndex": 0, "parameterName": "textAlignment", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 206, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setAlignment", "descriptor": "(Lcom/facebook/rendercore/text/TextAlignment;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "makeCopy", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 97, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "makeCopy", "descriptor": "()Lcom/facebook/rendercore/text/TextStyle;"}, "anchorRole": "return", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetTextAlignment", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 112, "startColumn": 60, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetTextAlignment", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/Integer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setTextDirection", "parameterIndex": 0, "parameterName": "textDirection", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 210, "startColumn": 61, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setTextDirection", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "roundedBackgroundProps", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 26, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "field", "name": "roundedBackgroundProps", "descriptor": "Lcom/facebook/rendercore/text/TextStyle$RoundedBackgroundProps;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "createDefaultConfiguredTextStyle", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 105, "startColumn": 74, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "createDefaultConfiguredTextStyle", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/rendercore/text/TextStyle;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setAccessibilityLabel", "parameterIndex": 0, "parameterName": "accessibilityLabel", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 80, "startColumn": 44, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setAccessibilityLabel", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "alignment", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 59, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "field", "name": "alignment", "descriptor": "Lcom/facebook/rendercore/text/TextAlignment;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setLineHeightMultiplier", "parameterIndex": 0, "parameterName": "lineHeightMultiplier", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 202, "startColumn": 45, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setLineHeightMultiplier", "descriptor": "(Ljava/lang/Float;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetLineHeightMultiplier", "parameterIndex": 0, "parameterName": "textStyle", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 161, "startColumn": 23, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetLineHeightMultiplier", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setCustomEllipsisText", "parameterIndex": 0, "parameterName": "customEllipsisText", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 252, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setCustomEllipsisText", "descriptor": "(Ljava/lang/CharSequence;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setVerticalGravity", "parameterIndex": 0, "parameterName": "verticalGravity", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 214, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setVerticalGravity", "descriptor": "(Lcom/facebook/rendercore/text/VerticalGravity;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "setRoundedBackgroundColor", "parameterIndex": 0, "parameterName": "roundedBackgroundProps", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 284, "startColumn": 64, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "setRoundedBackgroundColor", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle$RoundedBackgroundProps;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "maybeSetTextAlignment", "parameterIndex": 1, "parameterName": "textAlign", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 112, "startColumn": 85, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "method", "name": "maybeSetTextAlignment", "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/Integer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps", "functionName": "padding", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 298, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps", "kind": "field", "name": "padding", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.text.TextStyle", "functionName": "verticalGravity", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 19, "anchor": {"language": "java", "owner": "com.facebook.rendercore.text.TextStyle", "kind": "field", "name": "verticalGravity", "descriptor": "Lcom/facebook/rendercore/text/VerticalGravity;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps",
+        "kind": "constructor",
+        "name": "RoundedBackgroundProps",
+        "descriptor": "(Ljava/lang/Object;FI)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps",
+          "functionName": "RoundedBackgroundProps",
+          "parameterIndex": 0,
+          "parameterName": "padding",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 302,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps",
+            "kind": "constructor",
+            "name": "RoundedBackgroundProps",
+            "descriptor": "(Ljava/lang/Object;FI)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps",
+        "kind": "field",
+        "name": "padding",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps",
+          "functionName": "padding",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 298,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle.RoundedBackgroundProps",
+            "kind": "field",
+            "name": "padding",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "field",
+        "name": "alignment",
+        "descriptor": "Lcom/facebook/rendercore/text/TextAlignment;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "alignment",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 59,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "field",
+            "name": "alignment",
+            "descriptor": "Lcom/facebook/rendercore/text/TextAlignment;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "field",
+        "name": "roundedBackgroundProps",
+        "descriptor": "Lcom/facebook/rendercore/text/TextStyle$RoundedBackgroundProps;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "roundedBackgroundProps",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 77,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "field",
+            "name": "roundedBackgroundProps",
+            "descriptor": "Lcom/facebook/rendercore/text/TextStyle$RoundedBackgroundProps;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "field",
+        "name": "textDirection",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "textDirection",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 63,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "field",
+            "name": "textDirection",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "field",
+        "name": "verticalGravity",
+        "descriptor": "Lcom/facebook/rendercore/text/VerticalGravity;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "verticalGravity",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "field",
+            "name": "verticalGravity",
+            "descriptor": "Lcom/facebook/rendercore/text/VerticalGravity;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "addThemedTextStyleForContextToCache",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "addThemedTextStyleForContextToCache",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 292,
+          "startColumn": 66,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "addThemedTextStyleForContextToCache",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "createDefaultConfiguredTextStyle",
+        "descriptor": "(Ljava/lang/Object;)Lcom/facebook/rendercore/text/TextStyle;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "createDefaultConfiguredTextStyle",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 105,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "createDefaultConfiguredTextStyle",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/rendercore/text/TextStyle;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "createDefaultConfiguredTextStyle",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 105,
+          "startColumn": 74,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "createDefaultConfiguredTextStyle",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/rendercore/text/TextStyle;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "makeCopy",
+        "descriptor": "()Lcom/facebook/rendercore/text/TextStyle;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "makeCopy",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 97,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "makeCopy",
+            "descriptor": "()Lcom/facebook/rendercore/text/TextStyle;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "maybeSetLineHeightMultiplier",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;F)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetLineHeightMultiplier",
+          "parameterIndex": 0,
+          "parameterName": "textStyle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 161,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetLineHeightMultiplier",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "maybeSetLineHeightMultiplier",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;FZ)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetLineHeightMultiplier",
+          "parameterIndex": 0,
+          "parameterName": "textStyle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 174,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetLineHeightMultiplier",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;FZ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "maybeSetLineHeight",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;F)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetLineHeight",
+          "parameterIndex": 0,
+          "parameterName": "textStyle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 154,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetLineHeight",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "maybeSetMaxNumberOfLines",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetMaxNumberOfLines",
+          "parameterIndex": 0,
+          "parameterName": "textStyle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 166,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetMaxNumberOfLines",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "maybeSetTextAlignment",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/Integer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetTextAlignment",
+          "parameterIndex": 0,
+          "parameterName": "textStyle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 112,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetTextAlignment",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/Integer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetTextAlignment",
+          "parameterIndex": 1,
+          "parameterName": "textAlign",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 112,
+          "startColumn": 85,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetTextAlignment",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/Integer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "maybeSetTextDirection",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/String;Z)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "maybeSetTextDirection",
+          "parameterIndex": 0,
+          "parameterName": "textStyle",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 133,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "maybeSetTextDirection",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle;Ljava/lang/String;Z)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setAccessibilityLabel",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setAccessibilityLabel",
+          "parameterIndex": 0,
+          "parameterName": "accessibilityLabel",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 80,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setAccessibilityLabel",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setAlignment",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextAlignment;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setAlignment",
+          "parameterIndex": 0,
+          "parameterName": "textAlignment",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 206,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setAlignment",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextAlignment;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setCustomEllipsisText",
+        "descriptor": "(Ljava/lang/CharSequence;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setCustomEllipsisText",
+          "parameterIndex": 0,
+          "parameterName": "customEllipsisText",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 252,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setCustomEllipsisText",
+            "descriptor": "(Ljava/lang/CharSequence;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setEllipsize",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setEllipsize",
+          "parameterIndex": 0,
+          "parameterName": "end",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 230,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setEllipsize",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setLineHeightMultiplier",
+        "descriptor": "(Ljava/lang/Float;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setLineHeightMultiplier",
+          "parameterIndex": 0,
+          "parameterName": "lineHeightMultiplier",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 202,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setLineHeightMultiplier",
+            "descriptor": "(Ljava/lang/Float;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setRoundedBackgroundColor",
+        "descriptor": "(Lcom/facebook/rendercore/text/TextStyle$RoundedBackgroundProps;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setRoundedBackgroundColor",
+          "parameterIndex": 0,
+          "parameterName": "roundedBackgroundProps",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 284,
+          "startColumn": 64,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setRoundedBackgroundColor",
+            "descriptor": "(Lcom/facebook/rendercore/text/TextStyle$RoundedBackgroundProps;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setTextColorStateList",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setTextColorStateList",
+          "parameterIndex": 0,
+          "parameterName": "textColorStateList",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 247,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setTextColorStateList",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setTextDirection",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setTextDirection",
+          "parameterIndex": 0,
+          "parameterName": "textDirection",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 210,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setTextDirection",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setTypeface",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setTypeface",
+          "parameterIndex": 0,
+          "parameterName": "typeface",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 186,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setTypeface",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.text.TextStyle",
+        "kind": "method",
+        "name": "setVerticalGravity",
+        "descriptor": "(Lcom/facebook/rendercore/text/VerticalGravity;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.text.TextStyle",
+          "functionName": "setVerticalGravity",
+          "parameterIndex": 0,
+          "parameterName": "verticalGravity",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 214,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.text.TextStyle",
+            "kind": "method",
+            "name": "setVerticalGravity",
+            "descriptor": "(Lcom/facebook/rendercore/text/VerticalGravity;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore-text/src/main/java/com/facebook/rendercore/text/TextStyle.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

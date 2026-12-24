@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T18:31:57.033040075+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vv1ml13e/R0129-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:41:36.978950587+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0129-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,18 +23,130 @@
       "Uncertain Nullable Platform Expression Usage": 2,
       "Implicit Single Expression Function": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.oxycblt.auxio.settings.Settings.Impl.getString(stringRes)", "layer": "MEMBER", "valueParamList": ["stringRes"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "@EnhancedNullability android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 59, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getApplicationContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "return", "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"], "content": "context.applicationContext"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences!", "expectType": "android/content/SharedPreferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 13, "anchor": {"language": "java", "owner": "androidx.preference.PreferenceManager", "kind": "method", "name": "getDefaultSharedPreferences", "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"}, "anchorRole": "return", "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"], "content": "PreferenceManager.getDefaultSharedPreferences(context.applicationContext)"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.oxycblt.auxio.settings.Settings.Impl", "functionName": "onSharedPreferenceChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 96, "startColumn": 13, "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.oxycblt.auxio.settings.Settings.Impl", "functionName": "onSharedPreferenceChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 96, "startColumn": 13, "anchor": {"language": "java", "owner": "android.content.SharedPreferences.OnSharedPreferenceChangeListener", "kind": "method", "name": "onSharedPreferenceChanged", "descriptor": "(Landroid/content/SharedPreferences;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "@EnhancedNullability android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 59, "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences!", "expectType": "android/content/SharedPreferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 13, "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"]}
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.oxycblt.auxio.settings.Settings.Impl.getString(stringRes)", "layer": "MEMBER", "valueParamList": ["stringRes"], "startLine": 69, "startColumn": 9, "affectedFiles": ["/org/oxycblt/auxio/settings/Settings.kt"], "content": "/** @see [Context.getString] */\n        protected fun getString(@StringRes stringRes: Int) = context.getString(stringRes)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getApplicationContext",
+        "descriptor": "()Landroid/content/Context;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/Context!",
+          "expectType": "@EnhancedNullability android/content/Context",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/oxycblt/auxio/settings/Settings.kt"
+          ],
+          "content": "context.applicationContext"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.SharedPreferences.OnSharedPreferenceChangeListener",
+        "kind": "method",
+        "name": "onSharedPreferenceChanged",
+        "descriptor": "(Landroid/content/SharedPreferences;Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.oxycblt.auxio.settings.Settings.Impl",
+          "functionName": "onSharedPreferenceChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 96,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.SharedPreferences.OnSharedPreferenceChangeListener",
+            "kind": "method",
+            "name": "onSharedPreferenceChanged",
+            "descriptor": "(Landroid/content/SharedPreferences;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/oxycblt/auxio/settings/Settings.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.preference.PreferenceManager",
+        "kind": "method",
+        "name": "getDefaultSharedPreferences",
+        "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/SharedPreferences!",
+          "expectType": "android/content/SharedPreferences",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.preference.PreferenceManager",
+            "kind": "method",
+            "name": "getDefaultSharedPreferences",
+            "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/oxycblt/auxio/settings/Settings.kt"
+          ],
+          "content": "PreferenceManager.getDefaultSharedPreferences(context.applicationContext)"
+        }
+      ]
+    }
+  ]
 }

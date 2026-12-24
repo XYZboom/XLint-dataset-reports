@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:50:07.523651683+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-c6p58bx4/R0125-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:34:53.205754910+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,170 +20,2013 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 2,
       "Complex Kotlin Function": 2,
-      "Uncertain Nullable Platform Caller": 114,
+      "Uncertain Nullable Platform Type In Property": 2,
       "Uncertain Nullable Platform Expression Usage": 13,
+      "Uncertain Nullable Platform Caller": 114,
       "Unused Import": 2,
       "Use When Instead Of Cascade If": 3,
       "Nullable Passed To Platform Parameter": 5
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 70,
+      "AnchorCount": 23,
+      "UnanchoredIssueCount": 71
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_refresh", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 81, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicPumpPlugin.getPlugin()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pumpstatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 18, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 284, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin().commandQueue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "T.mins(1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 172, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 225, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 279, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_rl_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pumpstate_battery", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 312, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_rl_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 178, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.lastBolusTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.lastBolusTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 55, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_reservoir", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastbolus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 300, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 34, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 257, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 39, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.plurals", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 268, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pumpstate_battery", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 322, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin().commandQueue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 22, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.pumpDeviceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 99, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 255, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_basabasalrate", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_queue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 228, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_refresh", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 256, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 108, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 179, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 258, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.plurals", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 312, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 289, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 72, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.lastBolusTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 39, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 285, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 278, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_refresh", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_history", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_stats", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_queue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.pumpDeviceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 55, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 322, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 177, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_tempbasal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 307, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_rl_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 108, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 221, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_queue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 289, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 268, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "T.mins(1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 260, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "plugin", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastbolus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 34, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MainApp.bus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 131, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MainApp.bus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 93, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 99, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 23, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "info/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus!", "expectType": "info/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 168, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 36, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.MedtronicCommandType", "kind": "method", "name": "getCommandDescription", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "cmd.getCommandDescription()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 23, "anchor": {"language": "java", "owner": "io.reactivex.Observable", "kind": "method", "name": "subscribe", "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "RxBus\n                .toObservable(EventMedtronicDeviceStatusChange::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({\n                    if (L.isEnabled(L.PUMP))\n                        log.info(\"onStatusEvent(EventMedtronicDeviceStatusChange): {}\", it)\n                    setDeviceStatus()\n                }, { FabricPrivacy.logException(it) })"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "info/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus!", "expectType": "info/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 168, "startColumn": 47, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MedtronicUtil.getPumpStatus()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 23, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.utils.DateUtil", "kind": "method", "name": "hourAgo", "descriptor": "(J)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ago = DateUtil.hourAgo(pumpStatus.lastBolusTime.time)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 23, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.utils.DateUtil", "kind": "method", "name": "minAgo", "descriptor": "(J)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ago = DateUtil.minAgo(pumpStatus.lastBolusTime.time)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 36, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.MainApp", "kind": "method", "name": "gs", "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MainApp.gs(R.string.medtronic_cmd_desc_get_history_request, MedtronicUtil.pageNumber)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 23, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.MainApp", "kind": "method", "name": "gs", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ago = MainApp.gs(R.string.combo_pump_connected_now)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 23, "anchor": {"language": "java", "owner": "io.reactivex.Observable", "kind": "method", "name": "subscribe", "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "RxBus\n                .toObservable(EventMedtronicPumpValuesChanged::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({ updateGUI() }, { FabricPrivacy.logException(it) })"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 99, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.PumpDeviceState", "kind": "method", "name": "getResourceId", "descriptor": "()Ljava/lang/Integer;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.pumpDeviceState.resourceId"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int!", "expectType": "kotlin/Int", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 67, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.PumpDeviceState", "kind": "method", "name": "getResourceId", "descriptor": "()Ljava/lang/Integer;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.pumpDeviceState.resourceId"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 93, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.MainApp", "kind": "method", "name": "gs", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MainApp.gs(resourceId)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 23, "anchor": {"language": "java", "owner": "io.reactivex.Observable", "kind": "method", "name": "subscribe", "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "RxBus\n                .toObservable(EventRefreshButtonState::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({ medtronic_refresh.isEnabled = it.newState }, { FabricPrivacy.logException(it) })"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 23, "anchor": {"language": "java", "owner": "io.reactivex.Observable", "kind": "method", "name": "subscribe", "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "RxBus\n                .toObservable(EventMedtronicPumpConfigurationChanged::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({\n                    if (L.isEnabled(L.PUMP))\n                        log.debug(\"EventMedtronicPumpConfigurationChanged triggered\")\n                    MedtronicUtil.getPumpStatus().verifyConfiguration()\n                    updateGUI()\n                }, { FabricPrivacy.logException(it) })"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pumpstatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pumpstatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicPumpPlugin.getPlugin()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 17, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicPumpPlugin", "kind": "method", "name": "getPlugin", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/MedtronicPumpPlugin;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MedtronicPumpPlugin.getPlugin()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 18, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MedtronicUtil.getPumpStatus()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 172, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_refresh", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 81, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_refresh"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin().commandQueue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 17, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin", "kind": "method", "name": "getCommandQueue", "descriptor": "()Linfo/nightscout/androidaps/queue/CommandQueue;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ConfigBuilderPlugin.getPlugin().commandQueue"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "T.mins(1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 46, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.utils.T", "kind": "method", "name": "mins", "descriptor": "(J)Linfo/nightscout/androidaps/utils/T;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "T.mins(1)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 279, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 47, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 225, "startColumn": 13, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.queue.CommandQueue", "kind": "method", "name": "spannedStatus", "descriptor": "()Landroid/text/Spanned;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_rl_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_rl_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 59, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 178, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus", "kind": "field", "name": "rileyLinkServiceState", "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.rileyLinkServiceState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pumpstate_battery", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 312, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pumpstate_battery"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.lastBolusTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 40, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus", "kind": "field", "name": "lastBolusTime", "descriptor": "Ljava/util/Date;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.lastBolusTime"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_errors"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.lastBolusTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 55, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus", "kind": "field", "name": "lastBolusTime", "descriptor": "Ljava/util/Date;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.lastBolusTime"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 284, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastbolus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 300, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastbolus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.pumpDeviceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 67, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus", "kind": "field", "name": "pumpDeviceState", "descriptor": "Linfo/nightscout/androidaps/plugins/pump/medtronic/defs/PumpDeviceState;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.pumpDeviceState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_reservoir", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_reservoir"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 60, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.color"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 17, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin", "kind": "method", "name": "getPlugin", "descriptor": "()Linfo/nightscout/androidaps/plugins/configBuilder/ConfigBuilderPlugin;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ConfigBuilderPlugin.getPlugin()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 177, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus", "kind": "field", "name": "rileyLinkServiceState", "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.rileyLinkServiceState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 211, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 322, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_errors"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 108, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 55, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_tempbasal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 307, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_tempbasal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 214, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 26, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus", "kind": "field", "name": "rileyLinkServiceState", "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.rileyLinkServiceState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_rl_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 174, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_rl_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 40, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_queue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_queue"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_rl_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 182, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_rl_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 64, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 221, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 17, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MedtronicUtil.getPumpStatus()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 268, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "T.mins(1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 50, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.utils.T", "kind": "method", "name": "mins", "descriptor": "(J)Linfo/nightscout/androidaps/utils/T;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "T.mins(1)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "plugin", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 59, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicPumpPlugin", "kind": "method", "name": "getPlugin", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/MedtronicPumpPlugin;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "plugin"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 289, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 260, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastbolus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastbolus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 24, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 34, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 67, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MainApp.bus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 9, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.MainApp", "kind": "method", "name": "bus", "descriptor": "()Lcom/squareup/otto/Bus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MainApp.bus()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 131, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MedtronicUtil.getPumpStatus()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 208, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MainApp.bus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 9, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.MainApp", "kind": "method", "name": "bus", "descriptor": "()Lcom/squareup/otto/Bus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MainApp.bus()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_refresh", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_refresh"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.rileyLinkServiceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 179, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus", "kind": "field", "name": "rileyLinkServiceState", "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.rileyLinkServiceState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 256, "startColumn": 42, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 108, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 285, "startColumn": 25, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 258, "startColumn": 17, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.plurals", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.plurals"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 289, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.pumpDeviceState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 99, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus", "kind": "field", "name": "pumpDeviceState", "descriptor": "Linfo/nightscout/androidaps/plugins/pump/medtronic/defs/PumpDeviceState;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.pumpDeviceState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 60, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin().commandQueue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 22, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin", "kind": "method", "name": "getCommandQueue", "descriptor": "()Linfo/nightscout/androidaps/queue/CommandQueue;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ConfigBuilderPlugin.getPlugin().commandQueue"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 312, "startColumn": 65, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 67, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus.lastBolusTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 39, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus", "kind": "field", "name": "lastBolusTime", "descriptor": "Ljava/util/Date;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus.lastBolusTime"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 50, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 319, "startColumn": 72, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_refresh", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_refresh"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_history", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_history"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 278, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_stats", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_stats"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_queue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_queue"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 34, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MedtronicUtil.getPumpStatus()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 17, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "MedtronicUtil.getPumpStatus()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 39, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 65, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 257, "startColumn": 53, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ConfigBuilderPlugin.getPlugin()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 22, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin", "kind": "method", "name": "getPlugin", "descriptor": "()Linfo/nightscout/androidaps/plugins/configBuilder/ConfigBuilderPlugin;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "ConfigBuilderPlugin.getPlugin()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.plurals", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.plurals"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 268, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pumpstate_battery", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pumpstate_battery"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 322, "startColumn": 33, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_pump_status", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_pump_status"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_lastconnection", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 264, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_lastconnection"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "pumpStatus", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 255, "startColumn": 13, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "getPumpStatus", "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "pumpStatus"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_queue", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 228, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_queue"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "medtronic_basabasalrate", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "medtronic_basabasalrate"}
+    ],
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 13, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment.updateGUI()", "layer": "MEMBER", "valueParamList": [], "startLine": 245, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 14, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment.setDeviceStatus()", "layer": "MEMBER", "valueParamList": [], "startLine": 166, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-28/android.jar!/android/content/Intent.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 38, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-c6p58bx4/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java", "calledFunctionName": "displayNotConfiguredDialog", "calledFunctionStartLine": 532, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-c6p58bx4/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java", "calledFunctionName": "displayNotConfiguredDialog", "calledFunctionStartLine": 532, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 77, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-28/android.jar!/android/content/Intent.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 38, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-c6p58bx4/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java", "calledFunctionName": "displayNotConfiguredDialog", "calledFunctionStartLine": 532, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 258, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 263, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 291, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java", "calledFunctionName": "displayNotConfiguredDialog", "calledFunctionStartLine": 532, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 83, "startColumn": 58, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "displayNotConfiguredDialog", "descriptor": "(Landroid/content/Context;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "displayNotConfiguredDialog(context)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java", "calledFunctionName": "displayNotConfiguredDialog", "calledFunctionStartLine": 532, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 58, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "displayNotConfiguredDialog", "descriptor": "(Landroid/content/Context;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "displayNotConfiguredDialog(context)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/3f4085213569e7d8c96c7b208461f4aeb85d4ea1bd4a5b420fcfc694eb9a7c2a/android.jar!/android/content/Intent.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 38, "anchor": {"language": "java", "owner": "android.content.Intent", "kind": "constructor", "name": "Intent", "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "Intent(context, MedtronicHistoryActivity::class.java)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java", "calledFunctionName": "displayNotConfiguredDialog", "calledFunctionStartLine": 532, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 77, "startColumn": 58, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil", "kind": "method", "name": "displayNotConfiguredDialog", "descriptor": "(Landroid/content/Context;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "displayNotConfiguredDialog(context)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/3f4085213569e7d8c96c7b208461f4aeb85d4ea1bd4a5b420fcfc694eb9a7c2a/android.jar!/android/content/Intent.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 38, "anchor": {"language": "java", "owner": "android.content.Intent", "kind": "constructor", "name": "Intent", "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"}, "anchorRole": "parameter", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "Intent(context, RileyLinkStatusActivity::class.java)"}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/slf4j/Logger", "propertyName": "log", "upperBound": "org/slf4j/Logger?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 46, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Int", "propertyName": "cmdResourceId", "upperBound": "kotlin/Int?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 209, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Int", "propertyName": "cmdResourceId", "upperBound": "kotlin/Int?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 209, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.MedtronicCommandType", "kind": "method", "name": "getResourceId", "descriptor": "()Ljava/lang/Integer;"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "val cmdResourceId = cmd.resourceId", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/slf4j/Logger", "propertyName": "log", "upperBound": "org/slf4j/Logger?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 46, "startColumn": 5, "anchor": {"language": "java", "owner": "org.slf4j.LoggerFactory", "kind": "method", "name": "getLogger", "descriptor": "(Ljava/lang/String;)Lorg/slf4j/Logger;"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "private val log = LoggerFactory.getLogger(L.PUMP)", "propertyType": "member"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.Handler"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 6, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
     ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 13, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment.updateGUI()", "layer": "MEMBER", "valueParamList": [], "startLine": 245, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 14, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment.setDeviceStatus()", "layer": "MEMBER", "valueParamList": [], "startLine": 166, "startColumn": 5, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"]}
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 263, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "if (min < 60) {\n                    medtronic_lastconnection.text = MainApp.gs(R.string.minago, min)\n                } else if (min < 1440) {\n                    val h = (min / 60).toInt()\n                    medtronic_lastconnection.text = (MainApp.gq(R.plurals.objective_hours, h, h) + \" \"\n                            + MainApp.gs(R.string.ago))\n                } else {\n                    val h = (min / 60).toInt()\n                    val d = h / 24\n                    // h = h - (d * 24);\n                    medtronic_lastconnection.text = (MainApp.gq(R.plurals.objective_days, d, d) + \" \"\n                            + MainApp.gs(R.string.ago))\n                }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 291, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "if (agoMsc < 60 * 1000) {\n                ago = MainApp.gs(R.string.combo_pump_connected_now)\n            } else if (bolusMinAgo < 60) {\n                ago = DateUtil.minAgo(pumpStatus.lastBolusTime.time)\n            } else {\n                ago = DateUtil.hourAgo(pumpStatus.lastBolusTime.time)\n            }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 258, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"], "content": "if (pumpStatus.lastConnection + 60 * 1000 > System.currentTimeMillis()) {\n                medtronic_lastconnection.setText(R.string.combo_pump_connected_now)\n                medtronic_lastconnection.setTextColor(Color.WHITE)\n            } else if (pumpStatus.lastConnection + 30 * 60 * 1000 < System.currentTimeMillis()) {\n\n                if (min < 60) {\n                    medtronic_lastconnection.text = MainApp.gs(R.string.minago, min)\n                } else if (min < 1440) {\n                    val h = (min / 60).toInt()\n                    medtronic_lastconnection.text = (MainApp.gq(R.plurals.objective_hours, h, h) + \" \"\n                            + MainApp.gs(R.string.ago))\n                } else {\n                    val h = (min / 60).toInt()\n                    val d = h / 24\n                    // h = h - (d * 24);\n                    medtronic_lastconnection.text = (MainApp.gq(R.plurals.objective_days, d, d) + \" \"\n                            + MainApp.gs(R.string.ago))\n                }\n                medtronic_lastconnection.setTextColor(Color.RED)\n            } else {\n                medtronic_lastconnection.text = minAgo\n                medtronic_lastconnection.setTextColor(Color.WHITE)\n            }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Intent",
+        "kind": "constructor",
+        "name": "Intent",
+        "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/3f4085213569e7d8c96c7b208461f4aeb85d4ea1bd4a5b420fcfc694eb9a7c2a/android.jar!/android/content/Intent.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 75,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Intent",
+            "kind": "constructor",
+            "name": "Intent",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "Intent(context, MedtronicHistoryActivity::class.java)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/3f4085213569e7d8c96c7b208461f4aeb85d4ea1bd4a5b420fcfc694eb9a7c2a/android.jar!/android/content/Intent.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 97,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Intent",
+            "kind": "constructor",
+            "name": "Intent",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "Intent(context, RileyLinkStatusActivity::class.java)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.MainApp",
+        "kind": "method",
+        "name": "bus",
+        "descriptor": "()Lcom/squareup/otto/Bus;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MainApp.bus()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 107,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.MainApp",
+            "kind": "method",
+            "name": "bus",
+            "descriptor": "()Lcom/squareup/otto/Bus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MainApp.bus()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MainApp.bus()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 142,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.MainApp",
+            "kind": "method",
+            "name": "bus",
+            "descriptor": "()Lcom/squareup/otto/Bus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MainApp.bus()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.MainApp",
+        "kind": "method",
+        "name": "gs",
+        "descriptor": "(I)Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 176,
+          "startColumn": 93,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.MainApp",
+            "kind": "method",
+            "name": "gs",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MainApp.gs(resourceId)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 292,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.MainApp",
+            "kind": "method",
+            "name": "gs",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ago = MainApp.gs(R.string.combo_pump_connected_now)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.MainApp",
+        "kind": "method",
+        "name": "gs",
+        "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 214,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.MainApp",
+            "kind": "method",
+            "name": "gs",
+            "descriptor": "(I[Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MainApp.gs(R.string.medtronic_cmd_desc_get_history_request, MedtronicUtil.pageNumber)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin",
+        "kind": "method",
+        "name": "getCommandQueue",
+        "descriptor": "()Linfo/nightscout/androidaps/queue/CommandQueue;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ConfigBuilderPlugin.getPlugin().commandQueue",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin",
+            "kind": "method",
+            "name": "getCommandQueue",
+            "descriptor": "()Linfo/nightscout/androidaps/queue/CommandQueue;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ConfigBuilderPlugin.getPlugin().commandQueue"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ConfigBuilderPlugin.getPlugin().commandQueue",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 224,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin",
+            "kind": "method",
+            "name": "getCommandQueue",
+            "descriptor": "()Linfo/nightscout/androidaps/queue/CommandQueue;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ConfigBuilderPlugin.getPlugin().commandQueue"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin",
+        "kind": "method",
+        "name": "getPlugin",
+        "descriptor": "()Linfo/nightscout/androidaps/plugins/configBuilder/ConfigBuilderPlugin;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ConfigBuilderPlugin.getPlugin()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin",
+            "kind": "method",
+            "name": "getPlugin",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/configBuilder/ConfigBuilderPlugin;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ConfigBuilderPlugin.getPlugin()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ConfigBuilderPlugin.getPlugin()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 224,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.configBuilder.ConfigBuilderPlugin",
+            "kind": "method",
+            "name": "getPlugin",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/configBuilder/ConfigBuilderPlugin;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ConfigBuilderPlugin.getPlugin()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus",
+        "kind": "field",
+        "name": "lastBolusTime",
+        "descriptor": "Ljava/util/Date;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.lastBolusTime",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 287,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus",
+            "kind": "field",
+            "name": "lastBolusTime",
+            "descriptor": "Ljava/util/Date;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.lastBolusTime"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.lastBolusTime",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 294,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus",
+            "kind": "field",
+            "name": "lastBolusTime",
+            "descriptor": "Ljava/util/Date;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.lastBolusTime"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.lastBolusTime",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 296,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.common.data.PumpStatus",
+            "kind": "field",
+            "name": "lastBolusTime",
+            "descriptor": "Ljava/util/Date;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.lastBolusTime"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicPumpPlugin",
+        "kind": "method",
+        "name": "getPlugin",
+        "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/MedtronicPumpPlugin;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MedtronicPumpPlugin.getPlugin()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 86,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicPumpPlugin",
+            "kind": "method",
+            "name": "getPlugin",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/MedtronicPumpPlugin;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MedtronicPumpPlugin.getPlugin()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "plugin",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 305,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicPumpPlugin",
+            "kind": "method",
+            "name": "getPlugin",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/MedtronicPumpPlugin;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "plugin"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.MedtronicCommandType",
+        "kind": "method",
+        "name": "getCommandDescription",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 217,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.MedtronicCommandType",
+            "kind": "method",
+            "name": "getCommandDescription",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "cmd.getCommandDescription()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.MedtronicCommandType",
+        "kind": "method",
+        "name": "getResourceId",
+        "descriptor": "()Ljava/lang/Integer;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/Int",
+          "propertyName": "cmdResourceId",
+          "upperBound": "kotlin/Int?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 209,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.MedtronicCommandType",
+            "kind": "method",
+            "name": "getResourceId",
+            "descriptor": "()Ljava/lang/Integer;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "val cmdResourceId = cmd.resourceId",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.PumpDeviceState",
+        "kind": "method",
+        "name": "getResourceId",
+        "descriptor": "()Ljava/lang/Integer;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Int!",
+          "expectType": "kotlin/Int",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 202,
+          "startColumn": 99,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.PumpDeviceState",
+            "kind": "method",
+            "name": "getResourceId",
+            "descriptor": "()Ljava/lang/Integer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.pumpDeviceState.resourceId"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Int!",
+          "expectType": "kotlin/Int",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 206,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.defs.PumpDeviceState",
+            "kind": "method",
+            "name": "getResourceId",
+            "descriptor": "()Ljava/lang/Integer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.pumpDeviceState.resourceId"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+        "kind": "field",
+        "name": "pumpDeviceState",
+        "descriptor": "Linfo/nightscout/androidaps/plugins/pump/medtronic/defs/PumpDeviceState;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.pumpDeviceState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 202,
+          "startColumn": 99,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+            "kind": "field",
+            "name": "pumpDeviceState",
+            "descriptor": "Linfo/nightscout/androidaps/plugins/pump/medtronic/defs/PumpDeviceState;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.pumpDeviceState"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.pumpDeviceState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 206,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+            "kind": "field",
+            "name": "pumpDeviceState",
+            "descriptor": "Linfo/nightscout/androidaps/plugins/pump/medtronic/defs/PumpDeviceState;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.pumpDeviceState"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+        "kind": "field",
+        "name": "rileyLinkServiceState",
+        "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.rileyLinkServiceState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 172,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+            "kind": "field",
+            "name": "rileyLinkServiceState",
+            "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.rileyLinkServiceState"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.rileyLinkServiceState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 177,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+            "kind": "field",
+            "name": "rileyLinkServiceState",
+            "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.rileyLinkServiceState"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.rileyLinkServiceState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 178,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+            "kind": "field",
+            "name": "rileyLinkServiceState",
+            "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.rileyLinkServiceState"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus.rileyLinkServiceState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 179,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.driver.MedtronicPumpStatus",
+            "kind": "field",
+            "name": "rileyLinkServiceState",
+            "descriptor": "Linfo/nightscout/androidaps/plugins/pump/common/hw/rileylink/defs/RileyLinkServiceState;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus.rileyLinkServiceState"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+        "kind": "method",
+        "name": "displayNotConfiguredDialog",
+        "descriptor": "(Landroid/content/Context;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java",
+          "calledFunctionName": "displayNotConfiguredDialog",
+          "calledFunctionStartLine": 532,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 77,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "displayNotConfiguredDialog",
+            "descriptor": "(Landroid/content/Context;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "displayNotConfiguredDialog(context)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java",
+          "calledFunctionName": "displayNotConfiguredDialog",
+          "calledFunctionStartLine": 532,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 83,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "displayNotConfiguredDialog",
+            "descriptor": "(Landroid/content/Context;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "displayNotConfiguredDialog(context)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0125-A01/fix/checkout/app/src/main/java/info/nightscout/androidaps/plugins/pump/medtronic/util/MedtronicUtil.java",
+          "calledFunctionName": "displayNotConfiguredDialog",
+          "calledFunctionStartLine": 532,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 99,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "displayNotConfiguredDialog",
+            "descriptor": "(Landroid/content/Context;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "displayNotConfiguredDialog(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+        "kind": "method",
+        "name": "getPumpStatus",
+        "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+      },
+      "issueCount": 26,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MedtronicUtil.getPumpStatus()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MedtronicUtil.getPumpStatus()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MedtronicUtil.getPumpStatus()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 82,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MedtronicUtil.getPumpStatus()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MedtronicUtil.getPumpStatus()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 96,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MedtronicUtil.getPumpStatus()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MedtronicUtil.getPumpStatus()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 131,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MedtronicUtil.getPumpStatus()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 255,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 256,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 257,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 258,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 261,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 284,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 285,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 287,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 294,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 296,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 304,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 311,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 312,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 108,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 172,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 319,
+          "startColumn": 72,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 319,
+          "startColumn": 108,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 320,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "pumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 322,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "pumpStatus"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "info/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus!",
+          "expectType": "info/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 168,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.util.MedtronicUtil",
+            "kind": "method",
+            "name": "getPumpStatus",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/pump/medtronic/driver/MedtronicPumpStatus;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "MedtronicUtil.getPumpStatus()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.queue.CommandQueue",
+        "kind": "method",
+        "name": "spannedStatus",
+        "descriptor": "()Landroid/text/Spanned;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "status",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 225,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.queue.CommandQueue",
+            "kind": "method",
+            "name": "spannedStatus",
+            "descriptor": "()Landroid/text/Spanned;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "status"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.utils.DateUtil",
+        "kind": "method",
+        "name": "hourAgo",
+        "descriptor": "(J)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 296,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.utils.DateUtil",
+            "kind": "method",
+            "name": "hourAgo",
+            "descriptor": "(J)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ago = DateUtil.hourAgo(pumpStatus.lastBolusTime.time)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.utils.DateUtil",
+        "kind": "method",
+        "name": "minAgo",
+        "descriptor": "(J)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 294,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.utils.DateUtil",
+            "kind": "method",
+            "name": "minAgo",
+            "descriptor": "(J)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "ago = DateUtil.minAgo(pumpStatus.lastBolusTime.time)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.utils.T",
+        "kind": "method",
+        "name": "mins",
+        "descriptor": "(J)Linfo/nightscout/androidaps/utils/T;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "T.mins(1)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 55,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.utils.T",
+            "kind": "method",
+            "name": "mins",
+            "descriptor": "(J)Linfo/nightscout/androidaps/utils/T;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "T.mins(1)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "T.mins(1)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 108,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.utils.T",
+            "kind": "method",
+            "name": "mins",
+            "descriptor": "(J)Linfo/nightscout/androidaps/utils/T;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "T.mins(1)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.reactivex.Observable",
+        "kind": "method",
+        "name": "subscribe",
+        "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "io/reactivex/disposables/Disposable!",
+          "expectType": "io/reactivex/disposables/Disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "io.reactivex.Observable",
+            "kind": "method",
+            "name": "subscribe",
+            "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "RxBus\n                .toObservable(EventRefreshButtonState::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({ medtronic_refresh.isEnabled = it.newState }, { FabricPrivacy.logException(it) })"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "io/reactivex/disposables/Disposable!",
+          "expectType": "io/reactivex/disposables/Disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 113,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "io.reactivex.Observable",
+            "kind": "method",
+            "name": "subscribe",
+            "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "RxBus\n                .toObservable(EventMedtronicDeviceStatusChange::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({\n                    if (L.isEnabled(L.PUMP))\n                        log.info(\"onStatusEvent(EventMedtronicDeviceStatusChange): {}\", it)\n                    setDeviceStatus()\n                }, { FabricPrivacy.logException(it) })"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "io/reactivex/disposables/Disposable!",
+          "expectType": "io/reactivex/disposables/Disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 121,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "io.reactivex.Observable",
+            "kind": "method",
+            "name": "subscribe",
+            "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "RxBus\n                .toObservable(EventMedtronicPumpValuesChanged::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({ updateGUI() }, { FabricPrivacy.logException(it) })"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "io/reactivex/disposables/Disposable!",
+          "expectType": "io/reactivex/disposables/Disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 125,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "io.reactivex.Observable",
+            "kind": "method",
+            "name": "subscribe",
+            "descriptor": "(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "RxBus\n                .toObservable(EventMedtronicPumpConfigurationChanged::class.java)\n                .observeOn(AndroidSchedulers.mainThread())\n                .subscribe({\n                    if (L.isEnabled(L.PUMP))\n                        log.debug(\"EventMedtronicPumpConfigurationChanged triggered\")\n                    MedtronicUtil.getPumpStatus().verifyConfiguration()\n                    updateGUI()\n                }, { FabricPrivacy.logException(it) })"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.slf4j.LoggerFactory",
+        "kind": "method",
+        "name": "getLogger",
+        "descriptor": "(Ljava/lang/String;)Lorg/slf4j/Logger;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "org/slf4j/Logger",
+          "propertyName": "log",
+          "upperBound": "org/slf4j/Logger?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 46,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "org.slf4j.LoggerFactory",
+            "kind": "method",
+            "name": "getLogger",
+            "descriptor": "(Ljava/lang/String;)Lorg/slf4j/Logger;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "private val log = LoggerFactory.getLogger(L.PUMP)",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 112,
+          "startColumn": 60,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment",
+        "kind": "property",
+        "name": "log"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 208,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 221,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.pump.medtronic.MedtronicFragment",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/pump/medtronic/MedtronicFragment.kt"
+          ],
+          "content": "log"
+        }
+      ]
+    }
+  ]
 }

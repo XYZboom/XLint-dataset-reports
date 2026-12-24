@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:26:11.953180416+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0116-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:28:17.500552290+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0116-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,32 +20,533 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 13,
-      "Uncertain Nullable Platform Expression Usage": 1,
-      "Nullable Passed To Platform Parameter": 1
+      "Uncertain Nullable Platform Type In Property": 1,
+      "Uncertain Nullable Platform Caller": 38
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 20,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 19
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sp.getBoolean(R.string.key_show_notes_entry_dialogs, false)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 98, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 96, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 65, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 17, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 88, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 100, "startColumn": 25, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "manager.beginTransaction()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "manager.beginTransaction()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 17, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sp.getBoolean(R.string.key_show_notes_entry_dialogs, false)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "sp.getBoolean(R.string.key_show_notes_entry_dialogs, false)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 13, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 25, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "cal", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.Calendar", "kind": "method", "name": "getInstance", "descriptor": "()Ljava/util/Calendar;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "cal"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LTag", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "LTag"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 31, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 28, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "R.id"}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 30, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-28/android.jar!/android/text/format/DateFormat.class", "calledFunctionName": "is24HourFormat", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: now", "propertyName": "eventTime", "upperBound": "ERROR CLASS: Unresolved name: now", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 30, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.dialogs.DialogFragmentWithDate", "kind": "property", "name": "eventTime"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"], "content": "var eventTime = DateUtil.now()", "propertyType": "member"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.Calendar",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "()Ljava/util/Calendar;"
+      },
+      "issueCount": 17,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 73,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 75,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 76,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 84,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 86,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 88,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 96,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 97,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 98,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 99,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 100,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 108,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "cal",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 111,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Calendar",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Ljava/util/Calendar;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "cal"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 136,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 137,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.dialogs.DialogFragmentWithDate",
+        "kind": "property",
+        "name": "eventTime"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: now",
+          "propertyName": "eventTime",
+          "upperBound": "ERROR CLASS: Unresolved name: now",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 30,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.dialogs.DialogFragmentWithDate",
+            "kind": "property",
+            "name": "eventTime"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/dialogs/DialogFragmentWithDate.kt"
+          ],
+          "content": "var eventTime = DateUtil.now()",
+          "propertyType": "member"
+        }
+      ]
+    }
+  ]
 }

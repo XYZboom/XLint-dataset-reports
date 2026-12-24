@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:43:34.985734965+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0024-A03/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T12:28:47.837953339+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-48bexnq0/R0024-A03/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,42 +20,273 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
+      "Uncertain Nullable Platform Caller": 1,
       "Uncertain Nullable Platform Expression Usage": 4,
-      "Uncertain Nullable Platform Caller": 18,
       "Kotlin Inherit Java Nullability Inconsistency": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 8,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/appcompat/widget/Toolbar!", "expectType": "androidx/appcompat/widget/Toolbar", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 28, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/recipients/RecipientId!", "expectType": "org/thoughtcrime/securesms/recipients/RecipientId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 24, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/components/ContactFilterView!", "expectType": "org/thoughtcrime/securesms/components/ContactFilterView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 48, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/recipients/RecipientId!", "expectType": "org/thoughtcrime/securesms/recipients/RecipientId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 26, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment", "functionName": "onBeforeContactSelected", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 40, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener", "kind": "method", "name": "onBeforeContactSelected", "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;Ljava/util/function/Consumer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment", "functionName": "onBeforeContactSelected", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 93, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener", "kind": "method", "name": "onBeforeContactSelected", "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;Ljava/util/function/Consumer;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment", "functionName": "onContactDeselected", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 126, "startColumn": 36, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener", "kind": "method", "name": "onContactDeselected", "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 22, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 97, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SelectRecipientsFragmentArgs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 16, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 38, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SelectRecipientsFragmentArgs.fromBundle(requireArguments())", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 43, "startColumn": 49, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 22, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 66, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "args", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 62, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 66, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "args", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SelectRecipientsFragmentArgs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 43, "startColumn": 49, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 97, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 11, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 29, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 29, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 38, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 11, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"], "content": "it"}
     ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment", "functionName": "onBeforeContactSelected", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 93, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment", "functionName": "onContactDeselected", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 126, "startColumn": 36, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment", "functionName": "onBeforeContactSelected", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 40, "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/recipients/RecipientId!", "expectType": "org/thoughtcrime/securesms/recipients/RecipientId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 26, "anchor": {"language": "java", "owner": "org.whispersystems.libsignal.util.guava.Optional", "kind": "method", "name": "get", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"], "content": "recipientId.get()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/recipients/RecipientId!", "expectType": "org/thoughtcrime/securesms/recipients/RecipientId", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 24, "anchor": {"language": "java", "owner": "org.whispersystems.libsignal.util.guava.Optional", "kind": "method", "name": "get", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"], "content": "recipientId.get()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/appcompat/widget/Toolbar!", "expectType": "androidx/appcompat/widget/Toolbar", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 28, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"], "content": "view.findViewById(R.id.toolbar)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/components/ContactFilterView!", "expectType": "org/thoughtcrime/securesms/components/ContactFilterView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 48, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"], "content": "view.findViewById(R.id.contact_filter_edit_text)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "androidx/appcompat/widget/Toolbar!",
+          "expectType": "androidx/appcompat/widget/Toolbar",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.toolbar)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/components/ContactFilterView!",
+          "expectType": "org/thoughtcrime/securesms/components/ContactFilterView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.contact_filter_edit_text)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener",
+        "kind": "method",
+        "name": "onBeforeContactSelected",
+        "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;Ljava/util/function/Consumer;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment",
+          "functionName": "onBeforeContactSelected",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 116,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener",
+            "kind": "method",
+            "name": "onBeforeContactSelected",
+            "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;Ljava/util/function/Consumer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment",
+          "functionName": "onBeforeContactSelected",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 116,
+          "startColumn": 93,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener",
+            "kind": "method",
+            "name": "onBeforeContactSelected",
+            "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;Ljava/util/function/Consumer;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener",
+        "kind": "method",
+        "name": "onContactDeselected",
+        "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.thoughtcrime.securesms.components.settings.app.notifications.profiles.SelectRecipientsFragment",
+          "functionName": "onContactDeselected",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 126,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.ContactSelectionListFragment.OnContactSelectedListener",
+            "kind": "method",
+            "name": "onContactDeselected",
+            "descriptor": "(Lorg/whispersystems/libsignal/util/guava/Optional;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.whispersystems.libsignal.util.guava.Optional",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/recipients/RecipientId!",
+          "expectType": "org/thoughtcrime/securesms/recipients/RecipientId",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.libsignal.util.guava.Optional",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ],
+          "content": "recipientId.get()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/recipients/RecipientId!",
+          "expectType": "org/thoughtcrime/securesms/recipients/RecipientId",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 128,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "org.whispersystems.libsignal.util.guava.Optional",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ],
+          "content": "recipientId.get()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 79,
+          "startColumn": 11,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/components/settings/app/notifications/profiles/SelectRecipientsFragment.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    }
+  ]
 }

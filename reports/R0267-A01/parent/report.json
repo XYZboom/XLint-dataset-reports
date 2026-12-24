@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:09:07.445158872+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0267-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:23:34.426209630+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0267-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,135 +22,771 @@
     "IssueStatistics": {
       "Complex Kotlin Function": 2,
       "Uncertain Nullable Platform Type In Property": 2,
-      "Uncertain Nullable Platform Caller": 75,
+      "Uncertain Nullable Platform Caller": 2,
       "Uncertain Nullable Platform Expression Usage": 2,
       "Unused Import": 2,
+      "Non-Null Assertion On Nullable Type": 9,
       "Implicit Single Expression Function": 1,
       "Use When Instead Of Cascade If": 1,
-      "Non-Null Assertion On Nullable Type": 9,
       "Nullable Passed To Platform Parameter": 8
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 23,
+      "AnchorCount": 16,
+      "UnanchoredIssueCount": 6
     }
   },
   "Issues": {
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.preferences.fragments.Notifications.getPreferenceXml()", "layer": "MEMBER", "valueParamList": [], "startLine": 52, "startColumn": 5, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-31/android.jar!/android/media/RingtoneManager.class", "calledFunctionName": "getRingtone", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 277, "startColumn": 53, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-31/android.jar!/android/media/Ringtone.class", "calledFunctionName": "getTitle", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 277, "startColumn": 76, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-t3yy6lp8/R0267-A01/parent/checkout/app/src/main/java/org/tasks/receivers/ShortcutBadger.java", "calledFunctionName": "removeCount", "calledFunctionStartLine": 126, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 52, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-t3yy6lp8/R0267-A01/parent/checkout/app/src/main/java/org/tasks/ui/TimePreference.java", "calledFunctionName": "handleTimePickerActivityIntent", "calledFunctionStartLine": 54, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 74, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-t3yy6lp8/R0267-A01/parent/checkout/app/src/main/java/org/tasks/ui/TimePreference.java", "calledFunctionName": "handleTimePickerActivityIntent", "calledFunctionStartLine": 54, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 76, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-t3yy6lp8/R0267-A01/parent/checkout/app/src/main/java/org/tasks/ui/TimePreference.java", "calledFunctionName": "handleTimePickerActivityIntent", "calledFunctionStartLine": 54, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 83, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.gradle/caches/transforms-3/6e524bce65306d95452375f9a6131f78/transformed/preference-1.1.1-api.jar!/androidx/preference/Preference.class", "calledFunctionName": "onPreferenceChange", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 285, "startColumn": 53, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-31/android.jar!/android/content/Intent.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 37, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 50, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 323, "startColumn": 32, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 47, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 53, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.xml", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 39, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 24, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 45, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 253, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 24, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 323, "startColumn": 32, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 24, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 68, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 259, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 59, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 306, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 47, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 53, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 23, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 23, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 58, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 254, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 35, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 24, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 57, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 31, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "current", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 245, "startColumn": 46, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 39, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 59, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 58, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 23, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 31, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 234, "startColumn": 31, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 28, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 17, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 260, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 296, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 17, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 260, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 24, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 68, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 304, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 28, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 31, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 237, "startColumn": 31, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 50, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 57, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 24, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 294, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 23, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.raw", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 45, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RingtoneManager.getRingtone(context, uri)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 277, "startColumn": 25, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "filter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 35, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 231, "startColumn": 31, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 306, "startColumn": 43, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 254, "startColumn": 13, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 35, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 28, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 103, "startColumn": 21, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 66, "startColumn": 34, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 314, "startColumn": 17, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 67, "startColumn": 34, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 317, "startColumn": 17, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 34, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 321, "startColumn": 25, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 182, "startColumn": 15, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 311, "startColumn": 17, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 321, "startColumn": 25, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
-    ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.preferences.fragments.Notifications.setupPreferences(savedInstanceState)", "layer": "MEMBER", "valueParamList": ["savedInstanceState"], "startLine": 54, "startColumn": 5, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 20, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.preferences.fragments.Notifications.onActivityResult(requestCode,resultCode,data)", "layer": "MEMBER", "valueParamList": ["requestCode", "resultCode", "data"], "startLine": 288, "startColumn": 5, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.time.DateTime"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 31, "startColumn": 1, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.tasks.scheduling.NotificationSchedulerIntentService"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 30, "startColumn": 1, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
     ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 314, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "getQuietEndPreference", "descriptor": "():TimePreference?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getQuietEndPreference()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 68, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "getQuietEndPreference", "descriptor": "():TimePreference?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getQuietEndPreference()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 317, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "getDefaultRemindTimePreference", "descriptor": "():TimePreference?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getDefaultRemindTimePreference()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 182, "startColumn": 15, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "onPreferenceTreeClick", "descriptor": "(Preference?):Boolean"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "preference!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 311, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "getQuietStartPreference", "descriptor": "():TimePreference?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getQuietStartPreference()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 67, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "getQuietStartPreference", "descriptor": "():TimePreference?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getQuietStartPreference()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 321, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "onActivityResult", "descriptor": "(Int, Int, Intent?):Unit"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "data!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 66, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "getDefaultRemindTimePreference", "descriptor": "():TimePreference?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getDefaultRemindTimePreference()!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 321, "startColumn": 25, "anchor": {"language": "java", "owner": "android.content.Intent", "kind": "method", "name": "getParcelableExtra", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "data!!.getParcelableExtra(FilterSelectionActivity.EXTRA_FILTER)!!"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/receivers/ShortcutBadger.class", "calledFunctionName": "removeCount", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 52, "anchor": {"language": "java", "owner": "org.tasks.receivers.ShortcutBadger", "kind": "method", "name": "removeCount", "descriptor": "(Landroid/content/Context;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "removeCount(context)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/80254869c5ba46f43d81c8deaed83ee95636411cefe9f5302170fda7dff40a5c/android.jar!/android/content/Intent.class", "calledFunctionName": "unknown method", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 37, "anchor": {"language": "java", "owner": "android.content.Intent", "kind": "constructor", "name": "Intent", "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "Intent(context, FilterSelectionActivity::class.java)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/80254869c5ba46f43d81c8deaed83ee95636411cefe9f5302170fda7dff40a5c/android.jar!/android/media/RingtoneManager.class", "calledFunctionName": "getRingtone", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 277, "startColumn": 53, "anchor": {"language": "java", "owner": "android.media.RingtoneManager", "kind": "method", "name": "getRingtone", "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroid/media/Ringtone;"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getRingtone(context, uri)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/ui/TimePreference.class", "calledFunctionName": "handleTimePickerActivityIntent", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 74, "anchor": {"language": "java", "owner": "org.tasks.ui.TimePreference", "kind": "method", "name": "handleTimePickerActivityIntent", "descriptor": "(Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "handleTimePickerActivityIntent(data)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/ui/TimePreference.class", "calledFunctionName": "handleTimePickerActivityIntent", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 83, "anchor": {"language": "java", "owner": "org.tasks.ui.TimePreference", "kind": "method", "name": "handleTimePickerActivityIntent", "descriptor": "(Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "handleTimePickerActivityIntent(data)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/38da9863c76d54c30efc7b7792b43fc57bcc4ad561dd4ca2f897597b2da94d09/preference-1.1.1-api.jar!/androidx/preference/Preference.class", "calledFunctionName": "onPreferenceChange", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 285, "startColumn": 53, "anchor": {"language": "java", "owner": "androidx.preference.Preference.OnPreferenceChangeListener", "kind": "method", "name": "onPreferenceChange", "descriptor": "(Landroidx/preference/Preference;Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "onPreferenceChange(ringtonePreference, preferences.getStringValue(pref))"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/80254869c5ba46f43d81c8deaed83ee95636411cefe9f5302170fda7dff40a5c/android.jar!/android/media/Ringtone.class", "calledFunctionName": "getTitle", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 277, "startColumn": 76, "anchor": {"language": "java", "owner": "android.media.Ringtone", "kind": "method", "name": "getTitle", "descriptor": "(Landroid/content/Context;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "getTitle(context)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/ui/TimePreference.class", "calledFunctionName": "handleTimePickerActivityIntent", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 311, "startColumn": 76, "anchor": {"language": "java", "owner": "org.tasks.ui.TimePreference", "kind": "method", "name": "handleTimePickerActivityIntent", "descriptor": "(Landroid/content/Intent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "handleTimePickerActivityIntent(data)"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RingtoneManager.getRingtone(context, uri)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 277, "startColumn": 25, "anchor": {"language": "java", "owner": "android.media.RingtoneManager", "kind": "method", "name": "getRingtone", "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroid/media/Ringtone;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "RingtoneManager.getRingtone(context, uri)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "current", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 245, "startColumn": 46, "anchor": {"language": "java", "owner": "org.tasks.time.DateTime", "kind": "method", "name": "withMillisOfDay", "descriptor": "(I)Lorg/tasks/time/DateTime;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "current"}
+    ],
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 20, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.preferences.fragments.Notifications.onActivityResult(requestCode,resultCode,data)", "layer": "MEMBER", "valueParamList": ["requestCode", "resultCode", "data"], "startLine": 288, "startColumn": 5, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.preferences.fragments.Notifications.setupPreferences(savedInstanceState)", "layer": "MEMBER", "valueParamList": ["savedInstanceState"], "startLine": 54, "startColumn": 5, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.preferences.fragments.Notifications.getPreferenceXml()", "layer": "MEMBER", "valueParamList": [], "startLine": 52, "startColumn": 5, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "override fun getPreferenceXml() = R.xml.preferences_notifications"}
+    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/os/PowerManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 28, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/net/Uri!", "expectType": "android/net/Uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 32, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/os/PowerManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 28, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getSystemService", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "requireContext().getSystemService(POWER_SERVICE)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/net/Uri!", "expectType": "android/net/Uri", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 273, "startColumn": 32, "anchor": {"language": "java", "owner": "android.provider.Settings.System", "kind": "field", "name": "DEFAULT_RINGTONE_URI", "descriptor": "Landroid/net/Uri;"}, "anchorRole": "return", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "Settings.System.DEFAULT_RINGTONE_URI"}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Any", "propertyName": "newValue", "upperBound": "kotlin/Any?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 129, "startColumn": 62, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Any", "propertyName": "newValue", "upperBound": "kotlin/Any?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 125, "startColumn": 64, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Any", "propertyName": "newValue", "upperBound": "kotlin/Any?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 129, "startColumn": 62, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "setupPreferences", "descriptor": "(Bundle?):Unit"}, "anchorRole": "property", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "newValue", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Any", "propertyName": "newValue", "upperBound": "kotlin/Any?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 125, "startColumn": 64, "anchor": {"language": "kotlin", "owner": "org.tasks.preferences.fragments.Notifications", "kind": "method", "name": "setupPreferences", "descriptor": "(Bundle?):Unit"}, "anchorRole": "property", "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "newValue", "propertyType": "local"}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 103, "startColumn": 21, "affectedFiles": ["/org/tasks/preferences/fragments/Notifications.kt"], "content": "if (enabled && !voiceOutputAssistant.isTTSInitialized) {\n                        val checkIntent = Intent()\n                        checkIntent.action = TextToSpeech.Engine.ACTION_CHECK_TTS_DATA\n                        startActivityForResult(checkIntent, REQUEST_CODE_TTS_CHECK)\n                    } else if (!enabled && voiceOutputAssistant.isTTSInitialized) {\n                        voiceOutputAssistant.shutdown()\n                    }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getSystemService",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "android/os/PowerManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 156,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getSystemService",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "requireContext().getSystemService(POWER_SERVICE)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Intent",
+        "kind": "constructor",
+        "name": "Intent",
+        "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/80254869c5ba46f43d81c8deaed83ee95636411cefe9f5302170fda7dff40a5c/android.jar!/android/content/Intent.class",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 89,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Intent",
+            "kind": "constructor",
+            "name": "Intent",
+            "descriptor": "(Landroid/content/Context;Ljava/lang/Class;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "Intent(context, FilterSelectionActivity::class.java)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Intent",
+        "kind": "method",
+        "name": "getParcelableExtra",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 321,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Intent",
+            "kind": "method",
+            "name": "getParcelableExtra",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "data!!.getParcelableExtra(FilterSelectionActivity.EXTRA_FILTER)!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.media.RingtoneManager",
+        "kind": "method",
+        "name": "getRingtone",
+        "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroid/media/Ringtone;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/80254869c5ba46f43d81c8deaed83ee95636411cefe9f5302170fda7dff40a5c/android.jar!/android/media/RingtoneManager.class",
+          "calledFunctionName": "getRingtone",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 277,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "android.media.RingtoneManager",
+            "kind": "method",
+            "name": "getRingtone",
+            "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroid/media/Ringtone;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getRingtone(context, uri)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "RingtoneManager.getRingtone(context, uri)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 277,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.media.RingtoneManager",
+            "kind": "method",
+            "name": "getRingtone",
+            "descriptor": "(Landroid/content/Context;Landroid/net/Uri;)Landroid/media/Ringtone;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "RingtoneManager.getRingtone(context, uri)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.media.Ringtone",
+        "kind": "method",
+        "name": "getTitle",
+        "descriptor": "(Landroid/content/Context;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/80254869c5ba46f43d81c8deaed83ee95636411cefe9f5302170fda7dff40a5c/android.jar!/android/media/Ringtone.class",
+          "calledFunctionName": "getTitle",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 277,
+          "startColumn": 76,
+          "anchor": {
+            "language": "java",
+            "owner": "android.media.Ringtone",
+            "kind": "method",
+            "name": "getTitle",
+            "descriptor": "(Landroid/content/Context;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getTitle(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.provider.Settings.System",
+        "kind": "field",
+        "name": "DEFAULT_RINGTONE_URI",
+        "descriptor": "Landroid/net/Uri;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/net/Uri!",
+          "expectType": "android/net/Uri",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 273,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.provider.Settings.System",
+            "kind": "field",
+            "name": "DEFAULT_RINGTONE_URI",
+            "descriptor": "Landroid/net/Uri;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "Settings.System.DEFAULT_RINGTONE_URI"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.preference.Preference.OnPreferenceChangeListener",
+        "kind": "method",
+        "name": "onPreferenceChange",
+        "descriptor": "(Landroidx/preference/Preference;Ljava/lang/Object;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/38da9863c76d54c30efc7b7792b43fc57bcc4ad561dd4ca2f897597b2da94d09/preference-1.1.1-api.jar!/androidx/preference/Preference.class",
+          "calledFunctionName": "onPreferenceChange",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 285,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.preference.Preference.OnPreferenceChangeListener",
+            "kind": "method",
+            "name": "onPreferenceChange",
+            "descriptor": "(Landroidx/preference/Preference;Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "onPreferenceChange(ringtonePreference, preferences.getStringValue(pref))"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.tasks.receivers.ShortcutBadger",
+        "kind": "method",
+        "name": "removeCount",
+        "descriptor": "(Landroid/content/Context;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/receivers/ShortcutBadger.class",
+          "calledFunctionName": "removeCount",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 76,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "org.tasks.receivers.ShortcutBadger",
+            "kind": "method",
+            "name": "removeCount",
+            "descriptor": "(Landroid/content/Context;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "removeCount(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.tasks.time.DateTime",
+        "kind": "method",
+        "name": "withMillisOfDay",
+        "descriptor": "(I)Lorg/tasks/time/DateTime;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "current",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 245,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "org.tasks.time.DateTime",
+            "kind": "method",
+            "name": "withMillisOfDay",
+            "descriptor": "(I)Lorg/tasks/time/DateTime;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "current"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.tasks.ui.TimePreference",
+        "kind": "method",
+        "name": "handleTimePickerActivityIntent",
+        "descriptor": "(Landroid/content/Intent;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/ui/TimePreference.class",
+          "calledFunctionName": "handleTimePickerActivityIntent",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 311,
+          "startColumn": 76,
+          "anchor": {
+            "language": "java",
+            "owner": "org.tasks.ui.TimePreference",
+            "kind": "method",
+            "name": "handleTimePickerActivityIntent",
+            "descriptor": "(Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "handleTimePickerActivityIntent(data)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/ui/TimePreference.class",
+          "calledFunctionName": "handleTimePickerActivityIntent",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 74,
+          "anchor": {
+            "language": "java",
+            "owner": "org.tasks.ui.TimePreference",
+            "kind": "method",
+            "name": "handleTimePickerActivityIntent",
+            "descriptor": "(Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "handleTimePickerActivityIntent(data)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/108a59491375f81587f76f20031d71be4ba36b3399237faf32c3a51ae4e6015a/classes/org/tasks/ui/TimePreference.class",
+          "calledFunctionName": "handleTimePickerActivityIntent",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 317,
+          "startColumn": 83,
+          "anchor": {
+            "language": "java",
+            "owner": "org.tasks.ui.TimePreference",
+            "kind": "method",
+            "name": "handleTimePickerActivityIntent",
+            "descriptor": "(Landroid/content/Intent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "handleTimePickerActivityIntent(data)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.preferences.fragments.Notifications",
+        "kind": "method",
+        "name": "getDefaultRemindTimePreference",
+        "descriptor": "():TimePreference?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 66,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "getDefaultRemindTimePreference",
+            "descriptor": "():TimePreference?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getDefaultRemindTimePreference()!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 317,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "getDefaultRemindTimePreference",
+            "descriptor": "():TimePreference?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getDefaultRemindTimePreference()!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.preferences.fragments.Notifications",
+        "kind": "method",
+        "name": "getQuietEndPreference",
+        "descriptor": "():TimePreference?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "getQuietEndPreference",
+            "descriptor": "():TimePreference?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getQuietEndPreference()!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "getQuietEndPreference",
+            "descriptor": "():TimePreference?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getQuietEndPreference()!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.preferences.fragments.Notifications",
+        "kind": "method",
+        "name": "getQuietStartPreference",
+        "descriptor": "():TimePreference?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "getQuietStartPreference",
+            "descriptor": "():TimePreference?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getQuietStartPreference()!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 311,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "getQuietStartPreference",
+            "descriptor": "():TimePreference?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "getQuietStartPreference()!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.preferences.fragments.Notifications",
+        "kind": "method",
+        "name": "onActivityResult",
+        "descriptor": "(Int, Int, Intent?):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 321,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "onActivityResult",
+            "descriptor": "(Int, Int, Intent?):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "data!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.preferences.fragments.Notifications",
+        "kind": "method",
+        "name": "onPreferenceTreeClick",
+        "descriptor": "(Preference?):Boolean"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 182,
+          "startColumn": 15,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "onPreferenceTreeClick",
+            "descriptor": "(Preference?):Boolean"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "preference!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.preferences.fragments.Notifications",
+        "kind": "method",
+        "name": "setupPreferences",
+        "descriptor": "(Bundle?):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/Any",
+          "propertyName": "newValue",
+          "upperBound": "kotlin/Any?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 64,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "setupPreferences",
+            "descriptor": "(Bundle?):Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "newValue",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/Any",
+          "propertyName": "newValue",
+          "upperBound": "kotlin/Any?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 129,
+          "startColumn": 62,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.preferences.fragments.Notifications",
+            "kind": "method",
+            "name": "setupPreferences",
+            "descriptor": "(Bundle?):Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/tasks/preferences/fragments/Notifications.kt"
+          ],
+          "content": "newValue",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

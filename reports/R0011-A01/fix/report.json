@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:16:35.060633765+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ki7lt5wx/R0011-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T12:13:48.341175078+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-48bexnq0/R0011-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,62 +21,593 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 26,
+      "Uncertain Nullable Platform Caller": 14,
       "Uncertain Nullable Platform Expression Usage": 5,
       "Unused Import": 1,
       "Non-Null Assertion On Nullable Type": 1,
       "Optional In Kotlin": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 21,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 4
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 34, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 49, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 64, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 65, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 63, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state.linkPreview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 33, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 86, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 26, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state.linkPreview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewViewModel.linkPreviewState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 30, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 52, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewViewModel.linkPreviewState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewState.linkPreview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 19, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 52, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 33, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewState.linkPreview.map { it.url }", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 19, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 20, "startColumn": 21, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 20, "startColumn": 21, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 65, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 109, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 63, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 49, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]}
-    ],
-    "Optional In Kotlin": [
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "linkPreviewState.linkPreview.map { it.url }.orElseGet { linkPreviewState.activeUrlForError }", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 60, "startColumn": 19, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "position": "expression"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "state.linkPreview.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 69, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "position": "expression"},
-      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "state.linkPreview.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 70, "startColumn": 33, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "position": "expression"}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 54, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewViewModel.linkPreviewState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 5, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel", "kind": "method", "name": "getLinkPreviewState", "descriptor": "()Landroidx/lifecycle/LiveData;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "linkPreviewViewModel.linkPreviewState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewViewModel.linkPreviewState", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 30, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel", "kind": "method", "name": "getLinkPreviewState", "descriptor": "()Landroidx/lifecycle/LiveData;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "linkPreviewViewModel.linkPreviewState"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewState.linkPreview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 19, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState", "kind": "method", "name": "getLinkPreview", "descriptor": "()Ljava/util/Optional;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "linkPreviewState.linkPreview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 86, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "linkPreviewState.linkPreview.map { it.url }", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 19, "anchor": {"language": "java", "owner": "java.util.Optional", "kind": "method", "name": "map", "descriptor": "(Ljava/util/function/Function;)Ljava/util/Optional;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "linkPreviewState.linkPreview.map { it.url }"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state.linkPreview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 54, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState", "kind": "method", "name": "getLinkPreview", "descriptor": "()Ljava/util/Optional;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state.linkPreview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 64, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state.linkPreview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 33, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState", "kind": "method", "name": "getLinkPreview", "descriptor": "()Ljava/util/Optional;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state.linkPreview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 109, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "state", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 54, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["org.thoughtcrime.securesms.linkpreview.LinkPreviewRepository"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 13, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]}
     ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 47, "startColumn": 61, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "android/view/View", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 31, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/EditText!", "expectType": "android/widget/EditText", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 13, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/stories/StoryLinkPreviewView!", "expectType": "org/thoughtcrime/securesms/stories/StoryLinkPreviewView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 45, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/constraintlayout/widget/Group!", "expectType": "androidx/constraintlayout/widget/Group", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 34, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/android/material/progressindicator/CircularProgressIndicator!", "expectType": "com/google/android/material/progressindicator/CircularProgressIndicator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 47, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/constraintlayout/widget/Group!", "expectType": "androidx/constraintlayout/widget/Group", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 34, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "view.findViewById(R.id.share_a_link_group)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/view/View!", "expectType": "android/view/View", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 31, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "view.findViewById(R.id.confirm_button)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/EditText!", "expectType": "android/widget/EditText", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 13, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "view.findViewById(R.id.input)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/android/material/progressindicator/CircularProgressIndicator!", "expectType": "com/google/android/material/progressindicator/CircularProgressIndicator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 40, "startColumn": 47, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "view.findViewById(R.id.loading_spinner)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/stories/StoryLinkPreviewView!", "expectType": "org/thoughtcrime/securesms/stories/StoryLinkPreviewView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 38, "startColumn": 45, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "view.findViewById(R.id.link_preview)"}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/thoughtcrime/securesms/linkpreview/LinkPreviewViewModel.LinkPreviewState", "propertyName": "state", "upperBound": "org/thoughtcrime/securesms/linkpreview/LinkPreviewViewModel.LinkPreviewState?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 67, "startColumn": 73, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "org/thoughtcrime/securesms/linkpreview/LinkPreviewViewModel.LinkPreviewState", "propertyName": "state", "upperBound": "org/thoughtcrime/securesms/linkpreview/LinkPreviewViewModel.LinkPreviewState?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 67, "startColumn": 73, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "property", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "state", "propertyType": "local"}
+    ],
+    "Optional In Kotlin": [
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "linkPreviewState.linkPreview.map { it.url }.orElseGet { linkPreviewState.activeUrlForError }", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 60, "startColumn": 19, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "position": "expression"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "state.linkPreview.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 70, "startColumn": 33, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "position": "expression"},
+      {"issueName": "Optional In Kotlin", "severity": "code smell", "expression": "state.linkPreview.isPresent", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 69, "startColumn": 54, "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "position": "expression"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 47, "startColumn": 61, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "base", "affectedFiles": ["/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"], "content": "it!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/EditText!",
+          "expectType": "android/widget/EditText",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 36,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.input)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/stories/StoryLinkPreviewView!",
+          "expectType": "org/thoughtcrime/securesms/stories/StoryLinkPreviewView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 38,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.link_preview)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/view/View!",
+          "expectType": "android/view/View",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 39,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.confirm_button)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/android/material/progressindicator/CircularProgressIndicator!",
+          "expectType": "com/google/android/material/progressindicator/CircularProgressIndicator",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 40,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.loading_spinner)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "androidx/constraintlayout/widget/Group!",
+          "expectType": "androidx/constraintlayout/widget/Group",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 42,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "view.findViewById(R.id.share_a_link_group)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.Optional",
+        "kind": "method",
+        "name": "map",
+        "descriptor": "(Ljava/util/function/Function;)Ljava/util/Optional;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "linkPreviewState.linkPreview.map { it.url }",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 60,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.Optional",
+            "kind": "method",
+            "name": "map",
+            "descriptor": "(Ljava/util/function/Function;)Ljava/util/Optional;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "linkPreviewState.linkPreview.map { it.url }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState",
+        "kind": "method",
+        "name": "getLinkPreview",
+        "descriptor": "()Ljava/util/Optional;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "linkPreviewState.linkPreview",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 60,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState",
+            "kind": "method",
+            "name": "getLinkPreview",
+            "descriptor": "()Ljava/util/Optional;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "linkPreviewState.linkPreview"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state.linkPreview",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState",
+            "kind": "method",
+            "name": "getLinkPreview",
+            "descriptor": "()Ljava/util/Optional;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state.linkPreview"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state.linkPreview",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel.LinkPreviewState",
+            "kind": "method",
+            "name": "getLinkPreview",
+            "descriptor": "()Ljava/util/Optional;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state.linkPreview"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel",
+        "kind": "method",
+        "name": "getLinkPreviewState",
+        "descriptor": "()Landroidx/lifecycle/LiveData;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "linkPreviewViewModel.linkPreviewState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 58,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel",
+            "kind": "method",
+            "name": "getLinkPreviewState",
+            "descriptor": "()Landroidx/lifecycle/LiveData;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "linkPreviewViewModel.linkPreviewState"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "linkPreviewViewModel.linkPreviewState",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.linkpreview.LinkPreviewViewModel",
+            "kind": "method",
+            "name": "getLinkPreviewState",
+            "descriptor": "()Landroidx/lifecycle/LiveData;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "linkPreviewViewModel.linkPreviewState"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 47,
+          "startColumn": 61,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "it!!"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 60,
+          "startColumn": 54,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+        "kind": "method",
+        "name": "onViewCreated",
+        "descriptor": "(View, Bundle?):Unit"
+      },
+      "issueCount": 8,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 54,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 86,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 69,
+          "startColumn": 109,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 64,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "state",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "org/thoughtcrime/securesms/linkpreview/LinkPreviewViewModel.LinkPreviewState",
+          "propertyName": "state",
+          "upperBound": "org/thoughtcrime/securesms/linkpreview/LinkPreviewViewModel.LinkPreviewState?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 67,
+          "startColumn": 73,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.mediasend.v2.text.TextStoryPostLinkEntryFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/mediasend/v2/text/TextStoryPostLinkEntryFragment.kt"
+          ],
+          "content": "state",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

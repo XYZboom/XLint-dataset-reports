@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T22:08:55.677257673+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-6uifi8mm/R0052-A01/fix/checkout/lifecycle/lifecycle-reactivestreams/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:02:08.367483452+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0052-A01/fix/checkout/lifecycle/lifecycle-reactivestreams/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -24,30 +24,298 @@
       "Use When Instead Of Cascade If": 1,
       "Nullable Passed To Platform Parameter": 5,
       "Kotlin Inherit Java Nullability Inconsistency": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 8,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 6
     }
   },
   "Issues": {
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Data/XLintEvalTools/androidx-out-pr67-w0/.gradle/caches/modules-2/files-2.1/org.reactivestreams/reactive-streams/1.0.0/14b8c877d98005ba3941c9257cfe09f6ed0e0d74/reactive-streams-1.0.0.jar!/org/reactivestreams/Subscriber.class", "calledFunctionName": "onNext", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 35, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "compareAndSet", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 31, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "compareAndSet", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 44, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "compareAndSet", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 44, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.jdks/corretto-17.0.15!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "getAndSet", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 38, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "compareAndSet", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 44, "anchor": {"language": "java", "owner": "java.util.concurrent.atomic.AtomicReference", "kind": "method", "name": "compareAndSet", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "compareAndSet(this, null)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "compareAndSet", "calledFunctionStartLine": 0, "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 235, "startColumn": 44, "anchor": {"language": "java", "owner": "java.util.concurrent.atomic.AtomicReference", "kind": "method", "name": "compareAndSet", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "compareAndSet(this, null)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "compareAndSet", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 210, "startColumn": 31, "anchor": {"language": "java", "owner": "java.util.concurrent.atomic.AtomicReference", "kind": "method", "name": "compareAndSet", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "compareAndSet(null, s)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class", "calledFunctionName": "getAndSet", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 38, "anchor": {"language": "java", "owner": "java.util.concurrent.atomic.AtomicReference", "kind": "method", "name": "getAndSet", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "getAndSet(null)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/4c8643870698eb511a7e5a0e6976ae68b045668343d07801efe5c2b071da10de/reactive-streams-1.0.0.jar!/org/reactivestreams/Subscriber.class", "calledFunctionName": "onNext", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 35, "anchor": {"language": "java", "owner": "org.reactivestreams.Subscriber", "kind": "method", "name": "onNext", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "onNext(t)"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.lifecycle.LiveDataPublisher", "functionName": "subscribe", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 70, "startColumn": 28, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.lifecycle.PublisherLiveData.LiveDataSubscriber", "functionName": "onError", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 221, "startColumn": 30, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.lifecycle.PublisherLiveData.LiveDataSubscriber", "functionName": "onSubscribe", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 209, "startColumn": 34, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.lifecycle.PublisherLiveData.LiveDataSubscriber", "functionName": "onError", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 221, "startColumn": 30, "anchor": {"language": "java", "owner": "org.reactivestreams.Subscriber", "kind": "method", "name": "onError", "descriptor": "(Ljava/lang/Throwable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.lifecycle.LiveDataPublisher", "functionName": "subscribe", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 70, "startColumn": 28, "anchor": {"language": "java", "owner": "org.reactivestreams.Publisher", "kind": "method", "name": "subscribe", "descriptor": "(Lorg/reactivestreams/Subscriber;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "androidx.lifecycle.PublisherLiveData.LiveDataSubscriber", "functionName": "onSubscribe", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 209, "startColumn": 34, "anchor": {"language": "java", "owner": "org.reactivestreams.Subscriber", "kind": "method", "name": "onSubscribe", "descriptor": "(Lorg/reactivestreams/Subscription;)V"}, "anchorRole": "parameter", "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 223, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "ArchTaskExecutor"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "ArchTaskExecutor.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "ArchTaskExecutor.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "ArchTaskExecutor"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ArchTaskExecutor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 223, "startColumn": 13, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "ArchTaskExecutor"}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 129, "startColumn": 21, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 129, "startColumn": 21, "affectedFiles": ["/androidx/lifecycle/LiveDataReactiveStreams.kt"], "content": "if (!observing) {\n                        observing = true\n                        liveData.observe(lifecycle, this@LiveDataSubscription)\n                    } else if (latest != null) {\n                        onChanged(latest)\n                        latest = null\n                    }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.atomic.AtomicReference",
+        "kind": "method",
+        "name": "compareAndSet",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class",
+          "calledFunctionName": "compareAndSet",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 210,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.atomic.AtomicReference",
+            "kind": "method",
+            "name": "compareAndSet",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ],
+          "content": "compareAndSet(null, s)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class",
+          "calledFunctionName": "compareAndSet",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 222,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.atomic.AtomicReference",
+            "kind": "method",
+            "name": "compareAndSet",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ],
+          "content": "compareAndSet(this, null)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class",
+          "calledFunctionName": "compareAndSet",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 235,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.atomic.AtomicReference",
+            "kind": "method",
+            "name": "compareAndSet",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ],
+          "content": "compareAndSet(this, null)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.atomic.AtomicReference",
+        "kind": "method",
+        "name": "getAndSet",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/usr/lib/jvm/java-17-openjdk-amd64!/modules/java.base/java/util/concurrent/atomic/AtomicReference.class",
+          "calledFunctionName": "getAndSet",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 204,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.atomic.AtomicReference",
+            "kind": "method",
+            "name": "getAndSet",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ],
+          "content": "getAndSet(null)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.reactivestreams.Publisher",
+        "kind": "method",
+        "name": "subscribe",
+        "descriptor": "(Lorg/reactivestreams/Subscriber;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.lifecycle.LiveDataPublisher",
+          "functionName": "subscribe",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 70,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "org.reactivestreams.Publisher",
+            "kind": "method",
+            "name": "subscribe",
+            "descriptor": "(Lorg/reactivestreams/Subscriber;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.reactivestreams.Subscriber",
+        "kind": "method",
+        "name": "onError",
+        "descriptor": "(Ljava/lang/Throwable;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.lifecycle.PublisherLiveData.LiveDataSubscriber",
+          "functionName": "onError",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 221,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "org.reactivestreams.Subscriber",
+            "kind": "method",
+            "name": "onError",
+            "descriptor": "(Ljava/lang/Throwable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.reactivestreams.Subscriber",
+        "kind": "method",
+        "name": "onNext",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/4c8643870698eb511a7e5a0e6976ae68b045668343d07801efe5c2b071da10de/reactive-streams-1.0.0.jar!/org/reactivestreams/Subscriber.class",
+          "calledFunctionName": "onNext",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "org.reactivestreams.Subscriber",
+            "kind": "method",
+            "name": "onNext",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ],
+          "content": "onNext(t)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.reactivestreams.Subscriber",
+        "kind": "method",
+        "name": "onSubscribe",
+        "descriptor": "(Lorg/reactivestreams/Subscription;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "androidx.lifecycle.PublisherLiveData.LiveDataSubscriber",
+          "functionName": "onSubscribe",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 209,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "org.reactivestreams.Subscriber",
+            "kind": "method",
+            "name": "onSubscribe",
+            "descriptor": "(Lorg/reactivestreams/Subscription;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/androidx/lifecycle/LiveDataReactiveStreams.kt"
+          ]
+        }
+      ]
+    }
+  ]
 }

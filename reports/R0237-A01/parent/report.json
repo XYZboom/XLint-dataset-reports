@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:58:44.290000208+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0237-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:08:46.504241836+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0237-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,42 +23,685 @@
       "Platform Argument Passed To Non-Null Kotlin Parameter": 20,
       "Provide Immutable Collection": 4,
       "Missing Nullability Annotation On Java": 4
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 24,
+      "AnchorCount": 9,
+      "UnanchoredIssueCount": 4
     }
   },
   "Issues": {
+    "Missing Nullability Annotation On Java": [
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 170, "startColumn": 41, "anchor": {"language": "java", "owner": "com.github.mvysny.kaributesting.v10.LocatorJ", "kind": "method", "name": "_find", "descriptor": "(Ljava/lang/Object;Ljava/lang/Class;Ljava/util/function/Consumer;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 159, "startColumn": 41, "anchor": {"language": "java", "owner": "com.github.mvysny.kaributesting.v10.LocatorJ", "kind": "method", "name": "_find", "descriptor": "(Ljava/lang/Object;Ljava/lang/Class;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 146, "startColumn": 41, "anchor": {"language": "java", "owner": "com.github.mvysny.kaributesting.v10.LocatorJ", "kind": "method", "name": "_find", "descriptor": "(Ljava/lang/Class;Ljava/util/function/Consumer;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 137, "startColumn": 41, "anchor": {"language": "java", "owner": "com.github.mvysny.kaributesting.v10.LocatorJ", "kind": "method", "name": "_find", "descriptor": "(Ljava/lang/Class;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]}
+    ],
     "Platform Argument Passed To Non-Null Kotlin Parameter": [
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 39, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 171, "startColumn": 49, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 38, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 47, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 37, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 39, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 48, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 41, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 29, "startColumn": 38, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 37, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 49, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 38, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 48, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 48, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 41, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 51, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 48, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 263, "startColumn": 47, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 301, "startColumn": 51, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 38, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]}
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 38, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectNone", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 49, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_find", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "spec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 41, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expect", "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 41, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expect", "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "spec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 29, "startColumn": 38, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_get", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "searchSpec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectOne", "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 263, "startColumn": 47, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectOne", "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 62, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_get", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "searchSpec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 47, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectOne", "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_find", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "spec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectOne", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 229, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectOne", "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "spec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_find", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 313, "startColumn": 51, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expect", "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expect", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 301, "startColumn": 51, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expect", "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 38, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_get", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_get", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_get", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectNone", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_find", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 171, "startColumn": 49, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_find", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 38, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectNone", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "spec -> Unit.INSTANCE"},
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "_expectNone", "parameterIndex": 1, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 206, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "com.github.mvysny.kaributesting.v10", "kind": "method", "name": "_expectNone", "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"], "content": "ss -> Unit.INSTANCE"}
     ],
     "Provide Immutable Collection": [
-      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt", "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 171, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt", "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt", "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt", "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]}
-    ],
-    "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 137, "startColumn": 41, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 170, "startColumn": 41, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 159, "startColumn": 41, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "functionName": "_find", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 146, "startColumn": 41, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"]}
+      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java", "/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt"], "content": "LocatorKt._find(clazz, ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        })"},
+      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 160, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java", "/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt"], "content": "LocatorKt._find(receiver, clazz, spec -> Unit.INSTANCE)"},
+      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java", "/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt"], "content": "LocatorKt._find(clazz, spec -> Unit.INSTANCE)"},
+      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.github.mvysny.kaributesting.v10._find", "useJavaClassFqName": "com.github.mvysny.kaributesting.v10.LocatorJ", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 171, "startColumn": 16, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java", "/karibu-testing-v10/src/main/kotlin/com/github/mvysny/kaributesting/v10/Locator.kt"], "content": "LocatorKt._find(receiver, clazz, ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        })"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+        "kind": "method",
+        "name": "_find",
+        "descriptor": "(Ljava/lang/Class;)Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ",
+          "functionName": "_find",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 137,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Ljava/lang/Class;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+        "kind": "method",
+        "name": "_find",
+        "descriptor": "(Ljava/lang/Class;Ljava/util/function/Consumer;)Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ",
+          "functionName": "_find",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 146,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Ljava/lang/Class;Ljava/util/function/Consumer;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+        "kind": "method",
+        "name": "_find",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Class;)Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ",
+          "functionName": "_find",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 159,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Class;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+        "kind": "method",
+        "name": "_find",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Class;Ljava/util/function/Consumer;)Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.github.mvysny.kaributesting.v10.LocatorJ",
+          "functionName": "_find",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 170,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.github.mvysny.kaributesting.v10.LocatorJ",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Class;Ljava/util/function/Consumer;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.github.mvysny.kaributesting.v10",
+        "kind": "method",
+        "name": "_expectNone",
+        "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectNone",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 183,
+          "startColumn": 38,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectNone",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "spec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectNone",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 193,
+          "startColumn": 38,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectNone",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectNone",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 206,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectNone",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectNone",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 217,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectNone",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.github.mvysny.kaributesting.v10",
+        "kind": "method",
+        "name": "_expectOne",
+        "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectOne",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 229,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectOne",
+            "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "spec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectOne",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 239,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectOne",
+            "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectOne",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 252,
+          "startColumn": 47,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectOne",
+            "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expectOne",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 263,
+          "startColumn": 47,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expectOne",
+            "descriptor": "(Class<T>, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.github.mvysny.kaributesting.v10",
+        "kind": "method",
+        "name": "_expect",
+        "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expect",
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 276,
+          "startColumn": 41,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expect",
+            "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "spec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expect",
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 287,
+          "startColumn": 41,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expect",
+            "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expect",
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 301,
+          "startColumn": 51,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expect",
+            "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_expect",
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 313,
+          "startColumn": 51,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_expect",
+            "descriptor": "(Class<T>, Int, SearchSpec<T>.() -> Unit):Unit"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.github.mvysny.kaributesting.v10",
+        "kind": "method",
+        "name": "_find",
+        "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_find",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 138,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "spec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_find",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 147,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_find",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 160,
+          "startColumn": 49,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "spec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_find",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 171,
+          "startColumn": 49,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_find",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):List<T>"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.github.mvysny.kaributesting.v10",
+        "kind": "method",
+        "name": "_get",
+        "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_get",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 29,
+          "startColumn": 38,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_get",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "searchSpec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_get",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 46,
+          "startColumn": 38,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_get",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_get",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 62,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_get",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "searchSpec -> Unit.INSTANCE"
+        },
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "_get",
+          "parameterIndex": 1,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 79,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.github.mvysny.kaributesting.v10",
+            "kind": "method",
+            "name": "_get",
+            "descriptor": "(Class<T>, SearchSpec<T>.()->Unit):T"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/LocatorJ.java"
+          ],
+          "content": "ss -> {\n            spec.accept(new SearchSpecJ<>(ss));\n            return Unit.INSTANCE;\n        }"
+        }
+      ]
+    }
+  ]
 }

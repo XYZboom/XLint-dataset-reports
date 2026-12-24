@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:46:48.916872232+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0234-A01/fix/checkout/graphql-dgs-spring-boot-micrometer/src/main/kotlin"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:03:47.857010187+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0234-A01/fix/checkout/graphql-dgs-spring-boot-micrometer/src/main/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,73 +22,1526 @@
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 2,
       "Uncertain Nullable Platform Caller": 18,
-      "Uncertain Nullable Platform Expression Usage": 10,
+      "Uncertain Nullable Platform Expression Usage": 12,
       "Ignored Exception": 1,
-      "Kotlin Inherit Java Nullability Inconsistency": 17,
+      "Kotlin Inherit Java Nullability Inconsistency": 16,
       "Optional In Kotlin": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 48,
+      "AnchorCount": 30,
+      "UnanchoredIssueCount": 2
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo.parent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 318, "startColumn": 24, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo.field", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 42, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parentType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 23, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext.operationDefinition", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 198, "startColumn": 31, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 42, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "error.queryPath", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 338, "startColumn": 37, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 198, "startColumn": 31, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "input.query", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 20, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "error", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 346, "startColumn": 37, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 13, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "executionResult.errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 332, "startColumn": 13, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 318, "startColumn": 24, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext.operationDefinition", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 39, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 17, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "error.path", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 346, "startColumn": 37, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "executionContext.executionInput", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 32, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 39, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo.field.singleField", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 42, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecution", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 8, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecuteOperation", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 194, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 95, "startColumn": 8, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "createState", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 30, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecuteOperation", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 193, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "createState", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 81, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecution", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 64, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentDataFetcher", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 122, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 92, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecution", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginValidation", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 8, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentDataFetcher", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginValidation", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 176, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentDataFetcher", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 123, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndices": [2], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 94, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginValidation", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 177, "startColumn": 9, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parentType", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 23, "anchor": {"language": "java", "owner": "graphql.schema.GraphQLTypeUtil", "kind": "method", "name": "unwrapNonNullAs", "descriptor": "(Lgraphql/schema/GraphQLType;)Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parentType"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 39, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters", "kind": "method", "name": "getExecutionContext", "descriptor": "()Lgraphql/execution/ExecutionContext;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionContext"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext.operationDefinition", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 198, "startColumn": 31, "anchor": {"language": "java", "owner": "graphql.execution.ExecutionContext", "kind": "method", "name": "getOperationDefinition", "descriptor": "()Lgraphql/language/OperationDefinition;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionContext.operationDefinition"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo.parent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 318, "startColumn": 24, "anchor": {"language": "java", "owner": "graphql.execution.ExecutionStepInfo", "kind": "method", "name": "getParent", "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionStepInfo.parent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "error.queryPath", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 338, "startColumn": 37, "anchor": {"language": "java", "owner": "graphql.validation.ValidationError", "kind": "method", "name": "getQueryPath", "descriptor": "()Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "error.queryPath"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "executionContext.executionInput", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 292, "startColumn": 32, "anchor": {"language": "java", "owner": "graphql.execution.ExecutionContext", "kind": "method", "name": "getExecutionInput", "descriptor": "()Lgraphql/ExecutionInput;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "executionContext.executionInput"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "error.path", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 346, "startColumn": 37, "anchor": {"language": "java", "owner": "graphql.GraphQLError", "kind": "method", "name": "getPath", "descriptor": "()Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "error.path"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "kind": "method", "name": "beginValidation", "descriptor": "(InstrumentationValidationParameters, InstrumentationState):InstrumentationContext<List<ValidationError>>"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "errors"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext.operationDefinition", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 39, "anchor": {"language": "java", "owner": "graphql.execution.ExecutionContext", "kind": "method", "name": "getOperationDefinition", "descriptor": "()Lgraphql/language/OperationDefinition;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionContext.operationDefinition"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 198, "startColumn": 31, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters", "kind": "method", "name": "getExecutionContext", "descriptor": "()Lgraphql/execution/ExecutionContext;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionContext"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo.field.singleField", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 42, "anchor": {"language": "java", "owner": "graphql.execution.MergedField", "kind": "method", "name": "getSingleField", "descriptor": "()Lgraphql/language/Field;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionStepInfo.field.singleField"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "executionResult.errors", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 332, "startColumn": 13, "anchor": {"language": "java", "owner": "graphql.ExecutionResult", "kind": "method", "name": "getErrors", "descriptor": "()Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "executionResult.errors"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 318, "startColumn": 24, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationFieldParameters", "kind": "method", "name": "getExecutionStepInfo", "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionStepInfo"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "error", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 346, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation.ErrorUtils", "kind": "method", "name": "sanitizeErrorPaths", "descriptor": "(ExecutionResult):Collection<ErrorTagValues>"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "error"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 42, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationFieldParameters", "kind": "method", "name": "getExecutionStepInfo", "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionStepInfo"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "input.query", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 20, "anchor": {"language": "java", "owner": "graphql.ExecutionInput", "kind": "method", "name": "getQuery", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "input.query"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionStepInfo.field", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 42, "anchor": {"language": "java", "owner": "graphql.execution.ExecutionStepInfo", "kind": "method", "name": "getField", "descriptor": "()Lgraphql/execution/MergedField;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionStepInfo.field"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "parameters.executionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 13, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters", "kind": "method", "name": "getExecutionContext", "descriptor": "()Lgraphql/execution/ExecutionContext;"}, "anchorRole": "receiver", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionContext"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/slf4j/Logger!", "expectType": "org/slf4j/Logger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 35, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 23, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Builder) io/micrometer/core/instrument/Timer.Builder!", "expectType": "io/micrometer/core/instrument/Timer.Builder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 17, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/ExecutionContext!", "expectType": "graphql/execution/ExecutionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 54, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 23, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/SimpleInstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 185, "startColumn": 16, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/ExecutionInput!", "expectType": "graphql/ExecutionInput", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 70, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/analysis/QueryComplexityCalculator!", "expectType": "graphql/analysis/QueryComplexityCalculator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 288, "startColumn": 67, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 20, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/SimpleInstrumentationContext<graphql/ExecutionResult!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 16, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/CompletionStage<CapturedType(*)!>!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 150, "startColumn": 21, "anchor": {"language": "java", "owner": "java.util.concurrent.CompletionStage", "kind": "method", "name": "whenComplete", "descriptor": "(Ljava/util/function/BiConsumer;)Ljava/util/concurrent/CompletionStage;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "{\n                    result.whenComplete { _, error ->\n                        recordDataFetcherMetrics(\n                            registry,\n                            sampler,\n                            state,\n                            parameters,\n                            error,\n                            baseTags\n                        )\n                    }\n                }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/ExecutionContext!", "expectType": "graphql/execution/ExecutionContext", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 287, "startColumn": 54, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters", "kind": "method", "name": "getExecutionContext", "descriptor": "()Lgraphql/execution/ExecutionContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionContext"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 20, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext", "kind": "method", "name": "noOp", "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "noOp()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/analysis/QueryComplexityCalculator!", "expectType": "graphql/analysis/QueryComplexityCalculator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 288, "startColumn": 67, "anchor": {"language": "java", "owner": "graphql.analysis.QueryComplexityCalculator.Builder", "kind": "method", "name": "build", "descriptor": "()Lgraphql/analysis/QueryComplexityCalculator;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "QueryComplexityCalculator.newCalculator()\n                .fieldComplexityCalculator(complexityCalculator)\n                .schema(executionContext.graphQLSchema)\n                .document(executionContext.document)\n                .operationName(executionContext.executionInput.operationName)\n                .variables(executionContext.coercedVariables)\n                .build()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 23, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext", "kind": "method", "name": "noOp", "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "return noOp()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/CompletableFuture<graphql/ExecutionResult!>!", "expectType": "java/util/concurrent/CompletableFuture<graphql/ExecutionResult>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 16, "anchor": {"language": "java", "owner": "java.util.concurrent.CompletableFuture", "kind": "method", "name": "completedFuture", "descriptor": "(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "CompletableFuture.completedFuture(executionResult)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/SimpleInstrumentationContext<graphql/ExecutionResult!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 76, "startColumn": 16, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext", "kind": "method", "name": "whenCompleted", "descriptor": "(Ljava/util/function/BiConsumer;)Lgraphql/execution/instrumentation/SimpleInstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "SimpleInstrumentationContext.whenCompleted { result, exc ->\n            val tags = buildList {\n                addAll(tagsProvider.getContextualTags())\n                addAll(tagsProvider.getExecutionTags(state, parameters, result, exc))\n                addAll(state.tags())\n            }\n\n            state.stopTimer(\n                properties.autotime\n                    .builder(GqlMetric.QUERY.key)\n                    .tags(tags)\n            )\n        }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/ExecutionInput!", "expectType": "graphql/ExecutionInput", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 70, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecutionParameters", "kind": "method", "name": "getExecutionInput", "descriptor": "()Lgraphql/ExecutionInput;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "parameters.executionInput"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Builder) io/micrometer/core/instrument/Timer.Builder!", "expectType": "io/micrometer/core/instrument/Timer.Builder", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 17, "anchor": {"language": "java", "owner": "io.micrometer.core.instrument.Timer.Builder", "kind": "method", "name": "tags", "descriptor": "(Ljava/lang/Iterable;)Lio/micrometer/core/instrument/Timer$Builder;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "properties.autotime\n                    .builder(GqlMetric.QUERY.key)\n                    .tags(tags)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/SimpleInstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 185, "startColumn": 16, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext", "kind": "method", "name": "whenCompleted", "descriptor": "(Ljava/util/function/BiConsumer;)Lgraphql/execution/instrumentation/SimpleInstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "SimpleInstrumentationContext.whenCompleted { errors, throwable ->\n            if (errors.isNullOrEmpty() && throwable == null) {\n                state.querySignature = querySignatureRepository.get(document, parameters).getOrNull()\n            }\n        }"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!", "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 23, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext", "kind": "method", "name": "noOp", "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "return noOp()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/slf4j/Logger!", "expectType": "org/slf4j/Logger", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 35, "anchor": {"language": "java", "owner": "org.slf4j.LoggerFactory", "kind": "method", "name": "getLogger", "descriptor": "(Ljava/lang/Class;)Lorg/slf4j/Logger;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "LoggerFactory.getLogger(DgsGraphQLMetricsInstrumentation::class.java)"}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "@EnhancedNullability graphql/ExecutionResult", "propertyName": "result", "upperBound": "@EnhancedNullability graphql/ExecutionResult?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 76, "startColumn": 61, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Sample) io/micrometer/core/instrument/Timer.Sample", "propertyName": "sampler", "upperBound": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Sample) io/micrometer/core/instrument/Timer.Sample?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 146, "startColumn": 13, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "propertyType": "local"}
-    ],
-    "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 166, "startColumn": 17, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentDataFetcher", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "instrumentDataFetcher", "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 92, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "instrumentExecutionResult", "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 93, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "instrumentExecutionResult", "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentDataFetcher", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 123, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "instrumentDataFetcher", "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentExecutionResult", "parameterIndex": 2, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 94, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "instrumentExecutionResult", "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginValidation", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 176, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginValidation", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "instrumentDataFetcher", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 122, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "instrumentDataFetcher", "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginValidation", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 177, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginValidation", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "createState", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 81, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "createState", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationCreateStateParameters;)Lgraphql/execution/instrumentation/InstrumentationState;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecution", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginExecution", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecution", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 64, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginExecution", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "createState", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 30, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "createState", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationCreateStateParameters;)Lgraphql/execution/instrumentation/InstrumentationState;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecution", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 8, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginExecution", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecuteOperation", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 194, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginExecuteOperation", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecuteOperationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginValidation", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 8, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginValidation", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "return", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "functionName": "beginExecuteOperation", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 193, "startColumn": 9, "anchor": {"language": "java", "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation", "kind": "method", "name": "beginExecuteOperation", "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecuteOperationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"}, "anchorRole": "parameter", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"]}
     ],
     "Optional In Kotlin": [
       {"issueName": "Optional In Kotlin", "severity": "code smell", "propertyName": "optQuerySignatureRepository", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 48, "startColumn": 5, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "position": "property", "propertyType": "member"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "@EnhancedNullability graphql/ExecutionResult", "propertyName": "result", "upperBound": "@EnhancedNullability graphql/ExecutionResult?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 76, "startColumn": 61, "anchor": {"language": "kotlin", "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation", "kind": "method", "name": "beginExecution", "descriptor": "(InstrumentationExecutionParameters, InstrumentationState):InstrumentationContext<ExecutionResult>"}, "anchorRole": "property", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "result", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Sample) io/micrometer/core/instrument/Timer.Sample", "propertyName": "sampler", "upperBound": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Sample) io/micrometer/core/instrument/Timer.Sample?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 146, "startColumn": 13, "anchor": {"language": "java", "owner": "io.micrometer.core.instrument.Timer", "kind": "method", "name": "start", "descriptor": "(Lio/micrometer/core/instrument/MeterRegistry;)Lio/micrometer/core/instrument/Timer$Sample;"}, "anchorRole": "property", "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "val sampler = Timer.start(registry)", "propertyType": "local"}
+    ],
+    "Ignored Exception": [
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 166, "startColumn": 17, "affectedFiles": ["/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"], "content": "throw exc"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.ExecutionInput",
+        "kind": "method",
+        "name": "getQuery",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "input.query",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 276,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.ExecutionInput",
+            "kind": "method",
+            "name": "getQuery",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "input.query"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.ExecutionResult",
+        "kind": "method",
+        "name": "getErrors",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "executionResult.errors",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 332,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.ExecutionResult",
+            "kind": "method",
+            "name": "getErrors",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "executionResult.errors"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.GraphQLError",
+        "kind": "method",
+        "name": "getPath",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "error.path",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 346,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.GraphQLError",
+            "kind": "method",
+            "name": "getPath",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "error.path"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.analysis.QueryComplexityCalculator.Builder",
+        "kind": "method",
+        "name": "build",
+        "descriptor": "()Lgraphql/analysis/QueryComplexityCalculator;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/analysis/QueryComplexityCalculator!",
+          "expectType": "graphql/analysis/QueryComplexityCalculator",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 288,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.analysis.QueryComplexityCalculator.Builder",
+            "kind": "method",
+            "name": "build",
+            "descriptor": "()Lgraphql/analysis/QueryComplexityCalculator;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "QueryComplexityCalculator.newCalculator()\n                .fieldComplexityCalculator(complexityCalculator)\n                .schema(executionContext.graphQLSchema)\n                .document(executionContext.document)\n                .operationName(executionContext.executionInput.operationName)\n                .variables(executionContext.coercedVariables)\n                .build()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.ExecutionContext",
+        "kind": "method",
+        "name": "getExecutionInput",
+        "descriptor": "()Lgraphql/ExecutionInput;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "executionContext.executionInput",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 292,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.ExecutionContext",
+            "kind": "method",
+            "name": "getExecutionInput",
+            "descriptor": "()Lgraphql/ExecutionInput;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "executionContext.executionInput"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.ExecutionContext",
+        "kind": "method",
+        "name": "getOperationDefinition",
+        "descriptor": "()Lgraphql/language/OperationDefinition;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionContext.operationDefinition",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 198,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.ExecutionContext",
+            "kind": "method",
+            "name": "getOperationDefinition",
+            "descriptor": "()Lgraphql/language/OperationDefinition;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionContext.operationDefinition"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionContext.operationDefinition",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 200,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.ExecutionContext",
+            "kind": "method",
+            "name": "getOperationDefinition",
+            "descriptor": "()Lgraphql/language/OperationDefinition;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionContext.operationDefinition"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.ExecutionStepInfo",
+        "kind": "method",
+        "name": "getField",
+        "descriptor": "()Lgraphql/execution/MergedField;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionStepInfo.field",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 320,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.ExecutionStepInfo",
+            "kind": "method",
+            "name": "getField",
+            "descriptor": "()Lgraphql/execution/MergedField;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionStepInfo.field"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.ExecutionStepInfo",
+        "kind": "method",
+        "name": "getParent",
+        "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionStepInfo.parent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 318,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.ExecutionStepInfo",
+            "kind": "method",
+            "name": "getParent",
+            "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionStepInfo.parent"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.MergedField",
+        "kind": "method",
+        "name": "getSingleField",
+        "descriptor": "()Lgraphql/language/Field;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionStepInfo.field.singleField",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 320,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.MergedField",
+            "kind": "method",
+            "name": "getSingleField",
+            "descriptor": "()Lgraphql/language/Field;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionStepInfo.field.singleField"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+        "kind": "method",
+        "name": "noOp",
+        "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult!>!",
+          "expectType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+            "kind": "method",
+            "name": "noOp",
+            "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "noOp()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!",
+          "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+            "kind": "method",
+            "name": "noOp",
+            "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "return noOp()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!",
+          "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 183,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+            "kind": "method",
+            "name": "noOp",
+            "descriptor": "()Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "return noOp()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+        "kind": "method",
+        "name": "whenCompleted",
+        "descriptor": "(Ljava/util/function/BiConsumer;)Lgraphql/execution/instrumentation/SimpleInstrumentationContext;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/execution/instrumentation/SimpleInstrumentationContext<graphql/ExecutionResult!>!",
+          "expectType": "graphql/execution/instrumentation/InstrumentationContext<graphql/ExecutionResult>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 76,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+            "kind": "method",
+            "name": "whenCompleted",
+            "descriptor": "(Ljava/util/function/BiConsumer;)Lgraphql/execution/instrumentation/SimpleInstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "SimpleInstrumentationContext.whenCompleted { result, exc ->\n            val tags = buildList {\n                addAll(tagsProvider.getContextualTags())\n                addAll(tagsProvider.getExecutionTags(state, parameters, result, exc))\n                addAll(state.tags())\n            }\n\n            state.stopTimer(\n                properties.autotime\n                    .builder(GqlMetric.QUERY.key)\n                    .tags(tags)\n            )\n        }"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/execution/instrumentation/SimpleInstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>!>!",
+          "expectType": "graphql/execution/instrumentation/InstrumentationContext<kotlin/collections/List<graphql/validation/ValidationError>>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 185,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimpleInstrumentationContext",
+            "kind": "method",
+            "name": "whenCompleted",
+            "descriptor": "(Ljava/util/function/BiConsumer;)Lgraphql/execution/instrumentation/SimpleInstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "SimpleInstrumentationContext.whenCompleted { errors, throwable ->\n            if (errors.isNullOrEmpty() && throwable == null) {\n                state.querySignature = querySignatureRepository.get(document, parameters).getOrNull()\n            }\n        }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+        "kind": "method",
+        "name": "beginExecuteOperation",
+        "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecuteOperationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginExecuteOperation",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 193,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginExecuteOperation",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecuteOperationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginExecuteOperation",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 194,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginExecuteOperation",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecuteOperationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+        "kind": "method",
+        "name": "beginExecution",
+        "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginExecution",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 64,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginExecution",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginExecution",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginExecution",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginExecution",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 66,
+          "startColumn": 8,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginExecution",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+        "kind": "method",
+        "name": "beginValidation",
+        "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginValidation",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 176,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginValidation",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginValidation",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 177,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginValidation",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "beginValidation",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 178,
+          "startColumn": 8,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "beginValidation",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationValidationParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/execution/instrumentation/InstrumentationContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+        "kind": "method",
+        "name": "createState",
+        "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationCreateStateParameters;)Lgraphql/execution/instrumentation/InstrumentationState;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "createState",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 56,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "createState",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationCreateStateParameters;)Lgraphql/execution/instrumentation/InstrumentationState;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "createState",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 56,
+          "startColumn": 81,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "createState",
+            "descriptor": "(Lgraphql/execution/instrumentation/parameters/InstrumentationCreateStateParameters;)Lgraphql/execution/instrumentation/InstrumentationState;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+        "kind": "method",
+        "name": "instrumentDataFetcher",
+        "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "instrumentDataFetcher",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 122,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "instrumentDataFetcher",
+            "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "instrumentDataFetcher",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 123,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "instrumentDataFetcher",
+            "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "instrumentDataFetcher",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 124,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "instrumentDataFetcher",
+            "descriptor": "(Lgraphql/schema/DataFetcher;Lgraphql/execution/instrumentation/parameters/InstrumentationFieldFetchParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Lgraphql/schema/DataFetcher;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+        "kind": "method",
+        "name": "instrumentExecutionResult",
+        "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "instrumentExecutionResult",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 92,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "instrumentExecutionResult",
+            "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "instrumentExecutionResult",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 93,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "instrumentExecutionResult",
+            "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+          "functionName": "instrumentExecutionResult",
+          "parameterIndex": 2,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 94,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.SimplePerformantInstrumentation",
+            "kind": "method",
+            "name": "instrumentExecutionResult",
+            "descriptor": "(Lgraphql/ExecutionResult;Lgraphql/execution/instrumentation/parameters/InstrumentationExecutionParameters;Lgraphql/execution/instrumentation/InstrumentationState;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters",
+        "kind": "method",
+        "name": "getExecutionContext",
+        "descriptor": "()Lgraphql/execution/ExecutionContext;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionContext",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 197,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters",
+            "kind": "method",
+            "name": "getExecutionContext",
+            "descriptor": "()Lgraphql/execution/ExecutionContext;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionContext"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionContext",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 198,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters",
+            "kind": "method",
+            "name": "getExecutionContext",
+            "descriptor": "()Lgraphql/execution/ExecutionContext;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionContext"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionContext",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 200,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters",
+            "kind": "method",
+            "name": "getExecutionContext",
+            "descriptor": "()Lgraphql/execution/ExecutionContext;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionContext"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/execution/ExecutionContext!",
+          "expectType": "graphql/execution/ExecutionContext",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 287,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecuteOperationParameters",
+            "kind": "method",
+            "name": "getExecutionContext",
+            "descriptor": "()Lgraphql/execution/ExecutionContext;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionContext"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecutionParameters",
+        "kind": "method",
+        "name": "getExecutionInput",
+        "descriptor": "()Lgraphql/ExecutionInput;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "graphql/ExecutionInput!",
+          "expectType": "graphql/ExecutionInput",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 70,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationExecutionParameters",
+            "kind": "method",
+            "name": "getExecutionInput",
+            "descriptor": "()Lgraphql/ExecutionInput;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionInput"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.execution.instrumentation.parameters.InstrumentationFieldParameters",
+        "kind": "method",
+        "name": "getExecutionStepInfo",
+        "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionStepInfo",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 318,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationFieldParameters",
+            "kind": "method",
+            "name": "getExecutionStepInfo",
+            "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionStepInfo"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parameters.executionStepInfo",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 320,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.execution.instrumentation.parameters.InstrumentationFieldParameters",
+            "kind": "method",
+            "name": "getExecutionStepInfo",
+            "descriptor": "()Lgraphql/execution/ExecutionStepInfo;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parameters.executionStepInfo"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.schema.GraphQLTypeUtil",
+        "kind": "method",
+        "name": "unwrapNonNullAs",
+        "descriptor": "(Lgraphql/schema/GraphQLType;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "parentType",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 320,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.schema.GraphQLTypeUtil",
+            "kind": "method",
+            "name": "unwrapNonNullAs",
+            "descriptor": "(Lgraphql/schema/GraphQLType;)Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "parentType"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "graphql.validation.ValidationError",
+        "kind": "method",
+        "name": "getQueryPath",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "error.queryPath",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 338,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "graphql.validation.ValidationError",
+            "kind": "method",
+            "name": "getQueryPath",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "error.queryPath"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.micrometer.core.instrument.Timer.Builder",
+        "kind": "method",
+        "name": "tags",
+        "descriptor": "(Ljava/lang/Iterable;)Lio/micrometer/core/instrument/Timer$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Builder) io/micrometer/core/instrument/Timer.Builder!",
+          "expectType": "io/micrometer/core/instrument/Timer.Builder",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 84,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "io.micrometer.core.instrument.Timer.Builder",
+            "kind": "method",
+            "name": "tags",
+            "descriptor": "(Ljava/lang/Iterable;)Lio/micrometer/core/instrument/Timer$Builder;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "properties.autotime\n                    .builder(GqlMetric.QUERY.key)\n                    .tags(tags)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "io.micrometer.core.instrument.Timer",
+        "kind": "method",
+        "name": "start",
+        "descriptor": "(Lio/micrometer/core/instrument/MeterRegistry;)Lio/micrometer/core/instrument/Timer$Sample;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Sample) io/micrometer/core/instrument/Timer.Sample",
+          "propertyName": "sampler",
+          "upperBound": "Enhanced for warning(@EnhancedNullability io/micrometer/core/instrument/Timer.Sample) io/micrometer/core/instrument/Timer.Sample?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 146,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "io.micrometer.core.instrument.Timer",
+            "kind": "method",
+            "name": "start",
+            "descriptor": "(Lio/micrometer/core/instrument/MeterRegistry;)Lio/micrometer/core/instrument/Timer$Sample;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "val sampler = Timer.start(registry)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.CompletableFuture",
+        "kind": "method",
+        "name": "completedFuture",
+        "descriptor": "(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/concurrent/CompletableFuture<graphql/ExecutionResult!>!",
+          "expectType": "java/util/concurrent/CompletableFuture<graphql/ExecutionResult>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.CompletableFuture",
+            "kind": "method",
+            "name": "completedFuture",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/concurrent/CompletableFuture;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "CompletableFuture.completedFuture(executionResult)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.CompletionStage",
+        "kind": "method",
+        "name": "whenComplete",
+        "descriptor": "(Ljava/util/function/BiConsumer;)Ljava/util/concurrent/CompletionStage;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/concurrent/CompletionStage<CapturedType(*)!>!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 150,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.CompletionStage",
+            "kind": "method",
+            "name": "whenComplete",
+            "descriptor": "(Ljava/util/function/BiConsumer;)Ljava/util/concurrent/CompletionStage;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "{\n                    result.whenComplete { _, error ->\n                        recordDataFetcherMetrics(\n                            registry,\n                            sampler,\n                            state,\n                            parameters,\n                            error,\n                            baseTags\n                        )\n                    }\n                }"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.slf4j.LoggerFactory",
+        "kind": "method",
+        "name": "getLogger",
+        "descriptor": "(Ljava/lang/Class;)Lorg/slf4j/Logger;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/slf4j/Logger!",
+          "expectType": "org/slf4j/Logger",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "org.slf4j.LoggerFactory",
+            "kind": "method",
+            "name": "getLogger",
+            "descriptor": "(Ljava/lang/Class;)Lorg/slf4j/Logger;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "LoggerFactory.getLogger(DgsGraphQLMetricsInstrumentation::class.java)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation.ErrorUtils",
+        "kind": "method",
+        "name": "sanitizeErrorPaths",
+        "descriptor": "(ExecutionResult):Collection<ErrorTagValues>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "error",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 346,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation.ErrorUtils",
+            "kind": "method",
+            "name": "sanitizeErrorPaths",
+            "descriptor": "(ExecutionResult):Collection<ErrorTagValues>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "error"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+        "kind": "method",
+        "name": "beginExecution",
+        "descriptor": "(InstrumentationExecutionParameters, InstrumentationState):InstrumentationContext<ExecutionResult>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "@EnhancedNullability graphql/ExecutionResult",
+          "propertyName": "result",
+          "upperBound": "@EnhancedNullability graphql/ExecutionResult?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 61,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+            "kind": "method",
+            "name": "beginExecution",
+            "descriptor": "(InstrumentationExecutionParameters, InstrumentationState):InstrumentationContext<ExecutionResult>"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "result",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+        "kind": "method",
+        "name": "beginValidation",
+        "descriptor": "(InstrumentationValidationParameters, InstrumentationState):InstrumentationContext<List<ValidationError>>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "errors",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 186,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.netflix.graphql.dgs.metrics.micrometer.DgsGraphQLMetricsInstrumentation",
+            "kind": "method",
+            "name": "beginValidation",
+            "descriptor": "(InstrumentationValidationParameters, InstrumentationState):InstrumentationContext<List<ValidationError>>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/netflix/graphql/dgs/metrics/micrometer/DgsGraphQLMetricsInstrumentation.kt"
+          ],
+          "content": "errors"
+        }
+      ]
+    }
+  ]
 }

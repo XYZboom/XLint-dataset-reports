@@ -1,17 +1,17 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:52:40.432430525+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-_4bsijz1/R0215-A01/fix/checkout/android-client-common/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:57:57.226656657+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0215-A01/fix/checkout/android-client-common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
-      "classNumber": "2",
-      "fileNumber": "2",
-      "functionNumber": "19",
-      "lineNumber": "508",
-      "propertyNumber": "55"
+      "classNumber": "1",
+      "fileNumber": "1",
+      "functionNumber": "6",
+      "lineNumber": "236",
+      "propertyNumber": "24"
     },
     "JavaStatistics": {
       "classNumber": "0",
@@ -20,74 +20,336 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 6,
-      "Complex Kotlin Function": 2,
-      "Uncertain Nullable Platform Caller": 23,
-      "Uncertain Nullable Platform Expression Usage": 2,
-      "Unused Import": 6,
-      "Implicit Single Expression Function": 2,
-      "Non JVM Static Companion Function": 4
+      "Complex Kotlin Function": 1,
+      "Uncertain Nullable Platform Type In Property": 3,
+      "Uncertain Nullable Platform Caller": 21,
+      "Unused Import": 3,
+      "Implicit Single Expression Function": 1,
+      "Non JVM Static Companion Function": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 10,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 20
     }
   },
   "Issues": {
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "unknown function name(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 132, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ProviderChangedWorker.Companion.removePersistentListener(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 96, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ProviderChangedWorker.Companion.addPersistentListener(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 84, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.Companion.cancelPeriodic()", "layer": "MEMBER", "startLine": 86, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "provider", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 189, "startColumn": 77, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "provider", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 21, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 41, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 41, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "preferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 113, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "provider", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 187, "startColumn": 54, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "provider", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 233, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "artwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 244, "startColumn": 34, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "preferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 99, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "persistentListeners", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 225, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "preferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "persistentListeners", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 101, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "persistentListeners", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "preferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 39, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "preferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 41, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ProviderContract", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "ProviderContract"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 158, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "com.google.android.apps.muzei.api.provider.Artwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "com.google.android.apps.muzei.api.provider.Artwork"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "recentArtworkIds", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 170, "startColumn": 29, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork", "kind": "property", "name": "recentArtworkIds"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "recentArtworkIds"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ProviderContract.Artwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "ProviderContract.Artwork"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "providerArtwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 224, "startColumn": 39, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork", "kind": "property", "name": "providerArtwork"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "providerArtwork"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "recentArtworkIds", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 179, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork", "kind": "property", "name": "recentArtworkIds"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "recentArtworkIds"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "providerArtwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 217, "startColumn": 65, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork", "kind": "property", "name": "providerArtwork"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "providerArtwork"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "providerArtwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 222, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork", "kind": "property", "name": "providerArtwork"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "providerArtwork"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 102, "startColumn": 13, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "com.google.android.apps.muzei.api.provider", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "com.google.android.apps.muzei.api.provider"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 37, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "com.google.android.apps.muzei.api", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 31, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "com.google.android.apps.muzei.api"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "RecentArtworkIdsConverter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 111, "startColumn": 40, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "RecentArtworkIdsConverter"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MuzeiArtProvider", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 26, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "MuzeiArtProvider"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "recentArtworkIds", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 169, "startColumn": 32, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork", "kind": "property", "name": "recentArtworkIds"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "recentArtworkIds"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 29, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "BuildConfig", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 186, "startColumn": 41, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "BuildConfig"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "providerArtwork", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 223, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork", "kind": "property", "name": "providerArtwork"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "providerArtwork"}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/net/Uri", "propertyName": "artworkUri", "upperBound": "android/net/Uri?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 217, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: getContentUri, [com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri, com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri]", "propertyName": "contentUri", "upperBound": "ERROR CLASS: Ambiguity: getContentUri, [com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri, com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 105, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/net/Uri", "propertyName": "artworkUri", "upperBound": "android/net/Uri?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 259, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer argument for type parameter T", "propertyName": "provider", "upperBound": "ERROR CLASS: Cannot infer argument for type parameter T", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 184, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: component1, [kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1]", "propertyName": "componentName", "upperBound": "ERROR CLASS: Ambiguity: component1, [kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 100, "startColumn": 14, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: getContentUri, [com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri, com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri]", "propertyName": "contentUri", "upperBound": "ERROR CLASS: Ambiguity: getContentUri, [com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri, com/google/android/apps/muzei/api/provider/MuzeiArtProvider.getContentUri]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 189, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"], "propertyType": "local"}
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.Companion.cancelPeriodic()", "layer": "MEMBER", "startLine": 86, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "fun cancelPeriodic() {\n            val workManager = WorkManager.getInstance() ?: return\n            workManager.cancelAllWorkByTag(PERIODIC_TAG)\n        }"}
     ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.doWork()", "layer": "MEMBER", "valueParamList": [], "startLine": 92, "startColumn": 5, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ProviderChangedWorker.doWork()", "layer": "MEMBER", "valueParamList": [], "startLine": 170, "startColumn": 5, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]}
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 21, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork()", "layer": "MEMBER", "valueParamList": [], "startLine": 98, "startColumn": 5, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.google.android.apps.muzei.room.MuzeiDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 43, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.work.Worker"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 35, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.HashSet"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 47, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.work.Worker"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.Random"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 50, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.google.android.apps.muzei.room.MuzeiDatabase"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 40, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.work.Worker"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 103, "startColumn": 17, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: getContentUri", "propertyName": "contentUri", "upperBound": "ERROR CLASS: Unresolved name: getContentUri", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 105, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork", "kind": "property", "name": "contentUri"}, "anchorRole": "property", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "val contentUri = MuzeiArtProvider.getContentUri(applicationContext, componentName)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/net/Uri", "propertyName": "artworkUri", "upperBound": "android/net/Uri?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 217, "startColumn": 9, "anchor": {"language": "java", "owner": "android.content.ContentUris", "kind": "method", "name": "withAppendedId", "descriptor": "(Landroid/net/Uri;J)Landroid/net/Uri;"}, "anchorRole": "property", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "val artworkUri = ContentUris.withAppendedId(contentUri, providerArtwork.id)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: component1, [kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1]", "propertyName": "componentName", "upperBound": "ERROR CLASS: Ambiguity: component1, [kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 100, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "property", "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "componentName", "propertyType": "local"}
     ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ProviderChangedWorker.handleProviderChange(tag)", "layer": "MEMBER", "valueParamList": ["tag"], "startLine": 182, "startColumn": 5, "affectedFiles": ["/com/google/android/apps/muzei/sync/ProviderChangedWorker.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 21, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork()", "layer": "MEMBER", "valueParamList": [], "startLine": 98, "startColumn": 5, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"]}
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.doWork()", "layer": "MEMBER", "valueParamList": [], "startLine": 92, "startColumn": 5, "affectedFiles": ["/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"], "content": "override fun doWork() = runBlocking(singleThreadContext) {\n        // Throttle artwork loads\n        delay(ARTWORK_LOAD_THROTTLE)\n        loadArtwork()\n    }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.ContentUris",
+        "kind": "method",
+        "name": "withAppendedId",
+        "descriptor": "(Landroid/net/Uri;J)Landroid/net/Uri;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/net/Uri",
+          "propertyName": "artworkUri",
+          "upperBound": "android/net/Uri?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 217,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.ContentUris",
+            "kind": "method",
+            "name": "withAppendedId",
+            "descriptor": "(Landroid/net/Uri;J)Landroid/net/Uri;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "val artworkUri = ContentUris.withAppendedId(contentUri, providerArtwork.id)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Ambiguity: component1, [kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1]",
+          "propertyName": "componentName",
+          "upperBound": "ERROR CLASS: Ambiguity: component1, [kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1, kotlin/collections/component1]",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 100,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "componentName",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork",
+        "kind": "property",
+        "name": "providerArtwork"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "providerArtwork",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 217,
+          "startColumn": 65,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork",
+            "kind": "property",
+            "name": "providerArtwork"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "providerArtwork"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "providerArtwork",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 222,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork",
+            "kind": "property",
+            "name": "providerArtwork"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "providerArtwork"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "providerArtwork",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 223,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork",
+            "kind": "property",
+            "name": "providerArtwork"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "providerArtwork"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "providerArtwork",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 224,
+          "startColumn": 39,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.checkForValidArtwork",
+            "kind": "property",
+            "name": "providerArtwork"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "providerArtwork"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork",
+        "kind": "property",
+        "name": "contentUri"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: getContentUri",
+          "propertyName": "contentUri",
+          "upperBound": "ERROR CLASS: Unresolved name: getContentUri",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 105,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork",
+            "kind": "property",
+            "name": "contentUri"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "val contentUri = MuzeiArtProvider.getContentUri(applicationContext, componentName)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork",
+        "kind": "property",
+        "name": "recentArtworkIds"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "recentArtworkIds",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 169,
+          "startColumn": 32,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork",
+            "kind": "property",
+            "name": "recentArtworkIds"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "recentArtworkIds"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "recentArtworkIds",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 170,
+          "startColumn": 29,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork",
+            "kind": "property",
+            "name": "recentArtworkIds"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "recentArtworkIds"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "recentArtworkIds",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 179,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.sync.ArtworkLoadWorker.loadArtwork",
+            "kind": "property",
+            "name": "recentArtworkIds"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/sync/ArtworkLoadWorker.kt"
+          ],
+          "content": "recentArtworkIds"
+        }
+      ]
+    }
+  ]
 }

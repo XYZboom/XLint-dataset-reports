@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:59:13.327852732+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0271-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:26:41.117667506+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0271-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -26,34 +26,339 @@
       "Implicit Single Expression Function": 1,
       "Nullable Passed To Platform Parameter": 2,
       "Kotlin Inherit Java Nullability Inconsistency": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 10,
+      "AnchorCount": 7,
+      "UnanchoredIssueCount": 4
     }
   },
   "Issues": {
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-gradle-home-legacy-1884546/caches/transforms-2/files-2.1/ea4ef36ba06839bf34ab43ad49ad830b/jetified-timber-4.7.1-api.jar!/timber/log/Timber.class", "calledFunctionName": "e", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 126, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-gradle-home-legacy-1884546/caches/transforms-2/files-2.1/ea4ef36ba06839bf34ab43ad49ad830b/jetified-timber-4.7.1-api.jar!/timber/log/Timber.class", "calledFunctionName": "e", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 64, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/566bca1039fdefa7d230217be8827129fbec83ca6218183eaf04aeb22510cf7b/timber-4.7.1-71bf046fe9-classes.jar!/timber/log/Timber.class", "calledFunctionName": "e", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 64, "anchor": {"language": "java", "owner": "timber.log.Timber", "kind": "method", "name": "e", "descriptor": "(Ljava/lang/Throwable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "e(t)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/566bca1039fdefa7d230217be8827129fbec83ca6218183eaf04aeb22510cf7b/timber-4.7.1-71bf046fe9-classes.jar!/timber/log/Timber.class", "calledFunctionName": "e", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 126, "anchor": {"language": "java", "owner": "timber.log.Timber", "kind": "method", "name": "e", "descriptor": "(Ljava/lang/Throwable;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "e(t)"}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 77, "startColumn": 115, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 91, "startColumn": 23, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 77, "startColumn": 105, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 83, "startColumn": 45, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 111, "startColumn": 9, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 36, "startColumn": 44, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
-    ],
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.tasks.ui.TaskListViewModel", "functionName": "onChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 122, "startColumn": 28, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 77, "startColumn": 105, "anchor": {"language": "kotlin", "owner": "org.tasks.ui.TaskListViewModel", "kind": "property", "name": "filter", "descriptor": "Filter?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "filter!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 83, "startColumn": 45, "anchor": {"language": "kotlin", "owner": "org.tasks.ui.TaskListViewModel", "kind": "property", "name": "filter", "descriptor": "Filter?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "filter!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 77, "startColumn": 115, "anchor": {"language": "kotlin", "owner": "org.tasks.ui.TaskListViewModel", "kind": "method", "name": "performNonPagedQuery", "descriptor": "(SubtaskInfo):Unit"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "s!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 36, "startColumn": 44, "anchor": {"language": "kotlin", "owner": "org.tasks.ui.TaskListViewModel", "kind": "property", "name": "filter", "descriptor": "Filter?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "this.filter!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 91, "startColumn": 23, "anchor": {"language": "java", "owner": "androidx.lifecycle.LiveData", "kind": "method", "name": "getValue", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "tasks.value!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 111, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "org.tasks.ui.TaskListViewModel", "kind": "property", "name": "internal", "descriptor": "LiveData<PagedList<TaskContainer>>?"}, "anchorRole": "base", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "internal!!"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.reactivex.disposables.CompositeDisposable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 15, "startColumn": 1, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.sqlite.db.SimpleSQLiteQuery"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 7, "startColumn": 1, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.paging.LivePagedListBuilder"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int", "expectType": "@EnhancedNullability kotlin/Int?", "smartCastedActualType": "kotlin.Int?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 95, "startColumn": 43, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "org.tasks.ui.TaskListViewModel", "functionName": "onChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 122, "startColumn": 28, "anchor": {"language": "java", "owner": "androidx.lifecycle.Observer", "kind": "method", "name": "onChanged", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
     ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.ui.TaskListViewModel.performNonPagedQuery(subtasks)", "layer": "MEMBER", "valueParamList": ["subtasks"], "startLine": 75, "startColumn": 5, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.ui.TaskListViewModel.performNonPagedQuery(subtasks)", "layer": "MEMBER", "valueParamList": ["subtasks"], "startLine": 75, "startColumn": 5, "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "private fun performNonPagedQuery(subtasks: SubtaskInfo) =\n            disposable.add(\n                    Single.fromCallable { taskDao.fetchTasks({ s: SubtaskInfo? -> getQuery(preferences, filter!!, s!!) }, subtasks) }\n                            .subscribeOn(Schedulers.io())\n                            .observeOn(AndroidSchedulers.mainThread())\n                            .subscribe({ value: List<TaskContainer> -> tasks.postValue(value) }) { t: Throwable? -> Timber.e(t) })"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Int", "expectType": "@EnhancedNullability kotlin/Int?", "smartCastedActualType": "kotlin.Int?", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 95, "startColumn": 43, "anchor": {"language": "java", "owner": "androidx.paging.PagedList", "kind": "method", "name": "getLastKey", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "expression", "affectedFiles": ["/org/tasks/ui/TaskListViewModel.kt"], "content": "lastKey as Int?"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.LiveData",
+        "kind": "method",
+        "name": "getValue",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 91,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.LiveData",
+            "kind": "method",
+            "name": "getValue",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "tasks.value!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.lifecycle.Observer",
+        "kind": "method",
+        "name": "onChanged",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "org.tasks.ui.TaskListViewModel",
+          "functionName": "onChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 122,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.lifecycle.Observer",
+            "kind": "method",
+            "name": "onChanged",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.paging.PagedList",
+        "kind": "method",
+        "name": "getLastKey",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Int",
+          "expectType": "@EnhancedNullability kotlin/Int?",
+          "smartCastedActualType": "kotlin.Int?",
+          "confidenceLevel": "LOW",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.paging.PagedList",
+            "kind": "method",
+            "name": "getLastKey",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "expression",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "lastKey as Int?"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "timber.log.Timber",
+        "kind": "method",
+        "name": "e",
+        "descriptor": "(Ljava/lang/Throwable;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/566bca1039fdefa7d230217be8827129fbec83ca6218183eaf04aeb22510cf7b/timber-4.7.1-71bf046fe9-classes.jar!/timber/log/Timber.class",
+          "calledFunctionName": "e",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 64,
+          "anchor": {
+            "language": "java",
+            "owner": "timber.log.Timber",
+            "kind": "method",
+            "name": "e",
+            "descriptor": "(Ljava/lang/Throwable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "e(t)"
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/566bca1039fdefa7d230217be8827129fbec83ca6218183eaf04aeb22510cf7b/timber-4.7.1-71bf046fe9-classes.jar!/timber/log/Timber.class",
+          "calledFunctionName": "e",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 80,
+          "startColumn": 126,
+          "anchor": {
+            "language": "java",
+            "owner": "timber.log.Timber",
+            "kind": "method",
+            "name": "e",
+            "descriptor": "(Ljava/lang/Throwable;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "e(t)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.ui.TaskListViewModel",
+        "kind": "method",
+        "name": "performNonPagedQuery",
+        "descriptor": "(SubtaskInfo):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 77,
+          "startColumn": 115,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.ui.TaskListViewModel",
+            "kind": "method",
+            "name": "performNonPagedQuery",
+            "descriptor": "(SubtaskInfo):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "s!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.ui.TaskListViewModel",
+        "kind": "property",
+        "name": "filter",
+        "descriptor": "Filter?"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 36,
+          "startColumn": 44,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.ui.TaskListViewModel",
+            "kind": "property",
+            "name": "filter",
+            "descriptor": "Filter?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "this.filter!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 77,
+          "startColumn": 105,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.ui.TaskListViewModel",
+            "kind": "property",
+            "name": "filter",
+            "descriptor": "Filter?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "filter!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 83,
+          "startColumn": 45,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.ui.TaskListViewModel",
+            "kind": "property",
+            "name": "filter",
+            "descriptor": "Filter?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "filter!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.tasks.ui.TaskListViewModel",
+        "kind": "property",
+        "name": "internal",
+        "descriptor": "LiveData<PagedList<TaskContainer>>?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 111,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.tasks.ui.TaskListViewModel",
+            "kind": "property",
+            "name": "internal",
+            "descriptor": "LiveData<PagedList<TaskContainer>>?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/org/tasks/ui/TaskListViewModel.kt"
+          ],
+          "content": "internal!!"
+        }
+      ]
+    }
+  ]
 }

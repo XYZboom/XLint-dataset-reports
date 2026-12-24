@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:42:41.853108196+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0204-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:51:42.800355082+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0204-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,17 +21,246 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 7
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 7,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "get", "parameterIndex": 0, "parameterName": "key", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 29, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "copy", "parameterIndex": 0, "parameterName": "source", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 42, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "put", "parameterIndex": 0, "parameterName": "key", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 25, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "toMap", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 45, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "copy", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 17, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "put", "parameterIndex": 1, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 37, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "mMap", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 41, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "copy", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 17, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "method", "name": "copy", "descriptor": "(Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "toMap", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 45, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "method", "name": "toMap", "descriptor": "()Ljava/util/Map;"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "put", "parameterIndex": 0, "parameterName": "key", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 25, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "method", "name": "put", "descriptor": "(Ljava/lang/Class;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "get", "parameterIndex": 0, "parameterName": "key", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 41, "startColumn": 29, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "copy", "parameterIndex": 0, "parameterName": "source", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "method", "name": "copy", "descriptor": "(Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "put", "parameterIndex": 1, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 37, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "method", "name": "put", "descriptor": "(Ljava/lang/Class;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.TreeProps", "functionName": "mMap", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.TreeProps", "kind": "field", "name": "mMap", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/TreeProps.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.TreeProps",
+        "kind": "field",
+        "name": "mMap",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "mMap",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 34,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "field",
+            "name": "mMap",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.TreeProps",
+        "kind": "method",
+        "name": "copy",
+        "descriptor": "(Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "copy",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "method",
+            "name": "copy",
+            "descriptor": "(Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "copy",
+          "parameterIndex": 0,
+          "parameterName": "source",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "method",
+            "name": "copy",
+            "descriptor": "(Lcom/facebook/litho/TreeProps;)Lcom/facebook/litho/TreeProps;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.TreeProps",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "get",
+          "parameterIndex": 0,
+          "parameterName": "key",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 41,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/Class;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.TreeProps",
+        "kind": "method",
+        "name": "put",
+        "descriptor": "(Ljava/lang/Class;Ljava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "put",
+          "parameterIndex": 0,
+          "parameterName": "key",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/lang/Class;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "put",
+          "parameterIndex": 1,
+          "parameterName": "value",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/lang/Class;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.TreeProps",
+        "kind": "method",
+        "name": "toMap",
+        "descriptor": "()Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.TreeProps",
+          "functionName": "toMap",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 45,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.TreeProps",
+            "kind": "method",
+            "name": "toMap",
+            "descriptor": "()Ljava/util/Map;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/TreeProps.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

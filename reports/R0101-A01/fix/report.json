@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:23:20.641342950+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0101-A01/fix/checkout/pump/equil/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:19:15.811061147+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0101-A01/fix/checkout/pump/equil/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,67 +21,1151 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Expression Usage": 6,
       "Uncertain Nullable Platform Caller": 5,
+      "Uncertain Nullable Platform Expression Usage": 6,
       "Unused Import": 1,
-      "Non-Null Assertion On Nullable Type": 3,
       "Use When Instead Of Cascade If": 2,
+      "Non-Null Assertion On Nullable Type": 3,
       "Nullable Passed To Platform Parameter": 7,
       "Kotlin Inherit Java Nullability Inconsistency": 11
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 33,
+      "AnchorCount": 27,
+      "UnanchoredIssueCount": 3
     }
   },
   "Issues": {
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 265, "startColumn": 9, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "if (isConnected && baseCmd.isPairStep) {\n            ready()\n        } else if (isConnected) {\n            preCmd?.let { preCmd ->\n                baseCmd.setRunCode(preCmd.getRunCode())\n                baseCmd.setRunPwd(preCmd.getRunPwd())\n                nextCmd2()\n            }\n        } else {\n            findEquil(mac)\n            handler.sendEmptyMessageDelayed(TIME_OUT_CONNECT_WHAT, baseCmd.connectTimeOut.toLong())\n        }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 117, "startColumn": 17, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "if (i2 == BluetoothProfile.STATE_CONNECTED) {\n                    isConnected = true\n                    equilManager.bluetoothConnectionState = BluetoothConnectionState.CONNECTED\n                    handler.removeMessages(TIME_OUT_CONNECT_WHAT)\n                    bluetoothGatt?.discoverServices()\n                    updateCmdStatus(ResolvedResult.FAILURE)\n                    //                    rxBus.send(new EventPumpStatusChanged(EventPumpStatusChanged.Status.CONNECTED));\n                } else if (i2 == BluetoothProfile.STATE_DISCONNECTED) {\n                    bleConnectErrorForResult()\n                    disconnect()\n                }"}
+    ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/bluetooth/BluetoothGatt.class", "calledFunctionName": "writeCharacteristic", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 44, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/bluetooth/BluetoothDevice.class", "calledFunctionName": "connectGatt", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 248, "startColumn": 88, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/bluetooth/BluetoothGatt.class", "calledFunctionName": "writeDescriptor", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 55, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/bluetooth/le/ScanFilter.class", "calledFunctionName": "setDeviceAddress", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 393, "startColumn": 44, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-34/android.jar!/android/bluetooth/BluetoothGatt.class", "calledFunctionName": "setCharacteristicNotification", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 63, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-ut0mns0r/R0101-A01/fix/checkout/pump/equil/src/main/java/app/aaps/pump/equil/manager/Utils.java", "calledFunctionName": "bytesToHex", "calledFunctionStartLine": 150, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 321, "startColumn": 36, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-ut0mns0r/R0101-A01/fix/checkout/pump/equil/src/main/java/app/aaps/pump/equil/manager/command/BaseCmd.java", "calledFunctionName": "decodeEquilPacket", "calledFunctionStartLine": 57, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 323, "startColumn": 51, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0101-A01/fix/checkout/pump/equil/src/main/java/app/aaps/pump/equil/manager/Utils.java", "calledFunctionName": "bytesToHex", "calledFunctionStartLine": 150, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 321, "startColumn": 36, "anchor": {"language": "java", "owner": "app.aaps.pump.equil.manager.Utils", "kind": "method", "name": "bytesToHex", "descriptor": "([B)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "bytesToHex(buffer)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothDevice.class", "calledFunctionName": "connectGatt", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 248, "startColumn": 88, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothDevice", "kind": "method", "name": "connectGatt", "descriptor": "(Landroid/content/Context;ZLandroid/bluetooth/BluetoothGattCallback;I)Landroid/bluetooth/BluetoothGatt;"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "connectGatt(context, false, mGattCallback, BluetoothDevice.TRANSPORT_LE)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothGatt.class", "calledFunctionName": "writeDescriptor", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 55, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGatt", "kind": "method", "name": "writeDescriptor", "descriptor": "(Landroid/bluetooth/BluetoothGattDescriptor;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "writeDescriptor(descriptor)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothGatt.class", "calledFunctionName": "setCharacteristicNotification", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 63, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGatt", "kind": "method", "name": "setCharacteristicNotification", "descriptor": "(Landroid/bluetooth/BluetoothGattCharacteristic;Z)Z"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "setCharacteristicNotification(notifyChara, true)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0101-A01/fix/checkout/pump/equil/src/main/java/app/aaps/pump/equil/manager/command/BaseCmd.java", "calledFunctionName": "decodeEquilPacket", "calledFunctionStartLine": 57, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 323, "startColumn": 51, "anchor": {"language": "java", "owner": "app.aaps.pump.equil.manager.command.BaseCmd", "kind": "method", "name": "decodeEquilPacket", "descriptor": "([B)Lapp/aaps/pump/equil/manager/EquilResponse;"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "decodeEquilPacket(buffer)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothGatt.class", "calledFunctionName": "writeCharacteristic", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 44, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGatt", "kind": "method", "name": "writeCharacteristic", "descriptor": "(Landroid/bluetooth/BluetoothGattCharacteristic;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "writeCharacteristic(writeChara)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/le/ScanFilter.class", "calledFunctionName": "setDeviceAddress", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 393, "startColumn": 44, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanFilter.Builder", "kind": "method", "name": "setDeviceAddress", "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/le/ScanFilter$Builder;"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "setDeviceAddress(macAddress)"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicWrite", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 146, "startColumn": 48, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onConnectionStateChange", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 50, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onScanResult", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 405, "startColumn": 54, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicWrite", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 146, "startColumn": 69, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicRead", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 155, "startColumn": 47, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onDescriptorWrite", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 58, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicRead", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 155, "startColumn": 68, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicChanged", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 159, "startColumn": 71, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicChanged", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 159, "startColumn": 50, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onDescriptorWrite", "parameterIndices": [1], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 79, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onServicesDiscovered", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 131, "startColumn": 47, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/ScanFilter!", "expectType": "@EnhancedNullability android/bluetooth/le/ScanFilter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 394, "startColumn": 28, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/ScanSettings!", "expectType": "android/bluetooth/le/ScanSettings", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 401, "startColumn": 16, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 36, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/os/Looper!", "expectType": "@EnhancedNullability android/os/Looper", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 38, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/os/Looper!", "expectType": "@EnhancedNullability android/os/Looper", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 341, "startColumn": 45, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 260, "startColumn": 36, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 282, "startColumn": 32, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 410, "startColumn": 64, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 283, "startColumn": 31, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
-    ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 25, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "equilResponse.send[indexData]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 299, "startColumn": 32, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 42, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "equilResponse.send", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 33, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "result.device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 407, "startColumn": 33, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/ByteArray", "propertyName": "data", "upperBound": "kotlin/ByteArray?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 299, "startColumn": 21, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "propertyType": "local"}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 265, "startColumn": 9, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 117, "startColumn": 17, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicWrite", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 146, "startColumn": 48, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onCharacteristicWrite", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicWrite", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 146, "startColumn": 69, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onCharacteristicWrite", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onDescriptorWrite", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 58, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onDescriptorWrite", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattDescriptor;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicChanged", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 159, "startColumn": 71, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onCharacteristicChanged", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onConnectionStateChange", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 102, "startColumn": 50, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onConnectionStateChange", "descriptor": "(Landroid/bluetooth/BluetoothGatt;II)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onScanResult", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 405, "startColumn": 54, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanCallback", "kind": "method", "name": "onScanResult", "descriptor": "(ILandroid/bluetooth/le/ScanResult;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicChanged", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 159, "startColumn": 50, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onCharacteristicChanged", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicRead", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 155, "startColumn": 68, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onCharacteristicRead", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onServicesDiscovered", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 131, "startColumn": 47, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onServicesDiscovered", "descriptor": "(Landroid/bluetooth/BluetoothGatt;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onCharacteristicRead", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 155, "startColumn": 47, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onCharacteristicRead", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.pump.equil.ble.EquilBLE", "functionName": "onDescriptorWrite", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 79, "anchor": {"language": "java", "owner": "android.bluetooth.BluetoothGattCallback", "kind": "method", "name": "onDescriptorWrite", "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattDescriptor;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.HandlerThread"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 18, "startColumn": 1, "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"]}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 42, "anchor": {"language": "kotlin", "owner": "app.aaps.pump.equil.ble.EquilBLE", "kind": "method", "name": "unBond", "descriptor": "(String?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "device"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "result.device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 407, "startColumn": 33, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanResult", "kind": "method", "name": "getDevice", "descriptor": "()Landroid/bluetooth/BluetoothDevice;"}, "anchorRole": "receiver", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "result.device"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "device", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "app.aaps.pump.equil.ble.EquilBLE", "kind": "method", "name": "unBond", "descriptor": "(String?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "device"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "equilResponse.send", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 298, "startColumn": 33, "anchor": {"language": "java", "owner": "app.aaps.pump.equil.manager.EquilResponse", "kind": "method", "name": "getSend", "descriptor": "()Ljava/util/LinkedList;"}, "anchorRole": "receiver", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "equilResponse.send"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "method", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 29, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getMethod", "descriptor": "(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;"}, "anchorRole": "receiver", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "method"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 410, "startColumn": 64, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanResult", "kind": "method", "name": "getScanRecord", "descriptor": "()Landroid/bluetooth/le/ScanRecord;"}, "anchorRole": "base", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "result.scanRecord!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 282, "startColumn": 32, "anchor": {"language": "kotlin", "owner": "app.aaps.pump.equil.ble.EquilBLE", "kind": "property", "name": "preCmd", "descriptor": "BaseCmd?"}, "anchorRole": "base", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "preCmd!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 283, "startColumn": 31, "anchor": {"language": "kotlin", "owner": "app.aaps.pump.equil.ble.EquilBLE", "kind": "property", "name": "preCmd", "descriptor": "BaseCmd?"}, "anchorRole": "base", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "preCmd!!"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/ScanFilter!", "expectType": "@EnhancedNullability android/bluetooth/le/ScanFilter", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 394, "startColumn": 28, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanFilter.Builder", "kind": "method", "name": "build", "descriptor": "()Landroid/bluetooth/le/ScanFilter;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "scanFilterBuilder.build()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/os/Looper!", "expectType": "@EnhancedNullability android/os/Looper", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 341, "startColumn": 45, "anchor": {"language": "java", "owner": "android.os.Looper", "kind": "method", "name": "getMainLooper", "descriptor": "()Landroid/os/Looper;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "Looper.getMainLooper()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/os/Looper!", "expectType": "@EnhancedNullability android/os/Looper", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 38, "anchor": {"language": "java", "owner": "android.os.HandlerThread", "kind": "method", "name": "getLooper", "descriptor": "()Landroid/os/Looper;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "HandlerThread(this::class.simpleName + \"Handler\").also { it.start() }.looper"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 261, "startColumn": 36, "anchor": {"language": "java", "owner": "app.aaps.pump.equil.manager.command.CmdDevicesOldGet", "kind": "method", "name": "getAddress", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "baseCmd.getAddress()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/bluetooth/le/ScanSettings!", "expectType": "android/bluetooth/le/ScanSettings", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 401, "startColumn": 16, "anchor": {"language": "java", "owner": "android.bluetooth.le.ScanSettings.Builder", "kind": "method", "name": "build", "descriptor": "()Landroid/bluetooth/le/ScanSettings;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "builder.build()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 260, "startColumn": 36, "anchor": {"language": "java", "owner": "app.aaps.pump.equil.manager.command.CmdPair", "kind": "method", "name": "getAddress", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "baseCmd.getAddress()"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/ByteArray", "propertyName": "data", "upperBound": "kotlin/ByteArray?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 299, "startColumn": 21, "anchor": {"language": "java", "owner": "java.nio.ByteBuffer", "kind": "method", "name": "array", "descriptor": "()[B"}, "anchorRole": "property", "affectedFiles": ["/app/aaps/pump/equil/ble/EquilBLE.kt"], "content": "val data = equilResponse.send[indexData].array()", "propertyType": "local"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothDevice",
+        "kind": "method",
+        "name": "connectGatt",
+        "descriptor": "(Landroid/content/Context;ZLandroid/bluetooth/BluetoothGattCallback;I)Landroid/bluetooth/BluetoothGatt;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothDevice.class",
+          "calledFunctionName": "connectGatt",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 248,
+          "startColumn": 88,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothDevice",
+            "kind": "method",
+            "name": "connectGatt",
+            "descriptor": "(Landroid/content/Context;ZLandroid/bluetooth/BluetoothGattCallback;I)Landroid/bluetooth/BluetoothGatt;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "connectGatt(context, false, mGattCallback, BluetoothDevice.TRANSPORT_LE)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGattCallback",
+        "kind": "method",
+        "name": "onCharacteristicChanged",
+        "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onCharacteristicChanged",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 159,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onCharacteristicChanged",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onCharacteristicChanged",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 159,
+          "startColumn": 71,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onCharacteristicChanged",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGattCallback",
+        "kind": "method",
+        "name": "onCharacteristicRead",
+        "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onCharacteristicRead",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 155,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onCharacteristicRead",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onCharacteristicRead",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 155,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onCharacteristicRead",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGattCallback",
+        "kind": "method",
+        "name": "onCharacteristicWrite",
+        "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onCharacteristicWrite",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 146,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onCharacteristicWrite",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onCharacteristicWrite",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 146,
+          "startColumn": 69,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onCharacteristicWrite",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattCharacteristic;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGattCallback",
+        "kind": "method",
+        "name": "onConnectionStateChange",
+        "descriptor": "(Landroid/bluetooth/BluetoothGatt;II)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onConnectionStateChange",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 102,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onConnectionStateChange",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;II)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGattCallback",
+        "kind": "method",
+        "name": "onDescriptorWrite",
+        "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattDescriptor;I)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onDescriptorWrite",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 164,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onDescriptorWrite",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattDescriptor;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onDescriptorWrite",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 164,
+          "startColumn": 79,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onDescriptorWrite",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;Landroid/bluetooth/BluetoothGattDescriptor;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGattCallback",
+        "kind": "method",
+        "name": "onServicesDiscovered",
+        "descriptor": "(Landroid/bluetooth/BluetoothGatt;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onServicesDiscovered",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 131,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGattCallback",
+            "kind": "method",
+            "name": "onServicesDiscovered",
+            "descriptor": "(Landroid/bluetooth/BluetoothGatt;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGatt",
+        "kind": "method",
+        "name": "setCharacteristicNotification",
+        "descriptor": "(Landroid/bluetooth/BluetoothGattCharacteristic;Z)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothGatt.class",
+          "calledFunctionName": "setCharacteristicNotification",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 176,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGatt",
+            "kind": "method",
+            "name": "setCharacteristicNotification",
+            "descriptor": "(Landroid/bluetooth/BluetoothGattCharacteristic;Z)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "setCharacteristicNotification(notifyChara, true)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGatt",
+        "kind": "method",
+        "name": "writeCharacteristic",
+        "descriptor": "(Landroid/bluetooth/BluetoothGattCharacteristic;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothGatt.class",
+          "calledFunctionName": "writeCharacteristic",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGatt",
+            "kind": "method",
+            "name": "writeCharacteristic",
+            "descriptor": "(Landroid/bluetooth/BluetoothGattCharacteristic;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "writeCharacteristic(writeChara)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.BluetoothGatt",
+        "kind": "method",
+        "name": "writeDescriptor",
+        "descriptor": "(Landroid/bluetooth/BluetoothGattDescriptor;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/BluetoothGatt.class",
+          "calledFunctionName": "writeDescriptor",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.BluetoothGatt",
+            "kind": "method",
+            "name": "writeDescriptor",
+            "descriptor": "(Landroid/bluetooth/BluetoothGattDescriptor;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "writeDescriptor(descriptor)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanCallback",
+        "kind": "method",
+        "name": "onScanResult",
+        "descriptor": "(ILandroid/bluetooth/le/ScanResult;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.pump.equil.ble.EquilBLE",
+          "functionName": "onScanResult",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 405,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanCallback",
+            "kind": "method",
+            "name": "onScanResult",
+            "descriptor": "(ILandroid/bluetooth/le/ScanResult;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanFilter.Builder",
+        "kind": "method",
+        "name": "build",
+        "descriptor": "()Landroid/bluetooth/le/ScanFilter;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/bluetooth/le/ScanFilter!",
+          "expectType": "@EnhancedNullability android/bluetooth/le/ScanFilter",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 394,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanFilter.Builder",
+            "kind": "method",
+            "name": "build",
+            "descriptor": "()Landroid/bluetooth/le/ScanFilter;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "scanFilterBuilder.build()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanFilter.Builder",
+        "kind": "method",
+        "name": "setDeviceAddress",
+        "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/le/ScanFilter$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/bc57e61f10c59844208c4012014b88dfad033c4d307d29eb8cd9948a8ca8720e/android.jar!/android/bluetooth/le/ScanFilter.class",
+          "calledFunctionName": "setDeviceAddress",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 393,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanFilter.Builder",
+            "kind": "method",
+            "name": "setDeviceAddress",
+            "descriptor": "(Ljava/lang/String;)Landroid/bluetooth/le/ScanFilter$Builder;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "setDeviceAddress(macAddress)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanResult",
+        "kind": "method",
+        "name": "getDevice",
+        "descriptor": "()Landroid/bluetooth/BluetoothDevice;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "result.device",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 407,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanResult",
+            "kind": "method",
+            "name": "getDevice",
+            "descriptor": "()Landroid/bluetooth/BluetoothDevice;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "result.device"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanResult",
+        "kind": "method",
+        "name": "getScanRecord",
+        "descriptor": "()Landroid/bluetooth/le/ScanRecord;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 410,
+          "startColumn": 64,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanResult",
+            "kind": "method",
+            "name": "getScanRecord",
+            "descriptor": "()Landroid/bluetooth/le/ScanRecord;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "result.scanRecord!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.bluetooth.le.ScanSettings.Builder",
+        "kind": "method",
+        "name": "build",
+        "descriptor": "()Landroid/bluetooth/le/ScanSettings;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/bluetooth/le/ScanSettings!",
+          "expectType": "android/bluetooth/le/ScanSettings",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 401,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "android.bluetooth.le.ScanSettings.Builder",
+            "kind": "method",
+            "name": "build",
+            "descriptor": "()Landroid/bluetooth/le/ScanSettings;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "builder.build()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.HandlerThread",
+        "kind": "method",
+        "name": "getLooper",
+        "descriptor": "()Landroid/os/Looper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/os/Looper!",
+          "expectType": "@EnhancedNullability android/os/Looper",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 63,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.HandlerThread",
+            "kind": "method",
+            "name": "getLooper",
+            "descriptor": "()Landroid/os/Looper;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "HandlerThread(this::class.simpleName + \"Handler\").also { it.start() }.looper"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.Looper",
+        "kind": "method",
+        "name": "getMainLooper",
+        "descriptor": "()Landroid/os/Looper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/os/Looper!",
+          "expectType": "@EnhancedNullability android/os/Looper",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 341,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.Looper",
+            "kind": "method",
+            "name": "getMainLooper",
+            "descriptor": "()Landroid/os/Looper;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "Looper.getMainLooper()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "app.aaps.pump.equil.manager.EquilResponse",
+        "kind": "method",
+        "name": "getSend",
+        "descriptor": "()Ljava/util/LinkedList;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "equilResponse.send",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 298,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "app.aaps.pump.equil.manager.EquilResponse",
+            "kind": "method",
+            "name": "getSend",
+            "descriptor": "()Ljava/util/LinkedList;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "equilResponse.send"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "app.aaps.pump.equil.manager.Utils",
+        "kind": "method",
+        "name": "bytesToHex",
+        "descriptor": "([B)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0101-A01/fix/checkout/pump/equil/src/main/java/app/aaps/pump/equil/manager/Utils.java",
+          "calledFunctionName": "bytesToHex",
+          "calledFunctionStartLine": 150,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 321,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "app.aaps.pump.equil.manager.Utils",
+            "kind": "method",
+            "name": "bytesToHex",
+            "descriptor": "([B)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "bytesToHex(buffer)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "app.aaps.pump.equil.manager.command.BaseCmd",
+        "kind": "method",
+        "name": "decodeEquilPacket",
+        "descriptor": "([B)Lapp/aaps/pump/equil/manager/EquilResponse;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-0usvmzwk/R0101-A01/fix/checkout/pump/equil/src/main/java/app/aaps/pump/equil/manager/command/BaseCmd.java",
+          "calledFunctionName": "decodeEquilPacket",
+          "calledFunctionStartLine": 57,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 323,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "app.aaps.pump.equil.manager.command.BaseCmd",
+            "kind": "method",
+            "name": "decodeEquilPacket",
+            "descriptor": "([B)Lapp/aaps/pump/equil/manager/EquilResponse;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "decodeEquilPacket(buffer)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "app.aaps.pump.equil.manager.command.CmdDevicesOldGet",
+        "kind": "method",
+        "name": "getAddress",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 261,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "app.aaps.pump.equil.manager.command.CmdDevicesOldGet",
+            "kind": "method",
+            "name": "getAddress",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "baseCmd.getAddress()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "app.aaps.pump.equil.manager.command.CmdPair",
+        "kind": "method",
+        "name": "getAddress",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 260,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "app.aaps.pump.equil.manager.command.CmdPair",
+            "kind": "method",
+            "name": "getAddress",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "baseCmd.getAddress()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getMethod",
+        "descriptor": "(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "method",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getMethod",
+            "descriptor": "(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "method"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.nio.ByteBuffer",
+        "kind": "method",
+        "name": "array",
+        "descriptor": "()[B"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/ByteArray",
+          "propertyName": "data",
+          "upperBound": "kotlin/ByteArray?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 299,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.nio.ByteBuffer",
+            "kind": "method",
+            "name": "array",
+            "descriptor": "()[B"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "val data = equilResponse.send[indexData].array()",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "app.aaps.pump.equil.ble.EquilBLE",
+        "kind": "method",
+        "name": "unBond",
+        "descriptor": "(String?):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "device",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "app.aaps.pump.equil.ble.EquilBLE",
+            "kind": "method",
+            "name": "unBond",
+            "descriptor": "(String?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "device"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "device",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 73,
+          "startColumn": 42,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "app.aaps.pump.equil.ble.EquilBLE",
+            "kind": "method",
+            "name": "unBond",
+            "descriptor": "(String?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "device"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "app.aaps.pump.equil.ble.EquilBLE",
+        "kind": "property",
+        "name": "preCmd",
+        "descriptor": "BaseCmd?"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 282,
+          "startColumn": 32,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "app.aaps.pump.equil.ble.EquilBLE",
+            "kind": "property",
+            "name": "preCmd",
+            "descriptor": "BaseCmd?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "preCmd!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 283,
+          "startColumn": 31,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "app.aaps.pump.equil.ble.EquilBLE",
+            "kind": "property",
+            "name": "preCmd",
+            "descriptor": "BaseCmd?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/app/aaps/pump/equil/ble/EquilBLE.kt"
+          ],
+          "content": "preCmd!!"
+        }
+      ]
+    }
+  ]
 }

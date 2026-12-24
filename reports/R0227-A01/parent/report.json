@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:45:10.635775324+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0227-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:56:01.114394470+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0227-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,31 +23,347 @@
       "Platform Argument Passed To Non-Null Kotlin Parameter": 1,
       "Ignored Exception": 8,
       "Missing Nullability Annotation On Java": 8
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 9,
+      "AnchorCount": 9,
+      "UnanchoredIssueCount": 8
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "psExecutablePathTextFieldChooser", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 23, "startColumn": 39, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "removeUpdate", "parameterIndex": 0, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 52, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "psDetectedVersion", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 20, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "changedUpdate", "parameterIndex": 0, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 53, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "myJpanel", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 20, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "LOG", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 21, "startColumn": 26, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "insertUpdate", "parameterIndex": 0, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 52, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "getExecutablePath", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 12, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "insertUpdate", "parameterIndex": 0, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 36, "startColumn": 52, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "insertUpdate", "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "myJpanel", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 25, "startColumn": 20, "anchor": {"language": "java", "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "kind": "field", "name": "myJpanel", "descriptor": "Ljavax/swing/JPanel;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "LOG", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 21, "startColumn": 26, "anchor": {"language": "java", "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "kind": "field", "name": "LOG", "descriptor": "Lcom/intellij/openapi/diagnostic/Logger;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "psDetectedVersion", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 20, "anchor": {"language": "java", "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "kind": "field", "name": "psDetectedVersion", "descriptor": "Ljavax/swing/JLabel;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "changedUpdate", "parameterIndex": 0, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 48, "startColumn": 53, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "changedUpdate", "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "psExecutablePathTextFieldChooser", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 23, "startColumn": 39, "anchor": {"language": "java", "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "kind": "field", "name": "psExecutablePathTextFieldChooser", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "removeUpdate", "parameterIndex": 0, "parameterName": "e", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 42, "startColumn": 52, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "removeUpdate", "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "functionName": "getExecutablePath", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 65, "startColumn": 12, "anchor": {"language": "java", "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel", "kind": "method", "name": "getExecutablePath", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]}
     ],
     "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 42, "startColumn": 48, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 27, "startColumn": 50, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 55, "startColumn": 13, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "com.intellij.plugin.powershell.lang.lsp.languagehost.PowerShellExtensionNotFound", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 60, "startColumn": 51, "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/languagehost/PSLanguageHostUtils.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "com.intellij.plugin.powershell.lang.lsp.languagehost.PowerShellExtensionNotFound", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 68, "startColumn": 7, "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/languagehost/PSLanguageHostUtils.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 40, "startColumn": 56, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "com.intellij.plugin.powershell.lang.lsp.languagehost.PowerShellExtensionNotFound", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 62, "startColumn": 37, "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/languagehost/PSLanguageHostUtils.kt"]}
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "com.intellij.plugin.powershell.lang.lsp.languagehost.PowerShellExtensionNotFound", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 62, "startColumn": 37, "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/languagehost/PSLanguageHostUtils.kt"], "content": "throw PowerShellExtensionNotFound(\"The '~/.vscode/extensions' directory does not exist\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "com.intellij.plugin.powershell.lang.lsp.languagehost.PowerShellExtensionNotFound", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 60, "startColumn": 51, "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/languagehost/PSLanguageHostUtils.kt"], "content": "throw PowerShellExtensionNotFound(\"Can not get user home directory\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 42, "startColumn": 48, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"], "content": "throw ConfigurationException(\"Can not find Editor Services startup script\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 38, "startColumn": 13, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"], "content": "throw ConfigurationException(\"Can not detect Editor Services module version\" + e.message)"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 27, "startColumn": 50, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"], "content": "throw ConfigurationException(\n            \"Editor Services directory '$editorServicesDir' does not exist.\"\n        )"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 55, "startColumn": 13, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"], "content": "throw ConfigurationException(\n                MessagesBundle.message(\"settings.errors.executable-not-found\", powerShellExePath)\n            )"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "com.intellij.plugin.powershell.lang.lsp.languagehost.PowerShellExtensionNotFound", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 68, "startColumn": 7, "affectedFiles": ["/src/main/kotlin/com/intellij/plugin/powershell/lang/lsp/languagehost/PSLanguageHostUtils.kt"], "content": "throw PowerShellExtensionNotFound(msg)"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": true, "ignoredExceptions": "ConfigurationException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 40, "startColumn": 56, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/FormUIUtil.kt"], "content": "throw ConfigurationException(\"Can not detect Editor Services module version\")"}
     ],
     "Platform Argument Passed To Non-Null Kotlin Parameter": [
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "createTextFieldWithBrowseButton", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 28, "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"]}
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "createTextFieldWithBrowseButton", "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 54, "startColumn": 28, "anchor": {"language": "kotlin", "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.FormUIUtil", "kind": "method", "name": "createTextFieldWithBrowseButton", "descriptor": "(String, JBTextField?, FileChooserDescriptor):TextFieldWithBrowseButton"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"], "content": "fileChooserDescriptor"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "changedUpdate",
+        "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "changedUpdate",
+          "parameterIndex": 0,
+          "parameterName": "e",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 48,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "changedUpdate",
+            "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "insertUpdate",
+        "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "insertUpdate",
+          "parameterIndex": 0,
+          "parameterName": "e",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "insertUpdate",
+            "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "removeUpdate",
+        "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "removeUpdate",
+          "parameterIndex": 0,
+          "parameterName": "e",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 42,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "removeUpdate",
+            "descriptor": "(Ljavax/swing/event/DocumentEvent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+        "kind": "field",
+        "name": "LOG",
+        "descriptor": "Lcom/intellij/openapi/diagnostic/Logger;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+          "functionName": "LOG",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 21,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+            "kind": "field",
+            "name": "LOG",
+            "descriptor": "Lcom/intellij/openapi/diagnostic/Logger;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+        "kind": "field",
+        "name": "myJpanel",
+        "descriptor": "Ljavax/swing/JPanel;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+          "functionName": "myJpanel",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 25,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+            "kind": "field",
+            "name": "myJpanel",
+            "descriptor": "Ljavax/swing/JPanel;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+        "kind": "field",
+        "name": "psDetectedVersion",
+        "descriptor": "Ljavax/swing/JLabel;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+          "functionName": "psDetectedVersion",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 22,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+            "kind": "field",
+            "name": "psDetectedVersion",
+            "descriptor": "Ljavax/swing/JLabel;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+        "kind": "field",
+        "name": "psExecutablePathTextFieldChooser",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+          "functionName": "psExecutablePathTextFieldChooser",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 23,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+            "kind": "field",
+            "name": "psExecutablePathTextFieldChooser",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+        "kind": "method",
+        "name": "getExecutablePath",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+          "functionName": "getExecutablePath",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.PowerShellExecutableChooserPanel",
+            "kind": "method",
+            "name": "getExecutablePath",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.FormUIUtil",
+        "kind": "method",
+        "name": "createTextFieldWithBrowseButton",
+        "descriptor": "(String, JBTextField?, FileChooserDescriptor):TextFieldWithBrowseButton"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "createTextFieldWithBrowseButton",
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 54,
+          "startColumn": 28,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.intellij.plugin.powershell.lang.lsp.ide.settings.FormUIUtil",
+            "kind": "method",
+            "name": "createTextFieldWithBrowseButton",
+            "descriptor": "(String, JBTextField?, FileChooserDescriptor):TextFieldWithBrowseButton"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/java/com/intellij/plugin/powershell/lang/lsp/ide/settings/PowerShellExecutableChooserPanel.java"
+          ],
+          "content": "fileChooserDescriptor"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T21:31:45.629524425+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-dvqqs9pa/R0239-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:07:30.933604118+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0239-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,21 +23,63 @@
       "Uncertain Nullable Platform Expression Usage": 1,
       "Unused Import": 3,
       "Implicit Single Expression Function": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 1,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 6
     }
   },
   "Issues": {
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.a10miaomiao.bilimiao.page.bangumi.BangumiDetailViewModel.loadEpisodeList()", "layer": "MEMBER", "valueParamList": [], "startLine": 99, "startColumn": 5, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.a10miaomiao.bilimiao.page.bangumi.BangumiDetailViewModel.followSeason()", "layer": "MEMBER", "valueParamList": [], "startLine": 145, "startColumn": 5, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.a10miaomiao.bilimiao.page.bangumi.BangumiDetailViewModel.loadData()", "layer": "MEMBER", "valueParamList": [], "startLine": 63, "startColumn": 5, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]}
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.a10miaomiao.bilimiao.comm.delegate.player.entity.PlayerParamInfo"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["splitties.toast.toast"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.lifecycle.ViewModel"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 22, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 22, "anchor": {"language": "java", "owner": "android.os.BaseBundle", "kind": "method", "name": "getString", "descriptor": "(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"], "content": "fragment.requireArguments().getString(MainNavGraph.args.id, \"\")"}
     ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.lifecycle.ViewModel"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["splitties.toast.toast"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.a10miaomiao.bilimiao.comm.delegate.player.entity.PlayerParamInfo"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"]}
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.a10miaomiao.bilimiao.page.bangumi.BangumiDetailViewModel.loadEpisodeList()", "layer": "MEMBER", "valueParamList": [], "startLine": 99, "startColumn": 5, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"], "content": "/**\n     * 剧集信息\n     */\n    fun loadEpisodeList() = viewModelScope.launch(Dispatchers.IO) {\n        try {\n            ui.setState {\n                sectionLoading = true\n                mainEpisodes = mutableListOf()\n                otherSection = emptyList()\n            }\n            val res = BiliApiService.bangumiAPI.seasonSection(id)\n                .awaitCall()\n                .gson<ResultInfo2<SeasonSectionInfo>>()\n            if (res.code == 0) {\n                val result = res.result\n                ui.setState {\n                    mainEpisodes = result.main_section.episodes.toMutableList()\n                    otherSection = result.section\n                }\n            } else {\n                withContext(Dispatchers.Main) {\n                    context.toast(res.message)\n                }\n            }\n        } catch (e: Exception) {\n            e.printStackTrace()\n            withContext(Dispatchers.Main) {\n                context.toast(\"无法连接到御坂网络\")\n            }\n        } finally {\n            ui.setState {\n                loading = false\n            }\n            withContext(Dispatchers.Main) {\n                myPage.pageConfig.notifyConfigChanged()\n            }\n        }\n    }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.a10miaomiao.bilimiao.page.bangumi.BangumiDetailViewModel.followSeason()", "layer": "MEMBER", "valueParamList": [], "startLine": 145, "startColumn": 5, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"], "content": "fun followSeason() = viewModelScope.launch(Dispatchers.IO) {\n        try {\n            val detailInfo = detailInfo ?: return@launch\n            val mode = if (isFollow) {\n                2\n            } else {\n                1\n            }\n            val res = (if (mode == 2) {\n                BiliApiService.bangumiAPI.cancelFollowSeason(id)\n            } else {\n                BiliApiService.bangumiAPI.followSeason(id)\n            }).awaitCall().gson<ResultInfo2<ToastInfo>>()\n            DebugMiao.log(res)\n            if (res.isSuccess) {\n                detailInfo.user_status.follow = 2 - mode\n                withContext(Dispatchers.Main) {\n                    myPage.pageConfig.notifyConfigChanged()\n                    context.toast(\n                        if (mode == 1) {\n                            res.result?.toast ?: \"追番成功\"\n                        } else {\n                            res.result?.toast ?: \"已取消追番\"\n                        }\n                    )\n                }\n            } else {\n                withContext(Dispatchers.Main) {\n                    context.toast(res.message)\n                }\n            }\n        } catch (e: Exception) {\n            withContext(Dispatchers.Main) {\n                context.toast(\"网络错误\")\n            }\n            e.printStackTrace()\n        }\n    }"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.a10miaomiao.bilimiao.page.bangumi.BangumiDetailViewModel.loadData()", "layer": "MEMBER", "valueParamList": [], "startLine": 63, "startColumn": 5, "affectedFiles": ["/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"], "content": "fun loadData() = viewModelScope.launch(Dispatchers.IO) {\n        try {\n            ui.setState {\n                loading = true\n                detailInfo = null\n                seasonsIndex = -1\n            }\n            val res = BiliApiService.bangumiAPI.seasonInfo(id).awaitCall()\n                .gson<ResultInfo2<BangumiInfo>>()\n            if (res.code == 0) {\n                val result = res.result\n                ui.setState {\n                    detailInfo = result\n                    seasons = result.seasons\n                    seasonsIndex = result.seasons.indexOfFirst { it.season_id == id }\n                }\n            } else {\n                withContext(Dispatchers.Main) {\n                    context.toast(res.message)\n                }\n            }\n        } catch (e: Exception) {\n            e.printStackTrace()\n            withContext(Dispatchers.Main) {\n                context.toast(\"无法连接到御坂网络\")\n            }\n        } finally {\n            ui.setState {\n                loading = false\n            }\n            withContext(Dispatchers.Main) {\n                myPage.pageConfig.notifyConfigChanged()\n            }\n        }\n    }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.os.BaseBundle",
+        "kind": "method",
+        "name": "getString",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 42,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "android.os.BaseBundle",
+            "kind": "method",
+            "name": "getString",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/a10miaomiao/bilimiao/page/bangumi/BangumiDetailViewModel.kt"
+          ],
+          "content": "fragment.requireArguments().getString(MainNavGraph.args.id, \"\")"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:36:16.417944666+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-dc8w0prx/R0177-A01/fix/checkout/litho-testing/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:50:59.513885123+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0177-A01/fix/checkout/litho-testing/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,47 +21,746 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 4,
-      "Uncertain Nullable Platform Caller": 12,
       "Uncertain Nullable Platform Expression Usage": 4,
+      "Uncertain Nullable Platform Caller": 12,
       "Nullable Passed To Platform Parameter": 4,
       "Incomprehensible Java Facade Name": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 24,
+      "AnchorCount": 12,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 268, "startColumn": 5, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 251, "startColumn": 5, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 287, "startColumn": 5, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 304, "startColumn": 5, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "propertyType": "local"}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 270, "startColumn": 19, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewPredicates", "kind": "method", "name": "hasContentDescription", "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "ViewPredicates.hasContentDescription(contentDescription)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewPredicates", "kind": "method", "name": "hasVisibleText", "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "ViewPredicates.hasVisibleText(text)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 289, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewPredicates", "kind": "method", "name": "hasVisibleText", "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "ViewPredicates.hasVisibleText(text)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 307, "startColumn": 19, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewPredicates", "kind": "method", "name": "hasContentDescription", "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"}, "anchorRole": "return", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "ViewPredicates.hasContentDescription(contentDescription)"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 11, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 288, "startColumn": 16, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "lithoView.componentTree", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 116, "startColumn": 5, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 24, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 11, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentTree.create(context).componentsConfiguration(componentsConfiguration)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 13, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentTree.create(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 13, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Shadows.shadowOf(lithoView)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 396, "startColumn": 20, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 24, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 288, "startColumn": 16, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-dc8w0prx/R0177-A01/fix/checkout/litho-core/build/intermediates/compile_library_classes_jar/debug/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "componentsConfiguration", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 67, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-dc8w0prx/R0177-A01/fix/checkout/litho-core/build/intermediates/compile_library_classes_jar/debug/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "setRootAndSizeSpecSync", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 42, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-dc8w0prx/R0177-A01/fix/checkout/litho-core/build/intermediates/compile_library_classes_jar/debug/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "setRootAsync", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 32, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-dc8w0prx/R0177-A01/fix/checkout/litho-core/build/intermediates/compile_library_classes_jar/debug/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "setRoot", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 27, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 288, "startColumn": 16, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>().resources"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentTree.create(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 13, "anchor": {"language": "java", "owner": "com.facebook.litho.ComponentTree", "kind": "method", "name": "create", "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/ComponentTree$Builder;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "ComponentTree.create(context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 11, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>().resources"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 288, "startColumn": 16, "anchor": {"language": "java", "owner": "androidx.test.core.app.ApplicationProvider", "kind": "method", "name": "getApplicationContext", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 24, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>().resources"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>().resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>().resources"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Shadows.shadowOf(lithoView)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 396, "startColumn": 20, "anchor": {"language": "java", "owner": "org.robolectric.Shadows", "kind": "method", "name": "shadowOf", "descriptor": "(Landroid/view/ViewGroup;)Lorg/robolectric/shadows/ShadowViewGroup;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "Shadows.shadowOf(lithoView)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 11, "anchor": {"language": "java", "owner": "androidx.test.core.app.ApplicationProvider", "kind": "method", "name": "getApplicationContext", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 30, "anchor": {"language": "java", "owner": "androidx.test.core.app.ApplicationProvider", "kind": "method", "name": "getApplicationContext", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "lithoView.componentTree", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 116, "startColumn": 5, "anchor": {"language": "java", "owner": "com.facebook.litho.LithoView", "kind": "method", "name": "getComponentTree", "descriptor": "()Lcom/facebook/litho/ComponentTree;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "lithoView.componentTree"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ComponentTree.create(context).componentsConfiguration(componentsConfiguration)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 13, "anchor": {"language": "java", "owner": "com.facebook.litho.ComponentTree.Builder", "kind": "method", "name": "componentsConfiguration", "descriptor": "(Lcom/facebook/litho/config/ComponentsConfiguration;)Lcom/facebook/litho/ComponentTree$Builder;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "ComponentTree.create(context).componentsConfiguration(componentsConfiguration)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "getApplicationContext<Context>()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 297, "startColumn": 24, "anchor": {"language": "java", "owner": "androidx.test.core.app.ApplicationProvider", "kind": "method", "name": "getApplicationContext", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "getApplicationContext<Context>()"}
     ],
     "Incomprehensible Java Facade Name": [
       {"issueName": "Incomprehensible Java Facade Name", "severity": "suggestion", "hasTopLevelFunction": false, "hasTopLevelProperty": true, "javaFacadeName": "TestLithoViewKt", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 252, "startColumn": 50, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 307, "startColumn": 19, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 289, "startColumn": 50, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/common/base/Predicate<android/view/View!>!", "expectType": "com/google/common/base/Predicate<android/view/View>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 270, "startColumn": 19, "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"]}
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "componentsConfiguration", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 80, "startColumn": 67, "anchor": {"language": "java", "owner": "com.facebook.litho.ComponentTree.Builder", "kind": "method", "name": "componentsConfiguration", "descriptor": "(Lcom/facebook/litho/config/ComponentsConfiguration;)Lcom/facebook/litho/ComponentTree$Builder;"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "componentsConfiguration(componentsConfiguration)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "setRootAndSizeSpecSync", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.litho.ComponentTree", "kind": "method", "name": "setRootAndSizeSpecSync", "descriptor": "(Lcom/facebook/litho/Component;II)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "setRootAndSizeSpecSync(component, this.widthSpec, this.heightSpec)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "setRootAsync", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 32, "anchor": {"language": "java", "owner": "com.facebook.litho.ComponentTree", "kind": "method", "name": "setRootAsync", "descriptor": "(Lcom/facebook/litho/Component;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "setRootAsync(component)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class", "calledFunctionName": "setRoot", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 27, "anchor": {"language": "java", "owner": "com.facebook.litho.ComponentTree", "kind": "method", "name": "setRoot", "descriptor": "(Lcom/facebook/litho/Component;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "setRoot(component)"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 268, "startColumn": 5, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewTree", "kind": "method", "name": "of", "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "val viewTree = ViewTree.of(lithoView)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 304, "startColumn": 5, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewTree", "kind": "method", "name": "of", "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "val viewTree = ViewTree.of(lithoView)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 287, "startColumn": 5, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewTree", "kind": "method", "name": "of", "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "val viewTree = ViewTree.of(lithoView)", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree", "propertyName": "viewTree", "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 251, "startColumn": 5, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.viewtree.ViewTree", "kind": "method", "name": "of", "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"}, "anchorRole": "property", "affectedFiles": ["/com/facebook/litho/testing/TestLithoView.kt"], "content": "val viewTree = ViewTree.of(lithoView)", "propertyType": "local"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getResources",
+        "descriptor": "()Landroid/content/res/Resources;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>().resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 288,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>().resources"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>().resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 297,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>().resources"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>().resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 305,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>().resources"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>().resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 11,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>().resources"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.test.core.app.ApplicationProvider",
+        "kind": "method",
+        "name": "getApplicationContext",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 288,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.test.core.app.ApplicationProvider",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 297,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.test.core.app.ApplicationProvider",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 305,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.test.core.app.ApplicationProvider",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "getApplicationContext<Context>()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 11,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.test.core.app.ApplicationProvider",
+            "kind": "method",
+            "name": "getApplicationContext",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "getApplicationContext<Context>()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.ComponentTree.Builder",
+        "kind": "method",
+        "name": "componentsConfiguration",
+        "descriptor": "(Lcom/facebook/litho/config/ComponentsConfiguration;)Lcom/facebook/litho/ComponentTree$Builder;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class",
+          "calledFunctionName": "componentsConfiguration",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 80,
+          "startColumn": 67,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.ComponentTree.Builder",
+            "kind": "method",
+            "name": "componentsConfiguration",
+            "descriptor": "(Lcom/facebook/litho/config/ComponentsConfiguration;)Lcom/facebook/litho/ComponentTree$Builder;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "componentsConfiguration(componentsConfiguration)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ComponentTree.create(context).componentsConfiguration(componentsConfiguration)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 80,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.ComponentTree.Builder",
+            "kind": "method",
+            "name": "componentsConfiguration",
+            "descriptor": "(Lcom/facebook/litho/config/ComponentsConfiguration;)Lcom/facebook/litho/ComponentTree$Builder;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "ComponentTree.create(context).componentsConfiguration(componentsConfiguration)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.ComponentTree",
+        "kind": "method",
+        "name": "create",
+        "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/ComponentTree$Builder;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ComponentTree.create(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 80,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.ComponentTree",
+            "kind": "method",
+            "name": "create",
+            "descriptor": "(Lcom/facebook/litho/ComponentContext;)Lcom/facebook/litho/ComponentTree$Builder;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "ComponentTree.create(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.ComponentTree",
+        "kind": "method",
+        "name": "setRootAndSizeSpecSync",
+        "descriptor": "(Lcom/facebook/litho/Component;II)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class",
+          "calledFunctionName": "setRootAndSizeSpecSync",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 164,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.ComponentTree",
+            "kind": "method",
+            "name": "setRootAndSizeSpecSync",
+            "descriptor": "(Lcom/facebook/litho/Component;II)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "setRootAndSizeSpecSync(component, this.widthSpec, this.heightSpec)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.ComponentTree",
+        "kind": "method",
+        "name": "setRootAsync",
+        "descriptor": "(Lcom/facebook/litho/Component;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class",
+          "calledFunctionName": "setRootAsync",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 146,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.ComponentTree",
+            "kind": "method",
+            "name": "setRootAsync",
+            "descriptor": "(Lcom/facebook/litho/Component;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "setRootAsync(component)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.ComponentTree",
+        "kind": "method",
+        "name": "setRoot",
+        "descriptor": "(Lcom/facebook/litho/Component;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/b36df7a7cc1bd438a3f932e0590fcc86ad96ecb02aefd6b0a365345acbbe7659/classes.jar!/com/facebook/litho/ComponentTree.class",
+          "calledFunctionName": "setRoot",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 134,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.ComponentTree",
+            "kind": "method",
+            "name": "setRoot",
+            "descriptor": "(Lcom/facebook/litho/Component;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "setRoot(component)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.LithoView",
+        "kind": "method",
+        "name": "getComponentTree",
+        "descriptor": "()Lcom/facebook/litho/ComponentTree;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "lithoView.componentTree",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 116,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.LithoView",
+            "kind": "method",
+            "name": "getComponentTree",
+            "descriptor": "()Lcom/facebook/litho/ComponentTree;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "lithoView.componentTree"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.viewtree.ViewPredicates",
+        "kind": "method",
+        "name": "hasContentDescription",
+        "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/common/base/Predicate<android/view/View!>!",
+          "expectType": "com/google/common/base/Predicate<android/view/View>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 270,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewPredicates",
+            "kind": "method",
+            "name": "hasContentDescription",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "ViewPredicates.hasContentDescription(contentDescription)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/common/base/Predicate<android/view/View!>!",
+          "expectType": "com/google/common/base/Predicate<android/view/View>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 307,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewPredicates",
+            "kind": "method",
+            "name": "hasContentDescription",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "ViewPredicates.hasContentDescription(contentDescription)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.viewtree.ViewPredicates",
+        "kind": "method",
+        "name": "hasVisibleText",
+        "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/common/base/Predicate<android/view/View!>!",
+          "expectType": "com/google/common/base/Predicate<android/view/View>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 252,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewPredicates",
+            "kind": "method",
+            "name": "hasVisibleText",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "ViewPredicates.hasVisibleText(text)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/common/base/Predicate<android/view/View!>!",
+          "expectType": "com/google/common/base/Predicate<android/view/View>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 289,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewPredicates",
+            "kind": "method",
+            "name": "hasVisibleText",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/common/base/Predicate;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "ViewPredicates.hasVisibleText(text)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.viewtree.ViewTree",
+        "kind": "method",
+        "name": "of",
+        "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree",
+          "propertyName": "viewTree",
+          "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 251,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewTree",
+            "kind": "method",
+            "name": "of",
+            "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "val viewTree = ViewTree.of(lithoView)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree",
+          "propertyName": "viewTree",
+          "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 268,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewTree",
+            "kind": "method",
+            "name": "of",
+            "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "val viewTree = ViewTree.of(lithoView)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree",
+          "propertyName": "viewTree",
+          "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 287,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewTree",
+            "kind": "method",
+            "name": "of",
+            "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "val viewTree = ViewTree.of(lithoView)",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/facebook/litho/testing/viewtree/ViewTree",
+          "propertyName": "viewTree",
+          "upperBound": "com/facebook/litho/testing/viewtree/ViewTree?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 304,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.viewtree.ViewTree",
+            "kind": "method",
+            "name": "of",
+            "descriptor": "(Landroid/view/View;)Lcom/facebook/litho/testing/viewtree/ViewTree;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "val viewTree = ViewTree.of(lithoView)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.robolectric.Shadows",
+        "kind": "method",
+        "name": "shadowOf",
+        "descriptor": "(Landroid/view/ViewGroup;)Lorg/robolectric/shadows/ShadowViewGroup;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Shadows.shadowOf(lithoView)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 396,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "org.robolectric.Shadows",
+            "kind": "method",
+            "name": "shadowOf",
+            "descriptor": "(Landroid/view/ViewGroup;)Lorg/robolectric/shadows/ShadowViewGroup;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/facebook/litho/testing/TestLithoView.kt"
+          ],
+          "content": "Shadows.shadowOf(lithoView)"
+        }
+      ]
+    }
+  ]
 }

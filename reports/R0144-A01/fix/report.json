@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:52:20.447574281+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0144-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:42:45.476185226+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0144-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,16 +21,211 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 6
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 4,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "hosts", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 25, "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "put", "parameterIndex": 2, "parameterName": "ip", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 61, "startColumn": 79, "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "builtInHosts", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 51, "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "put", "parameterIndex": 0, "parameterName": "map", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 61, "startColumn": 54, "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "EhDns", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 26, "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "put", "parameterIndex": 1, "parameterName": "host", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 61, "startColumn": 66, "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "builtInHosts", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 43, "startColumn": 51, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.client.EhDns", "kind": "field", "name": "builtInHosts", "descriptor": "Ljava/util/Map;"}, "anchorRole": "field", "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "hosts", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 25, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.client.EhDns", "kind": "field", "name": "hosts", "descriptor": "Lcom/hippo/ehviewer/Hosts;"}, "anchorRole": "field", "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "put", "parameterIndex": 1, "parameterName": "host", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 61, "startColumn": 66, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.client.EhDns", "kind": "method", "name": "put", "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "put", "parameterIndex": 2, "parameterName": "ip", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 61, "startColumn": 79, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.client.EhDns", "kind": "method", "name": "put", "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "put", "parameterIndex": 0, "parameterName": "map", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 61, "startColumn": 54, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.client.EhDns", "kind": "method", "name": "put", "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.hippo.ehviewer.client.EhDns", "functionName": "EhDns", "parameterIndex": 0, "parameterName": "context", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 57, "startColumn": 26, "anchor": {"language": "java", "owner": "com.hippo.ehviewer.client.EhDns", "kind": "constructor", "name": "EhDns", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.client.EhDns",
+        "kind": "constructor",
+        "name": "EhDns",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.hippo.ehviewer.client.EhDns",
+          "functionName": "EhDns",
+          "parameterIndex": 0,
+          "parameterName": "context",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 57,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.client.EhDns",
+            "kind": "constructor",
+            "name": "EhDns",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.client.EhDns",
+        "kind": "field",
+        "name": "builtInHosts",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.hippo.ehviewer.client.EhDns",
+          "functionName": "builtInHosts",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 43,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.client.EhDns",
+            "kind": "field",
+            "name": "builtInHosts",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.client.EhDns",
+        "kind": "field",
+        "name": "hosts",
+        "descriptor": "Lcom/hippo/ehviewer/Hosts;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.hippo.ehviewer.client.EhDns",
+          "functionName": "hosts",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.client.EhDns",
+            "kind": "field",
+            "name": "hosts",
+            "descriptor": "Lcom/hippo/ehviewer/Hosts;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.hippo.ehviewer.client.EhDns",
+        "kind": "method",
+        "name": "put",
+        "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.hippo.ehviewer.client.EhDns",
+          "functionName": "put",
+          "parameterIndex": 0,
+          "parameterName": "map",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 61,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.client.EhDns",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.hippo.ehviewer.client.EhDns",
+          "functionName": "put",
+          "parameterIndex": 1,
+          "parameterName": "host",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 61,
+          "startColumn": 66,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.client.EhDns",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.hippo.ehviewer.client.EhDns",
+          "functionName": "put",
+          "parameterIndex": 2,
+          "parameterName": "ip",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 61,
+          "startColumn": 79,
+          "anchor": {
+            "language": "java",
+            "owner": "com.hippo.ehviewer.client.EhDns",
+            "kind": "method",
+            "name": "put",
+            "descriptor": "(Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/src/main/java/com/hippo/ehviewer/client/EhDns.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

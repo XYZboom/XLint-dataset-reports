@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:40:04.961990097+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0117-A01/parent/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:42:17.551285130+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0117-A01/parent/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,137 +20,1611 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 3,
-      "Uncertain Nullable Platform Caller": 87,
-      "Uncertain Nullable Platform Expression Usage": 17,
-      "Unused Import": 2,
-      "Use When Instead Of Cascade If": 1,
-      "Non-Null Assertion On Nullable Type": 1
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 127,
+      "Uncertain Nullable Platform Expression Usage": 14,
+      "Non-Null Assertion On Platform Type": 1,
+      "Use When Instead Of Cascade If": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 58,
+      "AnchorCount": 15,
+      "UnanchoredIssueCount": 87
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 66, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 170, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 44, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.lastCalculationTreatments", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 88, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_delete_future_treatments", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 103, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_reshreshfromnightscout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 103, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 90, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.lastCalculationTreatments", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 96, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 55, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 55, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 77, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service.getTreatmentDataFromTime(DateUtil.now() + 1000, true)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 82, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_reshreshfromnightscout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 59, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 146, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 125, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iob", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 78, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 125, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 82, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 146, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 48, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iob", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 90, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(viewGroup.context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 21, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Throwable", "propertyName": "it", "upperBound": "kotlin/Throwable?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 98, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/Throwable", "propertyName": "it", "upperBound": "kotlin/Throwable?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 93, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "propertyName": "v", "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 110, "startColumn": 13, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "propertyType": "local"}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 125, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 77, "startColumn": 59, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AndroidSchedulers", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "AndroidSchedulers"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 155, "startColumn": 46, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_reshreshfromnightscout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 85, "startColumn": 27, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatments_reshreshfromnightscout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NSUpload", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 40, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "NSUpload"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "LayoutInflater.from(viewGroup.context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 21, "anchor": {"language": "java", "owner": "android.view.LayoutInflater", "kind": "method", "name": "from", "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "LayoutInflater.from(viewGroup.context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service.getTreatmentDataFromTime(DateUtil.now() + 1000, true)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 13, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentService", "kind": "method", "name": "getTreatmentDataFromTime", "descriptor": "(JZ)Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service.getTreatmentDataFromTime(DateUtil.now() + 1000, true)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Source", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 168, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "Source"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 146, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 113, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 175, "startColumn": 67, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 82, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 64, "startColumn": 21, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getService", "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 98, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 72, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 13, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getService", "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "profile", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 61, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder", "kind": "property", "name": "profile"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "profile"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 26, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 103, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 56, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 125, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "AndroidSchedulers", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "AndroidSchedulers"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 74, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 53, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 59, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "property", "name": "disposable"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "disposable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NSUpload", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 172, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "NSUpload"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 76, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 23, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 82, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.color"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 59, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatments_recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 90, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 168, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 123, "startColumn": 40, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 176, "startColumn": 33, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getService", "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 82, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment.carbs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 113, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment.carbs"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 166, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 75, "startColumn": 66, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_delete_future_treatments", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 69, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatments_delete_future_treatments"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 125, "startColumn": 45, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 57, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_reshreshfromnightscout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatments_reshreshfromnightscout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iob", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 126, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder", "kind": "property", "name": "iob"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "iob"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatments_recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t.carbs", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 74, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t.carbs"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 165, "startColumn": 90, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.color", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.color"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 67, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 103, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 153, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 170, "startColumn": 33, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getService", "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.lastCalculationTreatments", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 88, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getLastCalculationTreatments", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.lastCalculationTreatments"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 37, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 55, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "iob", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 78, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder", "kind": "property", "name": "iob"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "iob"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 193, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.layout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.layout"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "method", "name": "onViewCreated", "descriptor": "(View, Bundle?):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 146, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 59, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 49, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 164, "startColumn": 47, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 173, "startColumn": 74, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 56, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Source", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 123, "startColumn": 52, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "Source"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 127, "startColumn": 85, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 84, "startColumn": 42, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 71, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "OKDialog", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 25, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "OKDialog"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatments_recyclerview", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 9, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatments_recyclerview"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 48, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.lastCalculationTreatments", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 191, "startColumn": 96, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getLastCalculationTreatments", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.lastCalculationTreatments"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 169, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments", "kind": "property", "name": "treatment"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 55, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 58, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DateUtil", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 94, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "DateUtil"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "property", "name": "disposable"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "disposable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "NSUpload", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 74, "startColumn": 29, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "NSUpload"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "t", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 49, "anchor": {"language": "kotlin", "owner": "kotlin.collections.List", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "t"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.id", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 54, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.id"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 78, "startColumn": 25, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getService", "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 51, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "OKDialog", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "OKDialog"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 59, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "property", "name": "disposable"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "disposable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "treatmentsPlugin.service", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 72, "startColumn": 44, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getService", "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"}, "anchorRole": "receiver", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.service"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 110, "startColumn": 68, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "OKDialog", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 17, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "OKDialog"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 79, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "R.string"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "@EnhancedNullability io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 36, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 34, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 33, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "io/reactivex/disposables/Disposable!", "expectType": "@EnhancedNullability io/reactivex/disposables/Disposable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 90, "startColumn": 24, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "info/nightscout/androidaps/db/Treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 41, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "info/nightscout/androidaps/db/Treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "androidx/cardview/widget/CardView!", "expectType": "androidx/cardview/widget/CardView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 37, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 35, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<info/nightscout/androidaps/db/Treatment!>, kotlin/collections/List<info/nightscout/androidaps/db/Treatment!>?>", "expectType": "kotlin/collections/List<info/nightscout/androidaps/db/Treatment>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 63, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<info/nightscout/androidaps/db/Treatment!>, kotlin/collections/List<info/nightscout/androidaps/db/Treatment!>?>", "expectType": "kotlin/collections/List<info/nightscout/androidaps/db/Treatment>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 188, "startColumn": 66, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 32, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 35, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_carbs)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 145, "startColumn": 41, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_calculation)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 144, "startColumn": 36, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_remove)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "ERROR CLASS: Symbol not found for Treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 37, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "getTag", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "it.tag"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<Treatment!>, kotlin/collections/List<Treatment!>?>", "expectType": "kotlin/collections/List<ERROR CLASS: Symbol not found for Treatment>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 188, "startColumn": 66, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getTreatmentsFromHistory", "descriptor": "()Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.treatmentsFromHistory"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "ERROR CLASS: Symbol not found for Treatment", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 37, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "getTag", "descriptor": "()Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "it.tag"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 139, "startColumn": 34, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_date)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 147, "startColumn": 32, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.ns_sign)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 37, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.invalid_sign)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 46, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_mealorcorrection)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 140, "startColumn": 37, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_insulin)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 142, "startColumn": 33, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.treatments_iob)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ft<kotlin/collections/MutableList<Treatment!>, kotlin/collections/List<Treatment!>?>", "expectType": "kotlin/collections/List<ERROR CLASS: Symbol not found for Treatment>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 60, "startColumn": 63, "anchor": {"language": "java", "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin", "kind": "method", "name": "getTreatmentsFromHistory", "descriptor": "()Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatmentsPlugin.treatmentsFromHistory"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/widget/TextView!", "expectType": "android/widget/TextView", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 146, "startColumn": 32, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "itemView.findViewById(R.id.pump_sign)"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: CompositeDisposable", "propertyName": "disposable", "upperBound": "ERROR CLASS: Unresolved name: CompositeDisposable", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 38, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment", "kind": "property", "name": "disposable"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "private val disposable = CompositeDisposable()", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "propertyName": "v", "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 110, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onCreateViewHolder", "kind": "property", "name": "v"}, "anchorRole": "property", "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "val v = LayoutInflater.from(viewGroup.context).inflate(R.layout.treatments_bolus_item, viewGroup, false)", "propertyType": "local"}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 122, "startColumn": 44, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 122, "startColumn": 44, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "if (t.isSMB) \"SMB\" else if (t.mealBolus) resourceHelper.gs(R.string.mealbolus) else resourceHelper.gs(R.string.correctionbous)"}
     ],
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.recyclerview.widget.LinearLayoutManager"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["io.reactivex.disposables.CompositeDisposable"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 33, "startColumn": 1, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 155, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"]}
+    "Non-Null Assertion On Platform Type": [
+      {"issueName": "Non-Null Assertion On Platform Type", "severity": "possible bug", "confidenceLevel": "LOW", "layer": "EXPRESSION", "startLine": 155, "startColumn": 46, "affectedFiles": ["/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"], "content": "treatment.getBoluscalc()!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.LayoutInflater",
+        "kind": "method",
+        "name": "from",
+        "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "LayoutInflater.from(viewGroup.context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 110,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.LayoutInflater",
+            "kind": "method",
+            "name": "from",
+            "descriptor": "(Landroid/content/Context;)Landroid/view/LayoutInflater;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "LayoutInflater.from(viewGroup.context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 10,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 139,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_date)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 140,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_insulin)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 141,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_carbs)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 142,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_iob)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 143,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_mealorcorrection)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 144,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_remove)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 145,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.treatments_calculation)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 146,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.pump_sign)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 147,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.ns_sign)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/widget/TextView!",
+          "expectType": "android/widget/TextView",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 148,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "itemView.findViewById(R.id.invalid_sign)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "getTag",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "ERROR CLASS: Symbol not found for Treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 152,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "getTag",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "it.tag"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "ERROR CLASS: Symbol not found for Treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "getTag",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "it.tag"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentService",
+        "kind": "method",
+        "name": "getTreatmentDataFromTime",
+        "descriptor": "(JZ)Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service.getTreatmentDataFromTime(DateUtil.now() + 1000, true)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 193,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentService",
+            "kind": "method",
+            "name": "getTreatmentDataFromTime",
+            "descriptor": "(JZ)Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service.getTreatmentDataFromTime(DateUtil.now() + 1000, true)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+        "kind": "method",
+        "name": "getLastCalculationTreatments",
+        "descriptor": "()Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.lastCalculationTreatments",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 190,
+          "startColumn": 88,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getLastCalculationTreatments",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.lastCalculationTreatments"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.lastCalculationTreatments",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 191,
+          "startColumn": 96,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getLastCalculationTreatments",
+            "descriptor": "()Ljava/lang/Object;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.lastCalculationTreatments"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+        "kind": "method",
+        "name": "getService",
+        "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+      },
+      "issueCount": 6,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 64,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 72,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 78,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 170,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 176,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatmentsPlugin.service",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 193,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getService",
+            "descriptor": "()Linfo/nightscout/androidaps/plugins/treatments/TreatmentService;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.service"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+        "kind": "method",
+        "name": "getTreatmentsFromHistory",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableList<Treatment!>, kotlin/collections/List<Treatment!>?>",
+          "expectType": "kotlin/collections/List<ERROR CLASS: Symbol not found for Treatment>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 60,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getTreatmentsFromHistory",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.treatmentsFromHistory"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ft<kotlin/collections/MutableList<Treatment!>, kotlin/collections/List<Treatment!>?>",
+          "expectType": "kotlin/collections/List<ERROR CLASS: Symbol not found for Treatment>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 188,
+          "startColumn": 66,
+          "anchor": {
+            "language": "java",
+            "owner": "info.nightscout.androidaps.plugins.treatments.TreatmentsPlugin",
+            "kind": "method",
+            "name": "getTreatmentsFromHistory",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatmentsPlugin.treatmentsFromHistory"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 152,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 37,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder",
+        "kind": "property",
+        "name": "iob"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "iob",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 121,
+          "startColumn": 78,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder",
+            "kind": "property",
+            "name": "iob"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "iob"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "iob",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 126,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder",
+            "kind": "property",
+            "name": "iob"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "iob"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder",
+        "kind": "property",
+        "name": "profile"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "profile",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 61,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onBindViewHolder",
+            "kind": "property",
+            "name": "profile"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "profile"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onCreateViewHolder",
+        "kind": "property",
+        "name": "v"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]",
+          "propertyName": "v",
+          "upperBound": "ERROR CLASS: Ambiguity: inflate, [android/view/LayoutInflater.inflate, android/view/LayoutInflater.inflate]",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 110,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment.RecyclerViewAdapter.onCreateViewHolder",
+            "kind": "property",
+            "name": "v"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "val v = LayoutInflater.from(viewGroup.context).inflate(R.layout.treatments_bolus_item, viewGroup, false)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+        "kind": "method",
+        "name": "onViewCreated",
+        "descriptor": "(View, Bundle?):Unit"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 74,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 75,
+          "startColumn": 66,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 77,
+          "startColumn": 59,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "method",
+            "name": "onViewCreated",
+            "descriptor": "(View, Bundle?):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+        "kind": "property",
+        "name": "disposable"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 90,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "disposable"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "disposable"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "disposable",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "disposable"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: CompositeDisposable",
+          "propertyName": "disposable",
+          "upperBound": "ERROR CLASS: Unresolved name: CompositeDisposable",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments.TreatmentsBolusFragment",
+            "kind": "property",
+            "name": "disposable"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "private val disposable = CompositeDisposable()",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+        "kind": "property",
+        "name": "treatment"
+      },
+      "issueCount": 10,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 153,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 155,
+          "startColumn": 46,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 164,
+          "startColumn": 76,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 165,
+          "startColumn": 113,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 166,
+          "startColumn": 98,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 168,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 169,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 172,
+          "startColumn": 56,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 173,
+          "startColumn": 74,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "treatment",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 175,
+          "startColumn": 67,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "info.nightscout.androidaps.plugins.treatments.fragments",
+            "kind": "property",
+            "name": "treatment"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "treatment"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlin.collections.List",
+        "kind": "method",
+        "name": "get"
+      },
+      "issueCount": 11,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 117,
+          "startColumn": 59,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 82,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 119,
+          "startColumn": 74,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 120,
+          "startColumn": 23,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 122,
+          "startColumn": 48,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 122,
+          "startColumn": 72,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 123,
+          "startColumn": 40,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 124,
+          "startColumn": 59,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 125,
+          "startColumn": 45,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 127,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "t",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 49,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.List",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/info/nightscout/androidaps/plugins/treatments/fragments/TreatmentsBolusFragment.kt"
+          ],
+          "content": "t"
+        }
+      ]
+    }
+  ]
 }

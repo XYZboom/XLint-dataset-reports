@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:42:01.669530118+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0188-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:51:13.938595971+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0188-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,19 +22,224 @@
     "IssueStatistics": {
       "Excessive Parameters": 1,
       "Missing Nullability Annotation On Java": 6
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "getChildAt", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 16, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "MeasureResult", "parameterIndex": 5, "parameterName": "layoutData", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 27, "startColumn": 9, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "MeasureResult", "parameterIndex": 0, "parameterName": "renderUnit", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 18, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "MeasureResult", "parameterIndex": 0, "parameterName": "renderUnit", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 17, "startColumn": 18, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "mLayoutData", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 14, "startColumn": 19, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "mRenderUnit", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 9, "startColumn": 28, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "mLayoutData", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 14, "startColumn": 19, "anchor": {"language": "java", "owner": "com.facebook.rendercore.MeasureResult", "kind": "field", "name": "mLayoutData", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "MeasureResult", "parameterIndex": 0, "parameterName": "renderUnit", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 17, "startColumn": 18, "anchor": {"language": "java", "owner": "com.facebook.rendercore.MeasureResult", "kind": "constructor", "name": "MeasureResult", "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIII)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "MeasureResult", "parameterIndex": 5, "parameterName": "layoutData", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 27, "startColumn": 9, "anchor": {"language": "java", "owner": "com.facebook.rendercore.MeasureResult", "kind": "constructor", "name": "MeasureResult", "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIIILjava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "MeasureResult", "parameterIndex": 0, "parameterName": "renderUnit", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 18, "anchor": {"language": "java", "owner": "com.facebook.rendercore.MeasureResult", "kind": "constructor", "name": "MeasureResult", "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIIILjava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "getChildAt", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 54, "startColumn": 16, "anchor": {"language": "java", "owner": "com.facebook.rendercore.MeasureResult", "kind": "method", "name": "getChildAt", "descriptor": "(I)Lcom/facebook/rendercore/Node$LayoutResult;"}, "anchorRole": "return", "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.rendercore.MeasureResult", "functionName": "mRenderUnit", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 9, "startColumn": 28, "anchor": {"language": "java", "owner": "com.facebook.rendercore.MeasureResult", "kind": "field", "name": "mRenderUnit", "descriptor": "Lcom/facebook/rendercore/RenderUnit;"}, "anchorRole": "field", "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]}
     ],
     "Excessive Parameters": [
       {"issueName": "Excessive Parameters", "severity": "code smell", "arity": 6, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "MeasureResult(RenderUnit renderUnit,int widthSpec,int heightSpec,int measuredWidth,int measuredHeight,T layoutData)", "layer": "MEMBER", "valueParamList": ["RenderUnit renderUnit", "int widthSpec", "int heightSpec", "int measuredWidth", "int measuredHeight", "T layoutData"], "startLine": 21, "startColumn": 3, "affectedFiles": ["/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.MeasureResult",
+        "kind": "constructor",
+        "name": "MeasureResult",
+        "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIII)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.MeasureResult",
+          "functionName": "MeasureResult",
+          "parameterIndex": 0,
+          "parameterName": "renderUnit",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 17,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.MeasureResult",
+            "kind": "constructor",
+            "name": "MeasureResult",
+            "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIII)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.MeasureResult",
+        "kind": "constructor",
+        "name": "MeasureResult",
+        "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIIILjava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.MeasureResult",
+          "functionName": "MeasureResult",
+          "parameterIndex": 0,
+          "parameterName": "renderUnit",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 22,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.MeasureResult",
+            "kind": "constructor",
+            "name": "MeasureResult",
+            "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIIILjava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.MeasureResult",
+          "functionName": "MeasureResult",
+          "parameterIndex": 5,
+          "parameterName": "layoutData",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 27,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.MeasureResult",
+            "kind": "constructor",
+            "name": "MeasureResult",
+            "descriptor": "(Lcom/facebook/rendercore/RenderUnit;IIIILjava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.MeasureResult",
+        "kind": "field",
+        "name": "mLayoutData",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.MeasureResult",
+          "functionName": "mLayoutData",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 14,
+          "startColumn": 19,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.MeasureResult",
+            "kind": "field",
+            "name": "mLayoutData",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.MeasureResult",
+        "kind": "field",
+        "name": "mRenderUnit",
+        "descriptor": "Lcom/facebook/rendercore/RenderUnit;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.MeasureResult",
+          "functionName": "mRenderUnit",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 9,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.MeasureResult",
+            "kind": "field",
+            "name": "mRenderUnit",
+            "descriptor": "Lcom/facebook/rendercore/RenderUnit;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.rendercore.MeasureResult",
+        "kind": "method",
+        "name": "getChildAt",
+        "descriptor": "(I)Lcom/facebook/rendercore/Node$LayoutResult;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.rendercore.MeasureResult",
+          "functionName": "getChildAt",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 54,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.rendercore.MeasureResult",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(I)Lcom/facebook/rendercore/Node$LayoutResult;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-rendercore/src/main/java/com/facebook/rendercore/MeasureResult.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

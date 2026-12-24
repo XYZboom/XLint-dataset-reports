@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:59:53.586315698+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0226-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:00:07.894621224+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0226-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,21 +21,374 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 11
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 11,
+      "AnchorCount": 8,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "jwtService", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 10, "startColumn": 22, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forNone", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 17, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "issuerUrl", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 18, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forJwtToken", "parameterIndex": 0, "parameterName": "jwtService", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 18, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forApiKey", "parameterIndex": 0, "parameterName": "apiKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 28, "startColumn": 45, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "apiKey", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 13, "startColumn": 18, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "AuthHelper", "parameterIndex": 0, "parameterName": "authType", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 15, "startColumn": 31, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "authType", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 9, "startColumn": 25, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forJwtToken", "parameterIndex": 2, "parameterName": "issuerUrl", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 69, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forJwtToken", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 19, "startColumn": 17, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forApiKey", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 28, "startColumn": 17, "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "jwtService", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 10, "startColumn": 22, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "field", "name": "jwtService", "descriptor": "Lorg/stellar/anchor/auth/JwtService;"}, "anchorRole": "field", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forNone", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 34, "startColumn": 17, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "method", "name": "forNone", "descriptor": "()Lorg/stellar/anchor/auth/AuthHelper;"}, "anchorRole": "return", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "authType", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 9, "startColumn": 25, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "field", "name": "authType", "descriptor": "Lorg/stellar/anchor/config/IntegrationAuthConfig$AuthType;"}, "anchorRole": "field", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forJwtToken", "parameterIndex": 2, "parameterName": "issuerUrl", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 69, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "method", "name": "forJwtToken", "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"}, "anchorRole": "parameter", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "issuerUrl", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 12, "startColumn": 18, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "field", "name": "issuerUrl", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forJwtToken", "parameterIndex": 0, "parameterName": "jwtService", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 18, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "method", "name": "forJwtToken", "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"}, "anchorRole": "parameter", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forApiKey", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 28, "startColumn": 17, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "method", "name": "forApiKey", "descriptor": "(Ljava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"}, "anchorRole": "return", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forJwtToken", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 19, "startColumn": 17, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "method", "name": "forJwtToken", "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"}, "anchorRole": "return", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "apiKey", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 13, "startColumn": 18, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "field", "name": "apiKey", "descriptor": "Ljava/lang/String;"}, "anchorRole": "field", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "AuthHelper", "parameterIndex": 0, "parameterName": "authType", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 15, "startColumn": 31, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "constructor", "name": "AuthHelper", "descriptor": "(Lorg/stellar/anchor/config/IntegrationAuthConfig$AuthType;)V"}, "anchorRole": "parameter", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.auth.AuthHelper", "functionName": "forApiKey", "parameterIndex": 0, "parameterName": "apiKey", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 28, "startColumn": 45, "anchor": {"language": "java", "owner": "org.stellar.anchor.auth.AuthHelper", "kind": "method", "name": "forApiKey", "descriptor": "(Ljava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"}, "anchorRole": "parameter", "affectedFiles": ["/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "constructor",
+        "name": "AuthHelper",
+        "descriptor": "(Lorg/stellar/anchor/config/IntegrationAuthConfig$AuthType;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "AuthHelper",
+          "parameterIndex": 0,
+          "parameterName": "authType",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 15,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "constructor",
+            "name": "AuthHelper",
+            "descriptor": "(Lorg/stellar/anchor/config/IntegrationAuthConfig$AuthType;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "field",
+        "name": "apiKey",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "apiKey",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 13,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "field",
+            "name": "apiKey",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "field",
+        "name": "authType",
+        "descriptor": "Lorg/stellar/anchor/config/IntegrationAuthConfig$AuthType;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "authType",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 9,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "field",
+            "name": "authType",
+            "descriptor": "Lorg/stellar/anchor/config/IntegrationAuthConfig$AuthType;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "field",
+        "name": "issuerUrl",
+        "descriptor": "Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "issuerUrl",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 12,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "field",
+            "name": "issuerUrl",
+            "descriptor": "Ljava/lang/String;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "field",
+        "name": "jwtService",
+        "descriptor": "Lorg/stellar/anchor/auth/JwtService;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "jwtService",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 10,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "field",
+            "name": "jwtService",
+            "descriptor": "Lorg/stellar/anchor/auth/JwtService;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "method",
+        "name": "forApiKey",
+        "descriptor": "(Ljava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "forApiKey",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 28,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "method",
+            "name": "forApiKey",
+            "descriptor": "(Ljava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "forApiKey",
+          "parameterIndex": 0,
+          "parameterName": "apiKey",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 28,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "method",
+            "name": "forApiKey",
+            "descriptor": "(Ljava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "method",
+        "name": "forJwtToken",
+        "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "forJwtToken",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 19,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "method",
+            "name": "forJwtToken",
+            "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "forJwtToken",
+          "parameterIndex": 0,
+          "parameterName": "jwtService",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 20,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "method",
+            "name": "forJwtToken",
+            "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "forJwtToken",
+          "parameterIndex": 2,
+          "parameterName": "issuerUrl",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 20,
+          "startColumn": 69,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "method",
+            "name": "forJwtToken",
+            "descriptor": "(Lorg/stellar/anchor/auth/JwtService;JLjava/lang/String;)Lorg/stellar/anchor/auth/AuthHelper;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.auth.AuthHelper",
+        "kind": "method",
+        "name": "forNone",
+        "descriptor": "()Lorg/stellar/anchor/auth/AuthHelper;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.auth.AuthHelper",
+          "functionName": "forNone",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 34,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.auth.AuthHelper",
+            "kind": "method",
+            "name": "forNone",
+            "descriptor": "()Lorg/stellar/anchor/auth/AuthHelper;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/core/src/main/java/org/stellar/anchor/auth/AuthHelper.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

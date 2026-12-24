@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T17:53:10.199510188+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-c6p58bx4/R0130-A01/parent/checkout/library/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:46:51.575348657+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0130-A01/parent/checkout/library/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,17 +23,129 @@
       "Uncertain Nullable Platform Expression Usage": 1,
       "Uncertain Nullable Platform Caller": 1,
       "Nullable Passed To Platform Parameter": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-28/android.jar!/android/widget/ImageView.class", "calledFunctionName": "setImageBitmap", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 51, "affectedFiles": ["/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"]}
-    ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "T!", "expectType": "T", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 16, "affectedFiles": ["/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "T!", "expectType": "T", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 39, "startColumn": 16, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"], "content": "itemView.findViewById(this)"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/3f4085213569e7d8c96c7b208461f4aeb85d4ea1bd4a5b420fcfc694eb9a7c2a/android.jar!/android/widget/ImageView.class", "calledFunctionName": "setImageBitmap", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 73, "startColumn": 51, "anchor": {"language": "java", "owner": "android.widget.ImageView", "kind": "method", "name": "setImageBitmap", "descriptor": "(Landroid/graphics/Bitmap;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"], "content": "setImageBitmap(bitmap)"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "itemView.resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 48, "affectedFiles": ["/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "itemView.resources", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 48, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "getResources", "descriptor": "()Landroid/content/res/Resources;"}, "anchorRole": "receiver", "affectedFiles": ["/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"], "content": "itemView.resources"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "T!",
+          "expectType": "T",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 39,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"
+          ],
+          "content": "itemView.findViewById(this)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "getResources",
+        "descriptor": "()Landroid/content/res/Resources;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "itemView.resources",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 58,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "getResources",
+            "descriptor": "()Landroid/content/res/Resources;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"
+          ],
+          "content": "itemView.resources"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.widget.ImageView",
+        "kind": "method",
+        "name": "setImageBitmap",
+        "descriptor": "(Landroid/graphics/Bitmap;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/3f4085213569e7d8c96c7b208461f4aeb85d4ea1bd4a5b420fcfc694eb9a7c2a/android.jar!/android/widget/ImageView.class",
+          "calledFunctionName": "setImageBitmap",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 73,
+          "startColumn": 51,
+          "anchor": {
+            "language": "java",
+            "owner": "android.widget.ImageView",
+            "kind": "method",
+            "name": "setImageBitmap",
+            "descriptor": "(Landroid/graphics/Bitmap;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/chad/library/adapter/base/viewholder/BaseViewHolder.kt"
+          ],
+          "content": "setImageBitmap(bitmap)"
+        }
+      ]
+    }
+  ]
 }

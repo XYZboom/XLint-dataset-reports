@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:00:40.826931764+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0236-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:07:28.675385505+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0236-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,12 +21,87 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 2,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "toString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 20, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/SearchSpecJ.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "test", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 173, "startColumn": 43, "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/SearchSpecJ.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "toString", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 178, "startColumn": 20, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "toString", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/SearchSpecJ.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "functionName": "test", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 173, "startColumn": 43, "anchor": {"language": "java", "owner": "<unknown>", "kind": "method", "name": "test", "descriptor": "(Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/SearchSpecJ.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "test",
+        "descriptor": "(Ljava/lang/Object;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "test",
+          "parameterIndex": 0,
+          "parameterName": "component",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 173,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "test",
+            "descriptor": "(Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/SearchSpecJ.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "<unknown>",
+        "kind": "method",
+        "name": "toString",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "functionName": "toString",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 178,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "<unknown>",
+            "kind": "method",
+            "name": "toString",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/karibu-testing-v10/src/main/java/com/github/mvysny/kaributesting/v10/SearchSpecJ.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

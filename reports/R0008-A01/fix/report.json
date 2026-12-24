@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:26:35.609580381+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vuied3r1/R0008-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:34:26.882556280+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0008-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,27 +20,158 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Complex Kotlin Function": 1,
       "Uncertain Nullable Platform Type In Property": 1,
+      "Complex Kotlin Function": 1,
       "Uncertain Nullable Platform Caller": 4,
       "Use When Instead Of Cascade If": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 2
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/animation/ValueAnimator", "propertyName": "animator", "upperBound": "android/animation/ValueAnimator?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 103, "startColumn": 7, "anchor": {"language": "java", "owner": "android.animation.ValueAnimator", "kind": "method", "name": "ofFloat", "descriptor": "([F)Landroid/animation/ValueAnimator;"}, "anchorRole": "property", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "content": "val animator = ValueAnimator.ofFloat(0f, 1f)", "propertyType": "local"}
     ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 78, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 7, "anchor": {"language": "java", "owner": "android.animation.ValueAnimator", "kind": "method", "name": "ofFloat", "descriptor": "([F)Landroid/animation/ValueAnimator;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "content": "animator"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 7, "anchor": {"language": "java", "owner": "android.animation.ValueAnimator", "kind": "method", "name": "ofFloat", "descriptor": "([F)Landroid/animation/ValueAnimator;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "content": "animator"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 7, "anchor": {"language": "java", "owner": "android.animation.ValueAnimator", "kind": "method", "name": "ofFloat", "descriptor": "([F)Landroid/animation/ValueAnimator;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "content": "animator"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "animator", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 7, "anchor": {"language": "java", "owner": "android.animation.ValueAnimator", "kind": "method", "name": "ofFloat", "descriptor": "([F)Landroid/animation/ValueAnimator;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "content": "animator"}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.thoughtcrime.securesms.conversation.mutiselect.MultiselectItemAnimator.animateChange(oldHolder,newHolder,preLayoutInfo,postLayoutInfo)", "layer": "MEMBER", "valueParamList": ["oldHolder", "newHolder", "preLayoutInfo", "postLayoutInfo"], "startLine": 55, "startColumn": 3, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"]}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "android/animation/ValueAnimator", "propertyName": "animator", "upperBound": "android/animation/ValueAnimator?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 103, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "propertyType": "local"}
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 4, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 78, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"], "content": "if (selected.contains(part) && !partIsSelected) {\n        pendingSelectedAnimations.add(Selection(part, newHolder))\n        selected.remove(part)\n        isAnimationStarted = true\n      } else if (!selected.contains(part) && partIsSelected) {\n        pendingSelectedAnimations.add(Selection(part, newHolder))\n        selected.add(part)\n        isAnimationStarted = true\n      } else if (isInitialAnimation) {\n        pendingSelectedAnimations.add(Selection(part, newHolder))\n        isAnimationStarted = true\n      }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.animation.ValueAnimator",
+        "kind": "method",
+        "name": "ofFloat",
+        "descriptor": "([F)Landroid/animation/ValueAnimator;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "animator",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "android.animation.ValueAnimator",
+            "kind": "method",
+            "name": "ofFloat",
+            "descriptor": "([F)Landroid/animation/ValueAnimator;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"
+          ],
+          "content": "animator"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "animator",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 106,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "android.animation.ValueAnimator",
+            "kind": "method",
+            "name": "ofFloat",
+            "descriptor": "([F)Landroid/animation/ValueAnimator;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"
+          ],
+          "content": "animator"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "animator",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "android.animation.ValueAnimator",
+            "kind": "method",
+            "name": "ofFloat",
+            "descriptor": "([F)Landroid/animation/ValueAnimator;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"
+          ],
+          "content": "animator"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "animator",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 114,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "android.animation.ValueAnimator",
+            "kind": "method",
+            "name": "ofFloat",
+            "descriptor": "([F)Landroid/animation/ValueAnimator;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"
+          ],
+          "content": "animator"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "android/animation/ValueAnimator",
+          "propertyName": "animator",
+          "upperBound": "android/animation/ValueAnimator?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 103,
+          "startColumn": 7,
+          "anchor": {
+            "language": "java",
+            "owner": "android.animation.ValueAnimator",
+            "kind": "method",
+            "name": "ofFloat",
+            "descriptor": "([F)Landroid/animation/ValueAnimator;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/conversation/mutiselect/MultiselectItemAnimator.kt"
+          ],
+          "content": "val animator = ValueAnimator.ofFloat(0f, 1f)",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

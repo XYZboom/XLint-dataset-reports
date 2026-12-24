@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T19:27:15.433413736+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-1w6mfgq9/R0035-A01/parent/checkout/health/connect/connect-client/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T18:19:26.339403249+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-f4dv5d9i/R0035-A01/parent/checkout/health/connect/connect-client/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,54 +20,835 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 20,
       "Uncertain Nullable Platform Expression Usage": 4,
-      "Uncertain Nullable Platform Caller": 19,
       "Unused Import": 3,
       "Ignored Exception": 2,
       "Non-Null Assertion On Nullable Type": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 29,
+      "AnchorCount": 12,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 281, "startColumn": 33, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 280, "startColumn": 33, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 272, "startColumn": 25, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 337, "startColumn": 29, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/health/connect/HealthConnectManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 345, "startColumn": 33, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 355, "startColumn": 33, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response.records[0]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 35, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 21, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 35, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 36, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 76, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 245, "startColumn": 20, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 17, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 315, "startColumn": 21, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.requestedPermissions[i]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 342, "startColumn": 29, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.requestedPermissions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 340, "startColumn": 31, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "platformResponse", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 21, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 16, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 315, "startColumn": 71, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 25, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "platformResponse", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 21, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 318, "startColumn": 17, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 357, "startColumn": 27, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response.records[0]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 35, "anchor": {"language": "kotlin", "owner": "kotlin.collections.MutableList", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response.records[0]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "kotlinx.coroutines", "kind": "method", "name": "suspendCancellableCoroutine"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 16, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "wrapPlatformException", "descriptor": "(suspend () -> T):T"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 315, "startColumn": 71, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "wrapPlatformException", "descriptor": "(suspend () -> T):T"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "platformResponse", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 266, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "aggregateGroupByPeriod", "descriptor": "(AggregateGroupByPeriodRequest):List<AggregationResultGroupedByPeriod>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "platformResponse"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 357, "startColumn": 27, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bucketStartTime", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 41, "anchor": {"language": "java", "owner": "java.time.LocalDateTime", "kind": "method", "name": "plus", "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "bucketStartTime"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 318, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "kotlinx.coroutines", "kind": "method", "name": "suspendCancellableCoroutine"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 181, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "wrapPlatformException", "descriptor": "(suspend () -> T):T"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 17, "anchor": {"language": "kotlin", "owner": "kotlinx.coroutines", "kind": "method", "name": "suspendCancellableCoroutine"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 245, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.requestedPermissions[i]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 342, "startColumn": 29, "anchor": {"language": "kotlin", "owner": "kotlin.Array", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it.requestedPermissions[i]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 315, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "kotlinx.coroutines", "kind": "method", "name": "suspendCancellableCoroutine"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "platformResponse", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 276, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "aggregateGroupByPeriod", "descriptor": "(AggregateGroupByPeriodRequest):List<AggregationResultGroupedByPeriod>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "platformResponse"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it.requestedPermissions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 340, "startColumn": 31, "anchor": {"language": "java", "owner": "android.content.pm.PackageInfo", "kind": "field", "name": "requestedPermissions", "descriptor": "[Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it.requestedPermissions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 184, "startColumn": 35, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "wrapPlatformException", "descriptor": "(suspend () -> T):T"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 36, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 314, "startColumn": 76, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "response", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 201, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl", "kind": "method", "name": "wrapPlatformException", "descriptor": "(suspend () -> T):T"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "response"}
     ],
     "Ignored Exception": [
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 331, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "android.os.RemoteException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 182, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]}
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "android.os.RemoteException", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 182, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "throw RemoteException(\"No records\")"},
+      {"issueName": "Ignored Exception", "severity": "code smell", "calledByJava": false, "ignoredExceptions": "kotlin.Exception", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 331, "startColumn": 13, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "throw e.toKtException()"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/time/LocalDateTime", "propertyName": "bucketStartTime", "upperBound": "java/time/LocalDateTime?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 271, "startColumn": 21, "anchor": {"language": "java", "owner": "java.time.LocalDateTime", "kind": "method", "name": "plus", "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"}, "anchorRole": "property", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "val bucketStartTime =\n                        requestTimeRangeFilter.startTime!!.plus(\n                            request.timeRangeSlicer.multipliedBy(index)\n                        )", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/time/LocalDateTime", "propertyName": "bucketEndTime", "upperBound": "java/time/LocalDateTime?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 275, "startColumn": 21, "anchor": {"language": "java", "owner": "java.time.LocalDateTime", "kind": "method", "name": "plus", "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"}, "anchorRole": "property", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "val bucketEndTime = bucketStartTime.plus(request.timeRangeSlicer)", "propertyType": "local"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 280, "startColumn": 33, "anchor": {"language": "java", "owner": "android.health.connect.LocalTimeRangeFilter", "kind": "method", "name": "getEndTime", "descriptor": "()Ljava/time/LocalDateTime;"}, "anchorRole": "base", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "requestTimeRangeFilter.endTime!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 281, "startColumn": 33, "anchor": {"language": "java", "owner": "android.health.connect.LocalTimeRangeFilter", "kind": "method", "name": "getEndTime", "descriptor": "()Ljava/time/LocalDateTime;"}, "anchorRole": "base", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "requestTimeRangeFilter.endTime!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 272, "startColumn": 25, "anchor": {"language": "java", "owner": "android.health.connect.LocalTimeRangeFilter", "kind": "method", "name": "getStartTime", "descriptor": "()Ljava/time/LocalDateTime;"}, "anchorRole": "base", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "requestTimeRangeFilter.startTime!!"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 345, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "kotlin.Array", "kind": "method", "name": "get"}, "anchorRole": "return", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "it.requestedPermissions[i]"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 337, "startColumn": 29, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getPackageName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "context.packageName"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "android/health/connect/HealthConnectManager", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 89, "startColumn": 13, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getSystemService", "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "context.getSystemService(Context.HEALTHCONNECT_SERVICE) as HealthConnectManager"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "@EnhancedNullability kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 355, "startColumn": 33, "anchor": {"language": "java", "owner": "android.content.Context", "kind": "method", "name": "getPackageName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"], "content": "context.packageName"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.os.RemoteException"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 29, "startColumn": 1, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.health.connect.client.changes.DeletionChange"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 39, "startColumn": 1, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.health.connect.client.changes.UpsertionChange"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 40, "startColumn": 1, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.health.connect.client.changes.UpsertionChange"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 40, "startColumn": 1, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.health.connect.client.changes.DeletionChange"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 39, "startColumn": 1, "affectedFiles": ["/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getPackageName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "@EnhancedNullability kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 337,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getPackageName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "context.packageName"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "@EnhancedNullability kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 355,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getPackageName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "context.packageName"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.Context",
+        "kind": "method",
+        "name": "getSystemService",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "android/health/connect/HealthConnectManager",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 89,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.Context",
+            "kind": "method",
+            "name": "getSystemService",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "context.getSystemService(Context.HEALTHCONNECT_SERVICE) as HealthConnectManager"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.pm.PackageInfo",
+        "kind": "field",
+        "name": "requestedPermissions",
+        "descriptor": "[Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it.requestedPermissions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 340,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.pm.PackageInfo",
+            "kind": "field",
+            "name": "requestedPermissions",
+            "descriptor": "[Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it.requestedPermissions"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.health.connect.LocalTimeRangeFilter",
+        "kind": "method",
+        "name": "getEndTime",
+        "descriptor": "()Ljava/time/LocalDateTime;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 280,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.health.connect.LocalTimeRangeFilter",
+            "kind": "method",
+            "name": "getEndTime",
+            "descriptor": "()Ljava/time/LocalDateTime;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "requestTimeRangeFilter.endTime!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 281,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.health.connect.LocalTimeRangeFilter",
+            "kind": "method",
+            "name": "getEndTime",
+            "descriptor": "()Ljava/time/LocalDateTime;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "requestTimeRangeFilter.endTime!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.health.connect.LocalTimeRangeFilter",
+        "kind": "method",
+        "name": "getStartTime",
+        "descriptor": "()Ljava/time/LocalDateTime;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 272,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.health.connect.LocalTimeRangeFilter",
+            "kind": "method",
+            "name": "getStartTime",
+            "descriptor": "()Ljava/time/LocalDateTime;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "requestTimeRangeFilter.startTime!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.time.LocalDateTime",
+        "kind": "method",
+        "name": "plus",
+        "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "bucketStartTime",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 275,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "java.time.LocalDateTime",
+            "kind": "method",
+            "name": "plus",
+            "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "bucketStartTime"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "java/time/LocalDateTime",
+          "propertyName": "bucketStartTime",
+          "upperBound": "java/time/LocalDateTime?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 271,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.time.LocalDateTime",
+            "kind": "method",
+            "name": "plus",
+            "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "val bucketStartTime =\n                        requestTimeRangeFilter.startTime!!.plus(\n                            request.timeRangeSlicer.multipliedBy(index)\n                        )",
+          "propertyType": "local"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "java/time/LocalDateTime",
+          "propertyName": "bucketEndTime",
+          "upperBound": "java/time/LocalDateTime?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 275,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "java.time.LocalDateTime",
+            "kind": "method",
+            "name": "plus",
+            "descriptor": "(Ljava/time/temporal/TemporalAmount;)Ljava/time/LocalDateTime;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "val bucketEndTime = bucketStartTime.plus(request.timeRangeSlicer)",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 201,
+          "startColumn": 36,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 245,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 76,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 315,
+          "startColumn": 71,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 357,
+          "startColumn": 27,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+        "kind": "method",
+        "name": "aggregateGroupByPeriod",
+        "descriptor": "(AggregateGroupByPeriodRequest):List<AggregationResultGroupedByPeriod>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "platformResponse",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 266,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "aggregateGroupByPeriod",
+            "descriptor": "(AggregateGroupByPeriodRequest):List<AggregationResultGroupedByPeriod>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "platformResponse"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "platformResponse",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 276,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "aggregateGroupByPeriod",
+            "descriptor": "(AggregateGroupByPeriodRequest):List<AggregationResultGroupedByPeriod>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "platformResponse"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+        "kind": "method",
+        "name": "wrapPlatformException",
+        "descriptor": "(suspend () -> T):T"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 106,
+          "startColumn": 16,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "wrapPlatformException",
+            "descriptor": "(suspend () -> T):T"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 181,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "wrapPlatformException",
+            "descriptor": "(suspend () -> T):T"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 184,
+          "startColumn": 35,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "wrapPlatformException",
+            "descriptor": "(suspend () -> T):T"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 201,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "wrapPlatformException",
+            "descriptor": "(suspend () -> T):T"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 202,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "androidx.health.connect.client.impl.HealthConnectClientUpsideDownImpl",
+            "kind": "method",
+            "name": "wrapPlatformException",
+            "descriptor": "(suspend () -> T):T"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlin.Array",
+        "kind": "method",
+        "name": "get"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it.requestedPermissions[i]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 342,
+          "startColumn": 29,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.Array",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it.requestedPermissions[i]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 345,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.Array",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "it.requestedPermissions[i]"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlin.collections.MutableList",
+        "kind": "method",
+        "name": "get"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response.records[0]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 184,
+          "startColumn": 35,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.MutableList",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response.records[0]"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlinx.coroutines",
+        "kind": "method",
+        "name": "suspendCancellableCoroutine"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 314,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlinx.coroutines",
+            "kind": "method",
+            "name": "suspendCancellableCoroutine"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 315,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlinx.coroutines",
+            "kind": "method",
+            "name": "suspendCancellableCoroutine"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 317,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlinx.coroutines",
+            "kind": "method",
+            "name": "suspendCancellableCoroutine"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "response",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 318,
+          "startColumn": 17,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlinx.coroutines",
+            "kind": "method",
+            "name": "suspendCancellableCoroutine"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/health/connect/client/impl/HealthConnectClientUpsideDownImpl.kt"
+          ],
+          "content": "response"
+        }
+      ]
+    }
+  ]
 }

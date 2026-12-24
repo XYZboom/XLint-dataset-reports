@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:41:28.987527571+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0163-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:47:51.996989734+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0163-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,17 +21,260 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 7
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 7,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "TestComponent", "parameterIndex": 0, "parameterName": "simpleName", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 34, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "getEventState", "parameterIndex": 0, "parameterName": "eventHandler", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 193, "startColumn": 54, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "dispatchOnEventImpl", "parameterIndex": 0, "parameterName": "eventHandler", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 50, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "isEquivalentProps", "parameterIndex": 0, "parameterName": "other", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 46, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "dispatchOnEventImpl", "parameterIndex": 1, "parameterName": "eventState", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 71, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "getDispatchedEventHandlers", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 10, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "mDispatchedEventHandlers", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 46, "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "mDispatchedEventHandlers", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "field", "name": "mDispatchedEventHandlers", "descriptor": "Ljava/util/Map;"}, "anchorRole": "field", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "getDispatchedEventHandlers", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 189, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "method", "name": "getDispatchedEventHandlers", "descriptor": "()Ljava/util/Set;"}, "anchorRole": "return", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "dispatchOnEventImpl", "parameterIndex": 1, "parameterName": "eventState", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 71, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "method", "name": "dispatchOnEventImpl", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "getEventState", "parameterIndex": 0, "parameterName": "eventHandler", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 193, "startColumn": 54, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "method", "name": "getEventState", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "dispatchOnEventImpl", "parameterIndex": 0, "parameterName": "eventHandler", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 184, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "method", "name": "dispatchOnEventImpl", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "TestComponent", "parameterIndex": 0, "parameterName": "simpleName", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 51, "startColumn": 34, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "constructor", "name": "TestComponent", "descriptor": "(Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.testing.TestComponent", "functionName": "isEquivalentProps", "parameterIndex": 0, "parameterName": "other", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 164, "startColumn": 46, "anchor": {"language": "java", "owner": "com.facebook.litho.testing.TestComponent", "kind": "method", "name": "isEquivalentProps", "descriptor": "(Ljava/lang/Object;Z)Z"}, "anchorRole": "parameter", "affectedFiles": ["/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.TestComponent",
+        "kind": "constructor",
+        "name": "TestComponent",
+        "descriptor": "(Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "TestComponent",
+          "parameterIndex": 0,
+          "parameterName": "simpleName",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 51,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "constructor",
+            "name": "TestComponent",
+            "descriptor": "(Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.TestComponent",
+        "kind": "field",
+        "name": "mDispatchedEventHandlers",
+        "descriptor": "Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "mDispatchedEventHandlers",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "field",
+            "name": "mDispatchedEventHandlers",
+            "descriptor": "Ljava/util/Map;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.TestComponent",
+        "kind": "method",
+        "name": "dispatchOnEventImpl",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "dispatchOnEventImpl",
+          "parameterIndex": 0,
+          "parameterName": "eventHandler",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 184,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "method",
+            "name": "dispatchOnEventImpl",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "dispatchOnEventImpl",
+          "parameterIndex": 1,
+          "parameterName": "eventState",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 184,
+          "startColumn": 71,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "method",
+            "name": "dispatchOnEventImpl",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.TestComponent",
+        "kind": "method",
+        "name": "getDispatchedEventHandlers",
+        "descriptor": "()Ljava/util/Set;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "getDispatchedEventHandlers",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 189,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "method",
+            "name": "getDispatchedEventHandlers",
+            "descriptor": "()Ljava/util/Set;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.TestComponent",
+        "kind": "method",
+        "name": "getEventState",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "getEventState",
+          "parameterIndex": 0,
+          "parameterName": "eventHandler",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 193,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "method",
+            "name": "getEventState",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.testing.TestComponent",
+        "kind": "method",
+        "name": "isEquivalentProps",
+        "descriptor": "(Ljava/lang/Object;Z)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.testing.TestComponent",
+          "functionName": "isEquivalentProps",
+          "parameterIndex": 0,
+          "parameterName": "other",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 164,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.testing.TestComponent",
+            "kind": "method",
+            "name": "isEquivalentProps",
+            "descriptor": "(Ljava/lang/Object;Z)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-testing/src/main/java/com/facebook/litho/testing/TestComponent.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

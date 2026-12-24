@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T21:37:09.425563035+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-dvqqs9pa/R0263-A01/parent/checkout/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:18:20.638193368+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0263-A01/parent/checkout/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,84 +22,1230 @@
     "IssueStatistics": {
       "Complex Kotlin Function": 4,
       "Uncertain Nullable Platform Type In Property": 4,
-      "Uncertain Nullable Platform Caller": 30,
       "Uncertain Nullable Platform Expression Usage": 7,
+      "Uncertain Nullable Platform Caller": 30,
       "Unused Import": 4,
-      "Use When Instead Of Cascade If": 1,
       "Non-Null Assertion On Nullable Type": 3,
+      "Use When Instead Of Cascade If": 1,
       "Non JVM Static Companion Function": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 44,
+      "AnchorCount": 14,
+      "UnanchoredIssueCount": 10
     }
   },
   "Issues": {
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.onBackgroundDrawn(event)", "layer": "MEMBER", "valueParamList": ["event"], "startLine": 76, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.hideBazaarOrAH(chestName,stack)", "layer": "MEMBER", "valueParamList": ["chestName", "stack"], "startLine": 449, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 17, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.hide(chestName,stack)", "layer": "MEMBER", "valueParamList": ["chestName", "stack"], "startLine": 159, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.hideNpcSell(chestName,stack)", "layer": "MEMBER", "valueParamList": ["chestName", "stack"], "startLine": 367, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 40, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"hide_player_trade\"].asJsonObject"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/inventory/Container!", "expectType": "net/minecraft/inventory/ContainerChest", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 26, "anchor": {"language": "java", "owner": "net.minecraft.client.gui.inventory.GuiContainer", "kind": "field", "name": "inventorySlots", "descriptor": "Lnet/minecraft/inventory/Container;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "guiChest.inventorySlots"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/item/ItemStack!", "expectType": "net/minecraft/item/ItemStack", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 33, "anchor": {"language": "java", "owner": "net.minecraft.inventory.Slot", "kind": "method", "name": "getStack", "descriptor": "()Lnet/minecraft/item/ItemStack;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "slot.stack"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 36, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"hide_npc_sell\"].asJsonObject"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/inventory/Container!", "expectType": "net/minecraft/inventory/ContainerChest", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.gui.inventory.GuiContainer", "kind": "field", "name": "inventorySlots", "descriptor": "Lnet/minecraft/inventory/Container;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "guiChest.inventorySlots"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 56, "startColumn": 39, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"not_auctionable\"].asJsonObject"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 38, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"hide_in_storage\"].asJsonObject"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "slot.stack", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "jsonObject[\"description\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 37, "startColumn": 35, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 79, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 23, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"hide_npc_sell\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 36, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"hide_player_trade\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 40, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"armor\"].asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 23, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "category", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 34, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 40, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "first", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 38, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 56, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "data[\"filters\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 35, "startColumn": 30, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"hide_in_storage\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 38, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 31, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"items\"].asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 31, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 24, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"armor\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 23, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 14, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"not_auctionable\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 56, "startColumn": 39, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"salvage\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 23, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"items\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 31, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 71, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 31, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "slot.stack", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "data[\"filters\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 35, "startColumn": 30, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "data[\"filters\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 31, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "salvage"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"hide_in_storage\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 38, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"hide_in_storage\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 40, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "inventory", "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "SkyHanniMod.feature.inventory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 112, "startColumn": 56, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"armor\"].asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 23, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonArray", "descriptor": "()Lcom/google/gson/JsonArray;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "salvage.asJsonObject[\"armor\"].asJsonArray"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 24, "anchor": {"language": "java", "owner": "net.minecraft.client.Minecraft", "kind": "method", "name": "getMinecraft", "descriptor": "()Lnet/minecraft/client/Minecraft;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "Minecraft.getMinecraft()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"salvage\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 23, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"salvage\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 71, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"hide_npc_sell\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 36, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"hide_npc_sell\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 121, "startColumn": 17, "anchor": {"language": "java", "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent", "kind": "field", "name": "toolTip", "descriptor": "Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.toolTip"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 14, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "inventory", "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "SkyHanniMod.feature.inventory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 117, "startColumn": 13, "anchor": {"language": "java", "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent", "kind": "field", "name": "toolTip", "descriptor": "Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.toolTip"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "slot.stack", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 97, "startColumn": 17, "anchor": {"language": "java", "owner": "net.minecraft.inventory.Slot", "kind": "method", "name": "getStack", "descriptor": "()Lnet/minecraft/item/ItemStack;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "slot.stack"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"not_auctionable\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 56, "startColumn": 39, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"not_auctionable\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 23, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "salvage"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 31, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "inventory", "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "SkyHanniMod.feature.inventory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "category", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 36, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.features.chat.playerchat.PlayerChatFilter", "kind": "method", "name": "onRepoReload", "descriptor": "(RepositoryReloadEvent):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "category"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"items\"].asJsonArray", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 31, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonArray", "descriptor": "()Lcom/google/gson/JsonArray;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "salvage.asJsonObject[\"items\"].asJsonArray"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "slot.stack", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 94, "startColumn": 17, "anchor": {"language": "java", "owner": "net.minecraft.inventory.Slot", "kind": "method", "name": "getStack", "descriptor": "()Lnet/minecraft/item/ItemStack;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "slot.stack"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 13, "anchor": {"language": "java", "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent", "kind": "field", "name": "toolTip", "descriptor": "Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.toolTip"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "jsonObject[\"description\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 37, "startColumn": 35, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "jsonObject[\"description\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "SkyHanniMod.feature.inventory", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 17, "anchor": {"language": "java", "owner": "at.hannibal2.skyhanni.config.Features", "kind": "field", "name": "inventory", "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "SkyHanniMod.feature.inventory"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"items\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 31, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "salvage.asJsonObject[\"items\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 119, "startColumn": 13, "anchor": {"language": "java", "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent", "kind": "field", "name": "toolTip", "descriptor": "Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.toolTip"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "hideNotClickableItems[\"hide_player_trade\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 40, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "hideNotClickableItems[\"hide_player_trade\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "salvage.asJsonObject[\"armor\"]", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 68, "startColumn": 23, "anchor": {"language": "java", "owner": "com.google.gson.JsonObject", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "salvage.asJsonObject[\"armor\"]"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "first", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 118, "startColumn": 38, "anchor": {"language": "kotlin", "owner": "kotlin.collections.MutableList", "kind": "method", "name": "get"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "first"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 79, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "event.toolTip", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 17, "anchor": {"language": "java", "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent", "kind": "field", "name": "toolTip", "descriptor": "Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.toolTip"}
     ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/item/ItemStack", "propertyName": "stack", "upperBound": "net/minecraft/item/ItemStack?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 111, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "description", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 37, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/item/ItemStack", "propertyName": "stack", "upperBound": "net/minecraft/item/ItemStack?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 141, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/google/gson/JsonObject", "propertyName": "jsonObject", "upperBound": "com/google/gson/JsonObject?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 36, "startColumn": 17, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "propertyType": "local"}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/inventory/Container!", "expectType": "net/minecraft/inventory/ContainerChest", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 21, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 56, "startColumn": 39, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/inventory/Container!", "expectType": "net/minecraft/inventory/ContainerChest", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 109, "startColumn": 26, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 38, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/item/ItemStack!", "expectType": "net/minecraft/item/ItemStack", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 91, "startColumn": 33, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 55, "startColumn": 40, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/google/gson/JsonObject!", "expectType": "com/google/gson/JsonObject", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 51, "startColumn": 36, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 91, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 33, "startColumn": 24, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 50, "startColumn": 41, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
+    "Complex Kotlin Function": [
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.hideNpcSell(chestName,stack)", "layer": "MEMBER", "valueParamList": ["chestName", "stack"], "startLine": 367, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 17, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.hide(chestName,stack)", "layer": "MEMBER", "valueParamList": ["chestName", "stack"], "startLine": 159, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 11, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.onBackgroundDrawn(event)", "layer": "MEMBER", "valueParamList": ["event"], "startLine": 76, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
+      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.inventory.HideNotClickableItems.hideBazaarOrAH(chestName,stack)", "layer": "MEMBER", "valueParamList": ["chestName", "stack"], "startLine": 449, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.SkyHanniMod"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.bazaar.BazaarApi"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.garden.visitor.GardenVisitorFeatures"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.garden.visitor.GardenVisitorFeatures"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 10, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.garden.composter.ComposterOverlay"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 9, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"]}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 50, "startColumn": 41, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent", "kind": "method", "name": "getConstant", "descriptor": "(String):Unit"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.getConstant(\"HideNotClickableItems\")!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 33, "startColumn": 24, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent", "kind": "method", "name": "getConstant", "descriptor": "(String):Unit"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "event.getConstant(\"PlayerChatFilter\")!!"},
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 53, "startColumn": 33, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent", "kind": "method", "name": "getConstant", "descriptor": "(String):Unit"}, "anchorRole": "base", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "event.getConstant(\"TradeNpcs\")!!"}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 91, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "if (hide(chestName, slot.stack)) {\n                val opacity = SkyHanniMod.feature.inventory.hideNotClickableOpacity\n                val color = LorenzColor.DARK_GRAY.addOpacity(opacity)\n                slot.stack.background = color.rgb\n            } else if (reverseColor && SkyHanniMod.feature.inventory.hideNotClickableItemsGreenLine) {\n                val color = LorenzColor.GREEN.addOpacity(200)\n                slot.stack.borderLine = color.rgb\n            }"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/item/ItemStack", "propertyName": "stack", "upperBound": "net/minecraft/item/ItemStack?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 141, "startColumn": 9, "anchor": {"language": "java", "owner": "net.minecraft.inventory.Slot", "kind": "method", "name": "getStack", "descriptor": "()Lnet/minecraft/item/ItemStack;"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "val stack = slot.stack", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "description", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 37, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsString", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "val description = jsonObject[\"description\"].asString", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/item/ItemStack", "propertyName": "stack", "upperBound": "net/minecraft/item/ItemStack?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 111, "startColumn": 9, "anchor": {"language": "java", "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent", "kind": "field", "name": "itemStack", "descriptor": "Lnet/minecraft/item/ItemStack;"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"], "content": "val stack = event.itemStack", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/google/gson/JsonObject", "propertyName": "jsonObject", "upperBound": "com/google/gson/JsonObject?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 36, "startColumn": 17, "anchor": {"language": "java", "owner": "com.google.gson.JsonElement", "kind": "method", "name": "getAsJsonObject", "descriptor": "()Lcom/google/gson/JsonObject;"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "val jsonObject = category.asJsonObject", "propertyType": "local"}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.chat.playerchat.PlayerChatFilter.Companion.shouldChatFilter(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 14, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"]}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.features.chat.playerchat.PlayerChatFilter.Companion.shouldChatFilter(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 14, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"], "content": "fun shouldChatFilter(original: String): Boolean {\n            val message = original.lowercase()\n            for (filter in filters) {\n                filter.value.matchResult(message)?.let {\n                    return true\n                }\n            }\n\n            return false\n        }"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "at.hannibal2.skyhanni.config.Features",
+        "kind": "field",
+        "name": "inventory",
+        "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.inventory",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 92,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "inventory",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "SkyHanniMod.feature.inventory"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.inventory",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "inventory",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "SkyHanniMod.feature.inventory"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.inventory",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 132,
+          "startColumn": 14,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "inventory",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "SkyHanniMod.feature.inventory"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "SkyHanniMod.feature.inventory",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 156,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "at.hannibal2.skyhanni.config.Features",
+            "kind": "field",
+            "name": "inventory",
+            "descriptor": "Lat/hannibal2/skyhanni/config/features/Inventory;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "SkyHanniMod.feature.inventory"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsJsonArray",
+        "descriptor": "()Lcom/google/gson/JsonArray;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "salvage.asJsonObject[\"items\"].asJsonArray",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonArray",
+            "descriptor": "()Lcom/google/gson/JsonArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "salvage.asJsonObject[\"items\"].asJsonArray"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "salvage.asJsonObject[\"armor\"].asJsonArray",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonArray",
+            "descriptor": "()Lcom/google/gson/JsonArray;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "salvage.asJsonObject[\"armor\"].asJsonArray"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsJsonObject",
+        "descriptor": "()Lcom/google/gson/JsonObject;"
+      },
+      "issueCount": 7,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "salvage",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "salvage"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "salvage",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "salvage"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/gson/JsonObject!",
+          "expectType": "com/google/gson/JsonObject",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 51,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"hide_npc_sell\"].asJsonObject"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/gson/JsonObject!",
+          "expectType": "com/google/gson/JsonObject",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"hide_in_storage\"].asJsonObject"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/gson/JsonObject!",
+          "expectType": "com/google/gson/JsonObject",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 55,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"hide_player_trade\"].asJsonObject"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/google/gson/JsonObject!",
+          "expectType": "com/google/gson/JsonObject",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 56,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"not_auctionable\"].asJsonObject"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/google/gson/JsonObject",
+          "propertyName": "jsonObject",
+          "upperBound": "com/google/gson/JsonObject?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 36,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsJsonObject",
+            "descriptor": "()Lcom/google/gson/JsonObject;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"
+          ],
+          "content": "val jsonObject = category.asJsonObject",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonElement",
+        "kind": "method",
+        "name": "getAsString",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/String",
+          "propertyName": "description",
+          "upperBound": "kotlin/String?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 37,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonElement",
+            "kind": "method",
+            "name": "getAsString",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"
+          ],
+          "content": "val description = jsonObject[\"description\"].asString",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.gson.JsonObject",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+      },
+      "issueCount": 9,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "data[\"filters\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 35,
+          "startColumn": 30,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"
+          ],
+          "content": "data[\"filters\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "jsonObject[\"description\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 37,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"
+          ],
+          "content": "jsonObject[\"description\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "hideNotClickableItems[\"hide_npc_sell\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 51,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"hide_npc_sell\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "hideNotClickableItems[\"hide_in_storage\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"hide_in_storage\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "hideNotClickableItems[\"hide_player_trade\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 55,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"hide_player_trade\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "hideNotClickableItems[\"not_auctionable\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 56,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"not_auctionable\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "hideNotClickableItems[\"salvage\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 66,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "hideNotClickableItems[\"salvage\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "salvage.asJsonObject[\"items\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "salvage.asJsonObject[\"items\"]"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "salvage.asJsonObject[\"armor\"]",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.gson.JsonObject",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/String;)Lcom/google/gson/JsonElement;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "salvage.asJsonObject[\"armor\"]"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.Minecraft",
+        "kind": "method",
+        "name": "getMinecraft",
+        "descriptor": "()Lnet/minecraft/client/Minecraft;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Minecraft.getMinecraft()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 107,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.Minecraft",
+            "kind": "method",
+            "name": "getMinecraft",
+            "descriptor": "()Lnet/minecraft/client/Minecraft;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "Minecraft.getMinecraft()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.gui.inventory.GuiContainer",
+        "kind": "field",
+        "name": "inventorySlots",
+        "descriptor": "Lnet/minecraft/inventory/Container;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/inventory/Container!",
+          "expectType": "net/minecraft/inventory/ContainerChest",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 82,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.gui.inventory.GuiContainer",
+            "kind": "field",
+            "name": "inventorySlots",
+            "descriptor": "Lnet/minecraft/inventory/Container;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "guiChest.inventorySlots"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/inventory/Container!",
+          "expectType": "net/minecraft/inventory/ContainerChest",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 109,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.gui.inventory.GuiContainer",
+            "kind": "field",
+            "name": "inventorySlots",
+            "descriptor": "Lnet/minecraft/inventory/Container;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "guiChest.inventorySlots"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.inventory.Slot",
+        "kind": "method",
+        "name": "getStack",
+        "descriptor": "()Lnet/minecraft/item/ItemStack;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "slot.stack",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 94,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.inventory.Slot",
+            "kind": "method",
+            "name": "getStack",
+            "descriptor": "()Lnet/minecraft/item/ItemStack;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "slot.stack"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "slot.stack",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 97,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.inventory.Slot",
+            "kind": "method",
+            "name": "getStack",
+            "descriptor": "()Lnet/minecraft/item/ItemStack;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "slot.stack"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/item/ItemStack!",
+          "expectType": "net/minecraft/item/ItemStack",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 91,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.inventory.Slot",
+            "kind": "method",
+            "name": "getStack",
+            "descriptor": "()Lnet/minecraft/item/ItemStack;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "slot.stack"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "net/minecraft/item/ItemStack",
+          "propertyName": "stack",
+          "upperBound": "net/minecraft/item/ItemStack?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 141,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.inventory.Slot",
+            "kind": "method",
+            "name": "getStack",
+            "descriptor": "()Lnet/minecraft/item/ItemStack;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "val stack = slot.stack",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+        "kind": "field",
+        "name": "itemStack",
+        "descriptor": "Lnet/minecraft/item/ItemStack;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "net/minecraft/item/ItemStack",
+          "propertyName": "stack",
+          "upperBound": "net/minecraft/item/ItemStack?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 111,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+            "kind": "field",
+            "name": "itemStack",
+            "descriptor": "Lnet/minecraft/item/ItemStack;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "val stack = event.itemStack",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+        "kind": "field",
+        "name": "toolTip",
+        "descriptor": "Ljava/util/List;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "event.toolTip",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 117,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+            "kind": "field",
+            "name": "toolTip",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.toolTip"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "event.toolTip",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+            "kind": "field",
+            "name": "toolTip",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.toolTip"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "event.toolTip",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 119,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+            "kind": "field",
+            "name": "toolTip",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.toolTip"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "event.toolTip",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 121,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+            "kind": "field",
+            "name": "toolTip",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.toolTip"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "event.toolTip",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 124,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.event.entity.player.ItemTooltipEvent",
+            "kind": "field",
+            "name": "toolTip",
+            "descriptor": "Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.toolTip"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 79,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 68,
+          "startColumn": 71,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 112,
+          "startColumn": 56,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent",
+        "kind": "method",
+        "name": "getConstant",
+        "descriptor": "(String):Unit"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 33,
+          "startColumn": 24,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent",
+            "kind": "method",
+            "name": "getConstant",
+            "descriptor": "(String):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"
+          ],
+          "content": "event.getConstant(\"PlayerChatFilter\")!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 50,
+          "startColumn": 41,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent",
+            "kind": "method",
+            "name": "getConstant",
+            "descriptor": "(String):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.getConstant(\"HideNotClickableItems\")!!"
+        },
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 53,
+          "startColumn": 33,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.events.RepositoryReloadEvent",
+            "kind": "method",
+            "name": "getConstant",
+            "descriptor": "(String):Unit"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "event.getConstant(\"TradeNpcs\")!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.features.chat.playerchat.PlayerChatFilter",
+        "kind": "method",
+        "name": "onRepoReload",
+        "descriptor": "(RepositoryReloadEvent):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "category",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 36,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.features.chat.playerchat.PlayerChatFilter",
+            "kind": "method",
+            "name": "onRepoReload",
+            "descriptor": "(RepositoryReloadEvent):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/chat/playerchat/PlayerChatFilter.kt"
+          ],
+          "content": "category"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "kotlin.collections.MutableList",
+        "kind": "method",
+        "name": "get"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "first",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 118,
+          "startColumn": 38,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "kotlin.collections.MutableList",
+            "kind": "method",
+            "name": "get"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/features/inventory/HideNotClickableItems.kt"
+          ],
+          "content": "first"
+        }
+      ]
+    }
+  ]
 }

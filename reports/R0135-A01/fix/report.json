@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:50:01.423562591+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0135-A01/fix/checkout/brv/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:47:44.494575075+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0135-A01/fix/checkout/brv/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,57 +20,479 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 13,
       "Uncertain Nullable Platform Expression Usage": 3,
-      "Non-Null Assertion On Nullable Type": 1,
+      "Uncertain Nullable Platform Caller": 13,
       "Use When Instead Of Cascade If": 1,
+      "Non-Null Assertion On Nullable Type": 1,
       "Non JVM Field Companion Value": 2,
       "Nullable Passed To Platform Parameter": 4,
       "Kotlin Inherit Java Nullability Inconsistency": 4
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 13,
+      "AnchorCount": 10,
+      "UnanchoredIssueCount": 15
     }
   },
   "Issues": {
-    "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "finishLoadMore", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 365, "startColumn": 8, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "finishRefresh", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 342, "startColumn": 8, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "setEnableLoadMore", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 473, "startColumn": 55, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "setEnableRefresh", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 478, "startColumn": 54, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
-    ],
-    "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "removeView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 520, "startColumn": 24, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-gradle-home-legacy-1884549/caches/transforms-2/files-2.1/cc76ddfb676a11999185a93eeb38d5c1/jetified-refresh-layout-kernel-2.0.5-api.jar!/com/scwang/smart/refresh/layout/SmartRefreshLayout.class", "calledFunctionName": "finishRefresh", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 343, "startColumn": 47, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/Android/Sdk/platforms/android-30/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 521, "startColumn": 24, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-gradle-home-legacy-1884549/caches/transforms-2/files-2.1/cc76ddfb676a11999185a93eeb38d5c1/jetified-refresh-layout-kernel-2.0.5-api.jar!/com/scwang/smart/refresh/layout/simple/SimpleBoundaryDecider.class", "calledFunctionName": "canRefresh", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 49, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/scwang/smart/refresh/layout/api/RefreshLayout!", "expectType": "com/scwang/smart/refresh/layout/api/RefreshLayout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 480, "startColumn": 16, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "setEnableRefresh", "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "super.setEnableRefresh(enabled)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 519, "startColumn": 35, "anchor": {"language": "java", "owner": "android.view.View", "kind": "method", "name": "getContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "context"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/scwang/smart/refresh/layout/api/RefreshLayout!", "expectType": "com/scwang/smart/refresh/layout/api/RefreshLayout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 475, "startColumn": 16, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "setEnableLoadMore", "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "super.setEnableLoadMore(enabled)"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 39, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 17, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 64, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mRefreshContent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 9, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 17, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 64, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 39, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 39, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 17, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 64, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 133, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mRefreshContent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 152, "startColumn": 9, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "field", "name": "mRefreshContent", "descriptor": "Lcom/scwang/smart/refresh/layout/api/RefreshContent;"}, "anchorRole": "receiver", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "mRefreshContent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 64, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 128, "startColumn": 17, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R.styleable"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 42, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.styleable", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 124, "startColumn": 39, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "R.styleable"}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/scwang/smart/refresh/layout/api/RefreshLayout!", "expectType": "com/scwang/smart/refresh/layout/api/RefreshLayout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 475, "startColumn": 16, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/Context!", "expectType": "android/content/Context", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 519, "startColumn": 35, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "com/scwang/smart/refresh/layout/api/RefreshLayout!", "expectType": "com/scwang/smart/refresh/layout/api/RefreshLayout", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 480, "startColumn": 16, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
-    ],
-    "Non JVM Field Companion Value": [
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "com.drake.brv.PageRefreshLayout.Companion.startIndex", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 57, "startColumn": 9, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "com.drake.brv.PageRefreshLayout.Companion.preloadIndex", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 58, "startColumn": 9, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 522, "startColumn": 31, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
+    "Kotlin Inherit Java Nullability Inconsistency": [
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "finishLoadMore", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 365, "startColumn": 8, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "finishLoadMore", "descriptor": "(IZZ)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "setEnableRefresh", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 478, "startColumn": 54, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "setEnableRefresh", "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "setEnableLoadMore", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 473, "startColumn": 55, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "setEnableLoadMore", "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.drake.brv.PageRefreshLayout", "functionName": "finishRefresh", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 342, "startColumn": 8, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "finishRefresh", "descriptor": "(IZLjava/lang/Boolean;)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "return", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 401, "startColumn": 17, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 401, "startColumn": 17, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "if (field && stateLayout == null) {\n                    initStateLayout()\n                } else if (!field) {\n                    stateLayout?.showContent()\n                }"}
+    ],
+    "Nullable Passed To Platform Parameter": [
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2a3c1802deac0ff53f89436d25694a7078a9f3e9e519f225c4912d82dd755347/refresh-layout-kernel-2.0.5-64ee3db4c8-classes.jar!/com/scwang/smart/refresh/layout/SmartRefreshLayout.class", "calledFunctionName": "finishRefresh", "calledFunctionStartLine": 0, "parameterIndex": 2, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 343, "startColumn": 47, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout", "kind": "method", "name": "finishRefresh", "descriptor": "(IZLjava/lang/Boolean;)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"}, "anchorRole": "parameter", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "finishRefresh(delayed, success, noMoreData)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2a3c1802deac0ff53f89436d25694a7078a9f3e9e519f225c4912d82dd755347/refresh-layout-kernel-2.0.5-64ee3db4c8-classes.jar!/com/scwang/smart/refresh/layout/simple/SimpleBoundaryDecider.class", "calledFunctionName": "canRefresh", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 104, "startColumn": 49, "anchor": {"language": "java", "owner": "com.scwang.smart.refresh.layout.simple.SimpleBoundaryDecider", "kind": "method", "name": "canRefresh", "descriptor": "(Landroid/view/View;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "canRefresh(content)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "addView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 521, "startColumn": 24, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "addView", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "addView(contentView)"},
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/view/ViewGroup.class", "calledFunctionName": "removeView", "calledFunctionStartLine": 0, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 520, "startColumn": 24, "anchor": {"language": "java", "owner": "android.view.ViewGroup", "kind": "method", "name": "removeView", "descriptor": "(Landroid/view/View;)V"}, "anchorRole": "parameter", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "removeView(contentView)"}
+    ],
+    "Non JVM Field Companion Value": [
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "com.drake.brv.PageRefreshLayout.Companion.preloadIndex", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 58, "startColumn": 9, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "var preloadIndex = 3 // 全局预加载索引"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "com.drake.brv.PageRefreshLayout.Companion.startIndex", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 57, "startColumn": 9, "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "var startIndex = 1 // 全局分页初始索引"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 522, "startColumn": 31, "anchor": {"language": "kotlin", "owner": "com.drake.brv.PageRefreshLayout", "kind": "property", "name": "contentView", "descriptor": "View?"}, "anchorRole": "base", "affectedFiles": ["/com/drake/brv/PageRefreshLayout.kt"], "content": "contentView!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "addView",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/view/ViewGroup.class",
+          "calledFunctionName": "addView",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 521,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "addView",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "addView(contentView)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.ViewGroup",
+        "kind": "method",
+        "name": "removeView",
+        "descriptor": "(Landroid/view/View;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/7c06c58ff6c1be5e2d98a231661ed101c716b56b5ff174f2c49b0e75e2f2916a/android.jar!/android/view/ViewGroup.class",
+          "calledFunctionName": "removeView",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 520,
+          "startColumn": 24,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.ViewGroup",
+            "kind": "method",
+            "name": "removeView",
+            "descriptor": "(Landroid/view/View;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "removeView(contentView)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.view.View",
+        "kind": "method",
+        "name": "getContext",
+        "descriptor": "()Landroid/content/Context;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/Context!",
+          "expectType": "android/content/Context",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 519,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "android.view.View",
+            "kind": "method",
+            "name": "getContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "context"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+        "kind": "field",
+        "name": "mRefreshContent",
+        "descriptor": "Lcom/scwang/smart/refresh/layout/api/RefreshContent;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mRefreshContent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 152,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "field",
+            "name": "mRefreshContent",
+            "descriptor": "Lcom/scwang/smart/refresh/layout/api/RefreshContent;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "mRefreshContent"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+        "kind": "method",
+        "name": "finishLoadMore",
+        "descriptor": "(IZZ)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.drake.brv.PageRefreshLayout",
+          "functionName": "finishLoadMore",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 365,
+          "startColumn": 8,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "finishLoadMore",
+            "descriptor": "(IZZ)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+        "kind": "method",
+        "name": "finishRefresh",
+        "descriptor": "(IZLjava/lang/Boolean;)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.drake.brv.PageRefreshLayout",
+          "functionName": "finishRefresh",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 342,
+          "startColumn": 8,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "finishRefresh",
+            "descriptor": "(IZLjava/lang/Boolean;)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ]
+        },
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2a3c1802deac0ff53f89436d25694a7078a9f3e9e519f225c4912d82dd755347/refresh-layout-kernel-2.0.5-64ee3db4c8-classes.jar!/com/scwang/smart/refresh/layout/SmartRefreshLayout.class",
+          "calledFunctionName": "finishRefresh",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 2,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 343,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "finishRefresh",
+            "descriptor": "(IZLjava/lang/Boolean;)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "finishRefresh(delayed, success, noMoreData)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+        "kind": "method",
+        "name": "setEnableLoadMore",
+        "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.drake.brv.PageRefreshLayout",
+          "functionName": "setEnableLoadMore",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 473,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "setEnableLoadMore",
+            "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ]
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/scwang/smart/refresh/layout/api/RefreshLayout!",
+          "expectType": "com/scwang/smart/refresh/layout/api/RefreshLayout",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 475,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "setEnableLoadMore",
+            "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "super.setEnableLoadMore(enabled)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+        "kind": "method",
+        "name": "setEnableRefresh",
+        "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.drake.brv.PageRefreshLayout",
+          "functionName": "setEnableRefresh",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 478,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "setEnableRefresh",
+            "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ]
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "com/scwang/smart/refresh/layout/api/RefreshLayout!",
+          "expectType": "com/scwang/smart/refresh/layout/api/RefreshLayout",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 480,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.SmartRefreshLayout",
+            "kind": "method",
+            "name": "setEnableRefresh",
+            "descriptor": "(Z)Lcom/scwang/smart/refresh/layout/api/RefreshLayout;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "super.setEnableRefresh(enabled)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.scwang.smart.refresh.layout.simple.SimpleBoundaryDecider",
+        "kind": "method",
+        "name": "canRefresh",
+        "descriptor": "(Landroid/view/View;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/home/xyzboom/.xlint/nullability-overlays/2a3c1802deac0ff53f89436d25694a7078a9f3e9e519f225c4912d82dd755347/refresh-layout-kernel-2.0.5-64ee3db4c8-classes.jar!/com/scwang/smart/refresh/layout/simple/SimpleBoundaryDecider.class",
+          "calledFunctionName": "canRefresh",
+          "calledFunctionStartLine": 0,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 104,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "com.scwang.smart.refresh.layout.simple.SimpleBoundaryDecider",
+            "kind": "method",
+            "name": "canRefresh",
+            "descriptor": "(Landroid/view/View;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "canRefresh(content)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.drake.brv.PageRefreshLayout",
+        "kind": "property",
+        "name": "contentView",
+        "descriptor": "View?"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 522,
+          "startColumn": 31,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.drake.brv.PageRefreshLayout",
+            "kind": "property",
+            "name": "contentView",
+            "descriptor": "View?"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/drake/brv/PageRefreshLayout.kt"
+          ],
+          "content": "contentView!!"
+        }
+      ]
+    }
+  ]
 }

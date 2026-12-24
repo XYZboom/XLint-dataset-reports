@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:06:09.153928014+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0262-A01/parent/checkout/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:18:57.730466271+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0262-A01/parent/checkout/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -25,41 +25,583 @@
       "Uncertain Nullable Platform Caller": 11,
       "Uncertain Nullable Platform Expression Usage": 4,
       "Unused Import": 4
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 18,
+      "AnchorCount": 11,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "chatGUI", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 23, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 33, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "original", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 55, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "original", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 39, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "messageComponent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 55, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft().fontRendererObj", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 33, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "original", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 48, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft().ingameGUI", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 23, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MethodHandles.publicLookup()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "chatLinesField", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 25, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]}
-    ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.events.LorenzChatEvent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.SkyHanniMod"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.events.LorenzActionBarEvent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 4, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.chat.ChatFilterGui"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 7, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.events.LorenzChatEvent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 5, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.features.chat.ChatFilterGui"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 7, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["at.hannibal2.skyhanni.SkyHanniMod"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]}
     ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/collections/MutableList<net/minecraft/client/gui/ChatLine>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 25, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/util/IChatComponent!", "expectType": "net/minecraft/util/IChatComponent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 29, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 55, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 55, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]}
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "original", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 55, "anchor": {"language": "java", "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent", "kind": "field", "name": "message", "descriptor": "Lnet/minecraft/util/IChatComponent;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "original"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft().fontRendererObj", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 33, "anchor": {"language": "java", "owner": "net.minecraft.client.Minecraft", "kind": "field", "name": "fontRendererObj", "descriptor": "Lnet/minecraft/client/gui/FontRenderer;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "Minecraft.getMinecraft().fontRendererObj"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "chatLinesField", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 25, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.data.ChatManager", "kind": "property", "name": "chatLinesField"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "chatLinesField"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "messageComponent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 55, "anchor": {"language": "java", "owner": "net.minecraft.network.play.server.S02PacketChat", "kind": "method", "name": "getChatComponent", "descriptor": "()Lnet/minecraft/util/IChatComponent;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "messageComponent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "original", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 48, "anchor": {"language": "java", "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent", "kind": "field", "name": "message", "descriptor": "Lnet/minecraft/util/IChatComponent;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "original"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft().ingameGUI", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 23, "anchor": {"language": "java", "owner": "net.minecraft.client.Minecraft", "kind": "field", "name": "ingameGUI", "descriptor": "Lnet/minecraft/client/gui/GuiIngame;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "Minecraft.getMinecraft().ingameGUI"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 33, "anchor": {"language": "java", "owner": "net.minecraft.client.Minecraft", "kind": "method", "name": "getMinecraft", "descriptor": "()Lnet/minecraft/client/Minecraft;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "Minecraft.getMinecraft()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "original", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 105, "startColumn": 39, "anchor": {"language": "java", "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent", "kind": "field", "name": "message", "descriptor": "Lnet/minecraft/util/IChatComponent;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "original"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Minecraft.getMinecraft()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 156, "startColumn": 23, "anchor": {"language": "java", "owner": "net.minecraft.client.Minecraft", "kind": "method", "name": "getMinecraft", "descriptor": "()Lnet/minecraft/client/Minecraft;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "Minecraft.getMinecraft()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MethodHandles.publicLookup()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 9, "anchor": {"language": "java", "owner": "java.lang.invoke.MethodHandles", "kind": "method", "name": "publicLookup", "descriptor": "()Ljava/lang/invoke/MethodHandles$Lookup;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "MethodHandles.publicLookup()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "chatGUI", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 161, "startColumn": 9, "anchor": {"language": "java", "owner": "net.minecraft.client.gui.GuiIngame", "kind": "method", "name": "getChatGUI", "descriptor": "()Lnet/minecraft/client/gui/GuiNewChat;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "chatGUI"}
     ],
     "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/util/IChatComponent", "propertyName": "sibling", "upperBound": "net/minecraft/util/IChatComponent?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 117, "startColumn": 14, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/util/IChatComponent", "propertyName": "original", "upperBound": "net/minecraft/util/IChatComponent?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 81, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/lang/invoke/MethodHandle", "propertyName": "chatLinesField", "upperBound": "java/lang/invoke/MethodHandle?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 147, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "propertyType": "member"}
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/lang/invoke/MethodHandle", "propertyName": "chatLinesField", "upperBound": "java/lang/invoke/MethodHandle?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 147, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.data.ChatManager", "kind": "property", "name": "chatLinesField"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "private val chatLinesField by lazy {\n        MethodHandles.publicLookup().unreflectGetter(\n            ReflectionHelper.findField(GuiNewChat::class.java, \"chatLines\", \"field_146252_h\", \"h\")\n                .makeAccessible()\n        )\n    }", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/util/IChatComponent", "propertyName": "sibling", "upperBound": "net/minecraft/util/IChatComponent?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 117, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "at.hannibal2.skyhanni.data.ChatManager", "kind": "method", "name": "isSoopyMessage", "descriptor": "(IChatComponent):Boolean"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "sibling", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "net/minecraft/util/IChatComponent", "propertyName": "original", "upperBound": "net/minecraft/util/IChatComponent?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 81, "startColumn": 9, "anchor": {"language": "java", "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent", "kind": "field", "name": "message", "descriptor": "Lnet/minecraft/util/IChatComponent;"}, "anchorRole": "property", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "val original = event.message", "propertyType": "local"}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 13, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.data.ChatManager.isSoopyMessage(message)", "layer": "MEMBER", "valueParamList": ["message"], "startLine": 116, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 82, "startColumn": 55, "anchor": {"language": "java", "owner": "net.minecraft.util.IChatComponent", "kind": "method", "name": "getFormattedText", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "original.formattedText"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 55, "anchor": {"language": "java", "owner": "net.minecraft.util.IChatComponent", "kind": "method", "name": "getFormattedText", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "messageComponent.formattedText"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/Any!", "expectType": "kotlin/collections/MutableList<net/minecraft/client/gui/ChatLine>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 159, "startColumn": 25, "anchor": {"language": "java", "owner": "java.lang.invoke.MethodHandle", "kind": "method", "name": "invokeExact", "descriptor": "([Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "chatLinesField.invokeExact(chatGUI)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/util/IChatComponent!", "expectType": "net/minecraft/util/IChatComponent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 87, "startColumn": 29, "anchor": {"language": "java", "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent", "kind": "field", "name": "message", "descriptor": "Lnet/minecraft/util/IChatComponent;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/data/ChatManager.kt"], "content": "event.message"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.invoke.MethodHandles",
+        "kind": "method",
+        "name": "publicLookup",
+        "descriptor": "()Ljava/lang/invoke/MethodHandles$Lookup;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MethodHandles.publicLookup()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 148,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.invoke.MethodHandles",
+            "kind": "method",
+            "name": "publicLookup",
+            "descriptor": "()Ljava/lang/invoke/MethodHandles$Lookup;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "MethodHandles.publicLookup()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.invoke.MethodHandle",
+        "kind": "method",
+        "name": "invokeExact",
+        "descriptor": "([Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/Any!",
+          "expectType": "kotlin/collections/MutableList<net/minecraft/client/gui/ChatLine>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 159,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.invoke.MethodHandle",
+            "kind": "method",
+            "name": "invokeExact",
+            "descriptor": "([Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "chatLinesField.invokeExact(chatGUI)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.Minecraft",
+        "kind": "field",
+        "name": "fontRendererObj",
+        "descriptor": "Lnet/minecraft/client/gui/FontRenderer;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Minecraft.getMinecraft().fontRendererObj",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.Minecraft",
+            "kind": "field",
+            "name": "fontRendererObj",
+            "descriptor": "Lnet/minecraft/client/gui/FontRenderer;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "Minecraft.getMinecraft().fontRendererObj"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.Minecraft",
+        "kind": "field",
+        "name": "ingameGUI",
+        "descriptor": "Lnet/minecraft/client/gui/GuiIngame;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Minecraft.getMinecraft().ingameGUI",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 156,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.Minecraft",
+            "kind": "field",
+            "name": "ingameGUI",
+            "descriptor": "Lnet/minecraft/client/gui/GuiIngame;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "Minecraft.getMinecraft().ingameGUI"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.Minecraft",
+        "kind": "method",
+        "name": "getMinecraft",
+        "descriptor": "()Lnet/minecraft/client/Minecraft;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Minecraft.getMinecraft()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.Minecraft",
+            "kind": "method",
+            "name": "getMinecraft",
+            "descriptor": "()Lnet/minecraft/client/Minecraft;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "Minecraft.getMinecraft()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Minecraft.getMinecraft()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 156,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.Minecraft",
+            "kind": "method",
+            "name": "getMinecraft",
+            "descriptor": "()Lnet/minecraft/client/Minecraft;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "Minecraft.getMinecraft()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.gui.GuiIngame",
+        "kind": "method",
+        "name": "getChatGUI",
+        "descriptor": "()Lnet/minecraft/client/gui/GuiNewChat;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "chatGUI",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 161,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.gui.GuiIngame",
+            "kind": "method",
+            "name": "getChatGUI",
+            "descriptor": "()Lnet/minecraft/client/gui/GuiNewChat;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "chatGUI"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.network.play.server.S02PacketChat",
+        "kind": "method",
+        "name": "getChatComponent",
+        "descriptor": "()Lnet/minecraft/util/IChatComponent;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "messageComponent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.network.play.server.S02PacketChat",
+            "kind": "method",
+            "name": "getChatComponent",
+            "descriptor": "()Lnet/minecraft/util/IChatComponent;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "messageComponent"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.util.IChatComponent",
+        "kind": "method",
+        "name": "getFormattedText",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.util.IChatComponent",
+            "kind": "method",
+            "name": "getFormattedText",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "messageComponent.formattedText"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 82,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.util.IChatComponent",
+            "kind": "method",
+            "name": "getFormattedText",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "original.formattedText"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent",
+        "kind": "field",
+        "name": "message",
+        "descriptor": "Lnet/minecraft/util/IChatComponent;"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "original",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 82,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent",
+            "kind": "field",
+            "name": "message",
+            "descriptor": "Lnet/minecraft/util/IChatComponent;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "original"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "original",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 105,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent",
+            "kind": "field",
+            "name": "message",
+            "descriptor": "Lnet/minecraft/util/IChatComponent;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "original"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "original",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 108,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent",
+            "kind": "field",
+            "name": "message",
+            "descriptor": "Lnet/minecraft/util/IChatComponent;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "original"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/util/IChatComponent!",
+          "expectType": "net/minecraft/util/IChatComponent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 87,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent",
+            "kind": "field",
+            "name": "message",
+            "descriptor": "Lnet/minecraft/util/IChatComponent;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "event.message"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "net/minecraft/util/IChatComponent",
+          "propertyName": "original",
+          "upperBound": "net/minecraft/util/IChatComponent?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 81,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.client.event.ClientChatReceivedEvent",
+            "kind": "field",
+            "name": "message",
+            "descriptor": "Lnet/minecraft/util/IChatComponent;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "val original = event.message",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.data.ChatManager",
+        "kind": "method",
+        "name": "isSoopyMessage",
+        "descriptor": "(IChatComponent):Boolean"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "net/minecraft/util/IChatComponent",
+          "propertyName": "sibling",
+          "upperBound": "net/minecraft/util/IChatComponent?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 117,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.data.ChatManager",
+            "kind": "method",
+            "name": "isSoopyMessage",
+            "descriptor": "(IChatComponent):Boolean"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "sibling",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "at.hannibal2.skyhanni.data.ChatManager",
+        "kind": "property",
+        "name": "chatLinesField"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "chatLinesField",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 159,
+          "startColumn": 25,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.data.ChatManager",
+            "kind": "property",
+            "name": "chatLinesField"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "chatLinesField"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "java/lang/invoke/MethodHandle",
+          "propertyName": "chatLinesField",
+          "upperBound": "java/lang/invoke/MethodHandle?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 147,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "at.hannibal2.skyhanni.data.ChatManager",
+            "kind": "property",
+            "name": "chatLinesField"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/data/ChatManager.kt"
+          ],
+          "content": "private val chatLinesField by lazy {\n        MethodHandles.publicLookup().unreflectGetter(\n            ReflectionHelper.findField(GuiNewChat::class.java, \"chatLines\", \"field_146252_h\", \"h\")\n                .makeAccessible()\n        )\n    }",
+          "propertyType": "member"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:52:27.620627175+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0151-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:42:46.696198995+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0151-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -25,95 +25,1417 @@
       "Uncertain Nullable Platform Expression Usage": 5,
       "Unused Import": 1,
       "Implicit Single Expression Function": 9,
-      "Non-Null Assertion On Nullable Type": 1,
       "Use When Instead Of Cascade If": 3,
-      "Kotlin Inherit Java Nullability Inconsistency": 6
+      "Non-Null Assertion On Nullable Type": 1,
+      "Kotlin Inherit Java Nullability Inconsistency": 17
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 47,
+      "AnchorCount": 22,
+      "UnanchoredIssueCount": 32
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 284, "startColumn": 42, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 179, "startColumn": 60, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 368, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 13, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bundle", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 381, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 57, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 154, "startColumn": 44, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bundle", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 384, "startColumn": 31, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "c.removed", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 20, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FXGL.getDisplay()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 26, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 283, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 151, "startColumn": 37, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 42, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 180, "startColumn": 28, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 401, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 188, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 72, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "method", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 331, "startColumn": 26, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FXGL.getDisplay()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 162, "startColumn": 26, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 301, "startColumn": 46, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 35, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "c.addedSubList", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 309, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 378, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 40, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 394, "startColumn": 27, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 310, "startColumn": 47, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 300, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 41, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseButton", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 398, "startColumn": 31, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FXCollections", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 34, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 189, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isProcessInput()", "layer": "MEMBER", "valueParamList": [], "startLine": 90, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun isProcessInput() = processActions"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.getBindings()", "layer": "MEMBER", "valueParamList": [], "startLine": 74, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun getBindings() = bindings"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.getMousePositionWorld()", "layer": "MEMBER", "valueParamList": [], "startLine": 57, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun getMousePositionWorld() = Point2D(gameX, gameY)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.makeMouseEvent(btn,eventType,gameX,gameY,modifier)", "layer": "MEMBER", "valueParamList": ["btn", "eventType", "gameX", "gameY", "modifier"], "startLine": 287, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "private fun makeMouseEvent(btn: MouseButton, eventType: EventType<MouseEvent>,\n                       gameX: Double, gameY: Double, modifier: InputModifier) =\n        MouseEvent(eventType, gameX, gameY, gameX, gameY, btn, 0,\n                modifier == InputModifier.SHIFT,\n                modifier == InputModifier.CTRL,\n                modifier == InputModifier.ALT,\n                false, false, false, false, false, false, false, null)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isHeld(button)", "layer": "MEMBER", "valueParamList": ["button"], "startLine": 219, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun isHeld(button: MouseButton) = buttons.getOrDefault(button, false)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.makeKeyEvent(key,eventType,modifier)", "layer": "MEMBER", "valueParamList": ["key", "eventType", "modifier"], "startLine": 262, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "private fun makeKeyEvent(key: KeyCode, eventType: EventType<KeyEvent>, modifier: InputModifier) =\n        KeyEvent(eventType, \"\", key.toString(), key,\n                modifier == InputModifier.SHIFT,\n                modifier == InputModifier.CTRL,\n                modifier == InputModifier.ALT,\n                false)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.getMousePositionUI()", "layer": "MEMBER", "valueParamList": [], "startLine": 67, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun getMousePositionUI() = Point2D(sceneX, sceneY)"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isRegisterInput()", "layer": "MEMBER", "valueParamList": [], "startLine": 101, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun isRegisterInput() = registerInput"},
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isHeld(key)", "layer": "MEMBER", "valueParamList": ["key"], "startLine": 212, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "override fun isHeld(key: KeyCode) = keys.getOrDefault(key, false)"}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "getBindings", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 74, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "load", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 377, "startColumn": 23, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "addInputMapping", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 317, "startColumn": 34, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "onUpdateEvent", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 128, "startColumn": 32, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "scanForUserActions", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 327, "startColumn": 37, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "save", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 367, "startColumn": 23, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockKeyPress", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 273, "startColumn": 45, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockKeyPress", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockButtonPress", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 299, "startColumn": 34, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockButtonPress", "descriptor": "(Ljava/lang/Object;DDLcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "onKeyEvent", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 134, "startColumn": 29, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "onKeyEvent", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockKeyRelease", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 282, "startColumn": 33, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockKeyRelease", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "scanForUserActions", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 327, "startColumn": 37, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "scanForUserActions", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockKeyRelease", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 282, "startColumn": 47, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockKeyRelease", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "onUpdateEvent", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 128, "startColumn": 32, "anchor": {"language": "java", "owner": "com.almasb.fxgl.time.UpdateEventListener", "kind": "method", "name": "onUpdateEvent", "descriptor": "(Lcom/almasb/fxgl/time/UpdateEvent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockButtonRelease", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 308, "startColumn": 36, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockButtonRelease", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "onMouseEvent", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 147, "startColumn": 31, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "onMouseEvent", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/scene/Viewport;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "save", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 367, "startColumn": 23, "anchor": {"language": "java", "owner": "com.almasb.fxgl.settings.UserProfileSavable", "kind": "method", "name": "save", "descriptor": "(Lcom/almasb/fxgl/settings/UserProfile;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "getBindings", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 74, "startColumn": 5, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "getBindings", "descriptor": "()Ljava/util/Map;"}, "anchorRole": "return", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "onMouseEvent", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 147, "startColumn": 55, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "onMouseEvent", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/scene/Viewport;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockButtonPress", "parameterIndex": 3, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 299, "startColumn": 85, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockButtonPress", "descriptor": "(Ljava/lang/Object;DDLcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "load", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 377, "startColumn": 23, "anchor": {"language": "java", "owner": "com.almasb.fxgl.settings.UserProfileSavable", "kind": "method", "name": "load", "descriptor": "(Lcom/almasb/fxgl/settings/UserProfile;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockButtonRelease", "parameterIndex": 1, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 308, "startColumn": 57, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockButtonRelease", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "mockKeyPress", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 273, "startColumn": 31, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "mockKeyPress", "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.almasb.fxgl.input.FXGLInput", "functionName": "addInputMapping", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 317, "startColumn": 34, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.Input", "kind": "method", "name": "addInputMapping", "descriptor": "(Lcom/almasb/fxgl/input/InputMapping;)V"}, "anchorRole": "parameter", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
     ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isHeld(key)", "layer": "MEMBER", "valueParamList": ["key"], "startLine": 212, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.makeKeyEvent(key,eventType,modifier)", "layer": "MEMBER", "valueParamList": ["key", "eventType", "modifier"], "startLine": 262, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isHeld(button)", "layer": "MEMBER", "valueParamList": ["button"], "startLine": 219, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.getBindings()", "layer": "MEMBER", "valueParamList": [], "startLine": 74, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.getMousePositionUI()", "layer": "MEMBER", "valueParamList": [], "startLine": 67, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isRegisterInput()", "layer": "MEMBER", "valueParamList": [], "startLine": 101, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.getMousePositionWorld()", "layer": "MEMBER", "valueParamList": [], "startLine": 57, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.isProcessInput()", "layer": "MEMBER", "valueParamList": [], "startLine": 90, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.almasb.fxgl.input.FXGLInput.makeMouseEvent(btn,eventType,gameX,gameY,modifier)", "layer": "MEMBER", "valueParamList": ["btn", "eventType", "gameX", "gameY", "modifier"], "startLine": 287, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/lang/reflect/Method", "propertyName": "method", "upperBound": "java/lang/reflect/Method?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 330, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "method", "name": "scanForUserActions", "descriptor": "(Any):Unit"}, "anchorRole": "property", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "method", "propertyType": "local"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/almasb/fxgl/logging/Logger", "propertyName": "log", "upperBound": "com/almasb/fxgl/logging/Logger?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 48, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.app.FXGL.Companion", "kind": "method", "name": "getLogger", "descriptor": "(Class<*>):Unit"}, "anchorRole": "property", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "private val log = FXGL.getLogger(javaClass)", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: observableArrayList", "propertyName": "currentActions", "upperBound": "ERROR CLASS: Unresolved name: observableArrayList", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 76, "startColumn": 5, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "property", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "/**\n     * Currently active actions.\n     */\n    private val currentActions = FXCollections.observableArrayList<UserAction>()", "propertyType": "member"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 200, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bundle", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 381, "startColumn": 9, "anchor": {"language": "java", "owner": "com.almasb.fxgl.settings.UserProfile", "kind": "method", "name": "getBundle", "descriptor": "(Ljava/lang/String;)Lcom/almasb/easyio/serialization/Bundle;"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "bundle"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 57, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 130, "startColumn": 13, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "currentActions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 41, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 300, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 394, "startColumn": 27, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 179, "startColumn": 60, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "currentActions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FXCollections", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 79, "startColumn": 34, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "FXCollections"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 202, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "currentActions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 284, "startColumn": 42, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "method", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 331, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "method", "name": "scanForUserActions", "descriptor": "(Any):Unit"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "method"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 310, "startColumn": 47, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "MouseEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 72, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 188, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 154, "startColumn": 44, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "MouseEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 378, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 309, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "bundle", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 384, "startColumn": 31, "anchor": {"language": "java", "owner": "com.almasb.fxgl.settings.UserProfile", "kind": "method", "name": "getBundle", "descriptor": "(Ljava/lang/String;)Lcom/almasb/easyio/serialization/Bundle;"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "bundle"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseButton", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 398, "startColumn": 31, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "MouseButton"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FXGL.getDisplay()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 163, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.app.FXGL.Companion", "kind": "method", "name": "getDisplay", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "FXGL.getDisplay()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 180, "startColumn": 28, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "currentActions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 196, "startColumn": 20, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "currentActions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 283, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 151, "startColumn": 37, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "MouseEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 141, "startColumn": 42, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 401, "startColumn": 21, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 46, "startColumn": 40, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 189, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "currentActions", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 114, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "currentActions"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "currentActions"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 138, "startColumn": 35, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MouseEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 301, "startColumn": 46, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "MouseEvent"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "FXGL.getDisplay()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 162, "startColumn": 26, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.app.FXGL.Companion", "kind": "method", "name": "getDisplay", "descriptor": "():Unit"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "FXGL.getDisplay()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "c.removed", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 122, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "c.removed"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 239, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "KeyCode", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 190, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "KeyCode"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 368, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "c.addedSubList", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 120, "startColumn": 21, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "c.addedSubList"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 274, "startColumn": 9, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "property", "name": "log"}, "anchorRole": "receiver", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "log"}
+    ],
+    "Use When Instead Of Cascade If": [
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 119, "startColumn": 17, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "if (c.wasAdded()) {\n                    c.addedSubList.forEach { it.onActionBegin() }\n                } else if (c.wasRemoved()) {\n                    c.removed.forEach { it.onActionEnd() }\n                }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 138, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "if (keyEvent.eventType == KeyEvent.KEY_PRESSED) {\n            keys.put(keyEvent.code, true)\n            handlePressed(keyEvent)\n        } else if (keyEvent.eventType == KeyEvent.KEY_RELEASED) {\n            keys.put(keyEvent.code, false)\n            handleReleased(keyEvent)\n        }"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 151, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "if (mouseEvent.eventType == MouseEvent.MOUSE_PRESSED) {\n            buttons.put(mouseEvent.button, true)\n            handlePressed(mouseEvent)\n        } else if (mouseEvent.eventType == MouseEvent.MOUSE_RELEASED) {\n            buttons.put(mouseEvent.button, false)\n            handleReleased(mouseEvent)\n        }"}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: KeyEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 23, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 384, "startColumn": 50, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: KeyEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 284, "startColumn": 24, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: MouseEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 301, "startColumn": 23, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: MouseEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 310, "startColumn": 24, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 384, "startColumn": 50, "anchor": {"language": "java", "owner": "com.almasb.fxgl.input.UserAction", "kind": "method", "name": "getName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "binding.key.name"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: KeyEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 275, "startColumn": 23, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "method", "name": "makeKeyEvent", "descriptor": "(KeyCode, EventType<KeyEvent>, InputModifier):Unit"}, "anchorRole": "return", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "makeKeyEvent(key, KeyEvent.KEY_PRESSED, modifier)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: KeyEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 284, "startColumn": 24, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "method", "name": "makeKeyEvent", "descriptor": "(KeyCode, EventType<KeyEvent>, InputModifier):Unit"}, "anchorRole": "return", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "makeKeyEvent(key, KeyEvent.KEY_RELEASED, modifier)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: MouseEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 310, "startColumn": 24, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "method", "name": "makeMouseEvent", "descriptor": "(MouseButton, EventType<MouseEvent>, Double, Double, InputModifier):Unit"}, "anchorRole": "return", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "makeMouseEvent(button, MouseEvent.MOUSE_RELEASED, 0.0, 0.0, modifier)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "ERROR CLASS: Unresolved name: MouseEvent", "expectType": "ERROR CLASS: Symbol not found for InputEvent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 301, "startColumn": 23, "anchor": {"language": "kotlin", "owner": "com.almasb.fxgl.input.FXGLInput", "kind": "method", "name": "makeMouseEvent", "descriptor": "(MouseButton, EventType<MouseEvent>, Double, Double, InputModifier):Unit"}, "anchorRole": "return", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "makeMouseEvent(button, MouseEvent.MOUSE_PRESSED, gameX, gameY, modifier)"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.almasb.fxgl.app.FXGL"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 30, "startColumn": 1, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 357, "startColumn": 46, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
-    ],
-    "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 151, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 138, "startColumn": 9, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 119, "startColumn": 17, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: observableArrayList", "propertyName": "currentActions", "upperBound": "ERROR CLASS: Unresolved name: observableArrayList", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 76, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "java/lang/reflect/Method", "propertyName": "method", "upperBound": "java/lang/reflect/Method?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 330, "startColumn": 14, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "propertyType": "local"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/almasb/fxgl/logging/Logger", "propertyName": "log", "upperBound": "com/almasb/fxgl/logging/Logger?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 48, "startColumn": 5, "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "propertyType": "member"}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 357, "startColumn": 46, "anchor": {"language": "java", "owner": "java.util.HashMap", "kind": "method", "name": "get", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "base", "affectedFiles": ["/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"], "content": "inputMappings[name]!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "addInputMapping",
+        "descriptor": "(Lcom/almasb/fxgl/input/InputMapping;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "addInputMapping",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 317,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "addInputMapping",
+            "descriptor": "(Lcom/almasb/fxgl/input/InputMapping;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "getBindings",
+        "descriptor": "()Ljava/util/Map;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "getBindings",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 74,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "getBindings",
+            "descriptor": "()Ljava/util/Map;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "mockButtonPress",
+        "descriptor": "(Ljava/lang/Object;DDLcom/almasb/fxgl/input/InputModifier;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockButtonPress",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 299,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockButtonPress",
+            "descriptor": "(Ljava/lang/Object;DDLcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockButtonPress",
+          "parameterIndex": 3,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 299,
+          "startColumn": 85,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockButtonPress",
+            "descriptor": "(Ljava/lang/Object;DDLcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "mockButtonRelease",
+        "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockButtonRelease",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 308,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockButtonRelease",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockButtonRelease",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 308,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockButtonRelease",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "mockKeyPress",
+        "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockKeyPress",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 273,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockKeyPress",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockKeyPress",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 273,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockKeyPress",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "mockKeyRelease",
+        "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockKeyRelease",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 282,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockKeyRelease",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "mockKeyRelease",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 282,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "mockKeyRelease",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/input/InputModifier;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "onKeyEvent",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "onKeyEvent",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 134,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "onKeyEvent",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "onMouseEvent",
+        "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/scene/Viewport;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "onMouseEvent",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 147,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "onMouseEvent",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/scene/Viewport;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "onMouseEvent",
+          "parameterIndex": 1,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 147,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "onMouseEvent",
+            "descriptor": "(Ljava/lang/Object;Lcom/almasb/fxgl/scene/Viewport;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.Input",
+        "kind": "method",
+        "name": "scanForUserActions",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "scanForUserActions",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 327,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.Input",
+            "kind": "method",
+            "name": "scanForUserActions",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.input.UserAction",
+        "kind": "method",
+        "name": "getName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "kotlin/String!",
+          "expectType": "kotlin/String",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 384,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.input.UserAction",
+            "kind": "method",
+            "name": "getName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "binding.key.name"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.settings.UserProfileSavable",
+        "kind": "method",
+        "name": "load",
+        "descriptor": "(Lcom/almasb/fxgl/settings/UserProfile;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "load",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 377,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.settings.UserProfileSavable",
+            "kind": "method",
+            "name": "load",
+            "descriptor": "(Lcom/almasb/fxgl/settings/UserProfile;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.settings.UserProfileSavable",
+        "kind": "method",
+        "name": "save",
+        "descriptor": "(Lcom/almasb/fxgl/settings/UserProfile;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "save",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 367,
+          "startColumn": 23,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.settings.UserProfileSavable",
+            "kind": "method",
+            "name": "save",
+            "descriptor": "(Lcom/almasb/fxgl/settings/UserProfile;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.settings.UserProfile",
+        "kind": "method",
+        "name": "getBundle",
+        "descriptor": "(Ljava/lang/String;)Lcom/almasb/easyio/serialization/Bundle;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "bundle",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 381,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.settings.UserProfile",
+            "kind": "method",
+            "name": "getBundle",
+            "descriptor": "(Ljava/lang/String;)Lcom/almasb/easyio/serialization/Bundle;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "bundle"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "bundle",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 384,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.settings.UserProfile",
+            "kind": "method",
+            "name": "getBundle",
+            "descriptor": "(Ljava/lang/String;)Lcom/almasb/easyio/serialization/Bundle;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "bundle"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.almasb.fxgl.time.UpdateEventListener",
+        "kind": "method",
+        "name": "onUpdateEvent",
+        "descriptor": "(Lcom/almasb/fxgl/time/UpdateEvent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.almasb.fxgl.input.FXGLInput",
+          "functionName": "onUpdateEvent",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 128,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.almasb.fxgl.time.UpdateEventListener",
+            "kind": "method",
+            "name": "onUpdateEvent",
+            "descriptor": "(Lcom/almasb/fxgl/time/UpdateEvent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.HashMap",
+        "kind": "method",
+        "name": "get",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 357,
+          "startColumn": 46,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.HashMap",
+            "kind": "method",
+            "name": "get",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "inputMappings[name]!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.app.FXGL.Companion",
+        "kind": "method",
+        "name": "getDisplay",
+        "descriptor": "():Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "FXGL.getDisplay()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 162,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.app.FXGL.Companion",
+            "kind": "method",
+            "name": "getDisplay",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "FXGL.getDisplay()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "FXGL.getDisplay()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 163,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.app.FXGL.Companion",
+            "kind": "method",
+            "name": "getDisplay",
+            "descriptor": "():Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "FXGL.getDisplay()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.app.FXGL.Companion",
+        "kind": "method",
+        "name": "getLogger",
+        "descriptor": "(Class<*>):Unit"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/almasb/fxgl/logging/Logger",
+          "propertyName": "log",
+          "upperBound": "com/almasb/fxgl/logging/Logger?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 48,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.app.FXGL.Companion",
+            "kind": "method",
+            "name": "getLogger",
+            "descriptor": "(Class<*>):Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "private val log = FXGL.getLogger(javaClass)",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.input.FXGLInput",
+        "kind": "method",
+        "name": "makeKeyEvent",
+        "descriptor": "(KeyCode, EventType<KeyEvent>, InputModifier):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Unresolved name: KeyEvent",
+          "expectType": "ERROR CLASS: Symbol not found for InputEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 275,
+          "startColumn": 23,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "method",
+            "name": "makeKeyEvent",
+            "descriptor": "(KeyCode, EventType<KeyEvent>, InputModifier):Unit"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "makeKeyEvent(key, KeyEvent.KEY_PRESSED, modifier)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Unresolved name: KeyEvent",
+          "expectType": "ERROR CLASS: Symbol not found for InputEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 284,
+          "startColumn": 24,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "method",
+            "name": "makeKeyEvent",
+            "descriptor": "(KeyCode, EventType<KeyEvent>, InputModifier):Unit"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "makeKeyEvent(key, KeyEvent.KEY_RELEASED, modifier)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.input.FXGLInput",
+        "kind": "method",
+        "name": "makeMouseEvent",
+        "descriptor": "(MouseButton, EventType<MouseEvent>, Double, Double, InputModifier):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Unresolved name: MouseEvent",
+          "expectType": "ERROR CLASS: Symbol not found for InputEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 301,
+          "startColumn": 23,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "method",
+            "name": "makeMouseEvent",
+            "descriptor": "(MouseButton, EventType<MouseEvent>, Double, Double, InputModifier):Unit"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "makeMouseEvent(button, MouseEvent.MOUSE_PRESSED, gameX, gameY, modifier)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "ERROR CLASS: Unresolved name: MouseEvent",
+          "expectType": "ERROR CLASS: Symbol not found for InputEvent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 310,
+          "startColumn": 24,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "method",
+            "name": "makeMouseEvent",
+            "descriptor": "(MouseButton, EventType<MouseEvent>, Double, Double, InputModifier):Unit"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "makeMouseEvent(button, MouseEvent.MOUSE_RELEASED, 0.0, 0.0, modifier)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.input.FXGLInput",
+        "kind": "method",
+        "name": "scanForUserActions",
+        "descriptor": "(Any):Unit"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "method",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 331,
+          "startColumn": 26,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "method",
+            "name": "scanForUserActions",
+            "descriptor": "(Any):Unit"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "method"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "java/lang/reflect/Method",
+          "propertyName": "method",
+          "upperBound": "java/lang/reflect/Method?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 330,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "method",
+            "name": "scanForUserActions",
+            "descriptor": "(Any):Unit"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "method",
+          "propertyType": "local"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.input.FXGLInput",
+        "kind": "property",
+        "name": "currentActions"
+      },
+      "issueCount": 7,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "currentActions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 114,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "currentActions"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "currentActions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 130,
+          "startColumn": 13,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "currentActions"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "currentActions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 179,
+          "startColumn": 60,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "currentActions"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "currentActions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 180,
+          "startColumn": 28,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "currentActions"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "currentActions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 196,
+          "startColumn": 20,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "currentActions"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "currentActions",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 202,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "currentActions"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: observableArrayList",
+          "propertyName": "currentActions",
+          "upperBound": "ERROR CLASS: Unresolved name: observableArrayList",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 5,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "currentActions"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "/**\n     * Currently active actions.\n     */\n    private val currentActions = FXCollections.observableArrayList<UserAction>()",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.almasb.fxgl.input.FXGLInput",
+        "kind": "property",
+        "name": "log"
+      },
+      "issueCount": 10,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 106,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 200,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 239,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 274,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 283,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 300,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 309,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 368,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 378,
+          "startColumn": 9,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "log",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 401,
+          "startColumn": 21,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.almasb.fxgl.input.FXGLInput",
+            "kind": "property",
+            "name": "log"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/src/main/kotlin/com/almasb/fxgl/input/FXGLInput.kt"
+          ],
+          "content": "log"
+        }
+      ]
+    }
+  ]
 }

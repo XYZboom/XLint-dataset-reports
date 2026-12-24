@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:41:10.629123518+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0102-A01/parent/checkout/core/ui/src/main/kotlin"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:23:09.060197140+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0102-A01/parent/checkout/core/ui/src/main/kotlin"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,38 +20,149 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 1,
       "Complex Kotlin Function": 1,
+      "Uncertain Nullable Platform Type In Property": 1,
       "Use When Instead Of Cascade If": 4,
       "Non JVM Field Companion Value": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 3,
       "Non JVM Static Companion Function": 2
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 4,
+      "AnchorCount": 1,
+      "UnanchoredIssueCount": 8
     }
   },
   "Issues": {
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 37, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndices": [3], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndices": [], "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 8, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "returnTypeInconsistent": true, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 8, "anchor": {"language": "java", "owner": "android.text.method.NumberKeyListener", "kind": "method", "name": "filter", "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"}, "anchorRole": "return", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 37, "startColumn": 9, "anchor": {"language": "java", "owner": "android.text.method.NumberKeyListener", "kind": "method", "name": "filter", "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma", "functionName": "filter", "parameterIndex": 3, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 38, "startColumn": 9, "anchor": {"language": "java", "owner": "android.text.method.NumberKeyListener", "kind": "method", "name": "filter", "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"}, "anchorRole": "parameter", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
     ],
     "Use When Instead Of Cascade If": [
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 64, "startColumn": 13, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 79, "startColumn": 17, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 78, "startColumn": 13, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 59, "startColumn": 13, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 64, "startColumn": 13, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "if (c == '-') return \"\" // Nothing can be inserted in front of a '-'.\n            else if (c == '.' || c == ',') decimal = i"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 79, "startColumn": 17, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "if (i != startIndex || dstart != 0) strip = true\n                else if (sign >= 0) strip = true\n                else sign = i"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 59, "startColumn": 13, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "if (c == '-') sign = i\n            else if (c == '.' || c == ',') decimal = i"},
+      {"issueName": "Use When Instead Of Cascade If", "severity": "code smell", "cascadeDepth": 3, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "EXPRESSION", "startLine": 78, "startColumn": 13, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "if (c == '-') {\n                if (i != startIndex || dstart != 0) strip = true\n                else if (sign >= 0) strip = true\n                else sign = i\n            } else if (c == '.' || c == ',') {\n                if (decimal >= 0) strip = true\n                else decimal = i\n            }"}
     ],
     "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 120, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]},
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 132, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/CharSequence", "propertyName": "out", "upperBound": "kotlin/CharSequence?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 43, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "propertyType": "local"}
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name,unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name", "unknown parameter name"], "startLine": 120, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "/**\n         * Returns a DigitsKeyListener that accepts the digits 0 through 9,\n         * plus the minus sign (only at the beginning) and/or decimal point\n         * (only one per field) if specified.\n         */\n        fun getInstance(sign: Boolean, decimal: Boolean): DigitsKeyListenerWithComma? {\n            val kind = (if (sign) SIGN else 0) or if (decimal) DECIMAL else 0\n            if (sInstance[kind] != null) return sInstance[kind]\n            sInstance[kind] = DigitsKeyListenerWithComma(sign, decimal)\n            return sInstance[kind]\n        }"},
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.getInstance(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 132, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "/**\n         * Returns a DigitsKeyListener that accepts only the characters\n         * that appear in the specified String.  Note that not all characters\n         * may be available on every keyboard.\n         */\n        fun getInstance(accepted: String): DigitsKeyListenerWithComma {\n            // TODO: do we need a cache of these to avoid allocating?\n            val dim = DigitsKeyListenerWithComma()\n            dim.accepted = CharArray(accepted.length)\n            accepted.toCharArray(dim.accepted, 0, 0, accepted.length)\n            return dim\n        }"}
     ],
     "Complex Kotlin Function": [
       {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 23, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.filter(source,start,end,dest,dstart,dend)", "layer": "MEMBER", "valueParamList": ["source", "start", "end", "dest", "dstart", "dend"], "startLine": 36, "startColumn": 5, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
     ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/CharSequence", "propertyName": "out", "upperBound": "kotlin/CharSequence?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 43, "startColumn": 9, "anchor": {"language": "java", "owner": "android.text.method.NumberKeyListener", "kind": "method", "name": "filter", "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"}, "anchorRole": "property", "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "val out = super.filter(sourceSequence, startIndex, endIndex, dest, dstart, dend)", "propertyType": "local"}
+    ],
     "Non JVM Field Companion Value": [
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.instance", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 114, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"]}
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma.Companion.instance", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 114, "startColumn": 9, "affectedFiles": ["/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"], "content": "val instance: DigitsKeyListenerWithComma?\n            /**\n             * Returns a DigitsKeyListener that accepts the digits 0 through 9.\n             */\n            get() = getInstance(sign = false, decimal = false)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.text.method.NumberKeyListener",
+        "kind": "method",
+        "name": "filter",
+        "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma",
+          "functionName": "filter",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 37,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.method.NumberKeyListener",
+            "kind": "method",
+            "name": "filter",
+            "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma",
+          "functionName": "filter",
+          "parameterIndex": 3,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 38,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.method.NumberKeyListener",
+            "kind": "method",
+            "name": "filter",
+            "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"
+          ]
+        },
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "app.aaps.core.ui.elements.DigitsKeyListenerWithComma",
+          "functionName": "filter",
+          "returnTypeInconsistent": true,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 39,
+          "startColumn": 8,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.method.NumberKeyListener",
+            "kind": "method",
+            "name": "filter",
+            "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"
+          ]
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "kotlin/CharSequence",
+          "propertyName": "out",
+          "upperBound": "kotlin/CharSequence?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 43,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "android.text.method.NumberKeyListener",
+            "kind": "method",
+            "name": "filter",
+            "descriptor": "(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/app/aaps/core/ui/elements/DigitsKeyListenerWithComma.kt"
+          ],
+          "content": "val out = super.filter(sourceSequence, startIndex, endIndex, dest, dstart, dend)",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

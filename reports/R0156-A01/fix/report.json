@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:52:42.586049815+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0156-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:48:40.175159419+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0156-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,45 +23,998 @@
       "Platform Argument Passed To Non-Null Kotlin Parameter": 1,
       "Provide Immutable Collection": 1,
       "Missing Nullability Annotation On Java": 29
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 30,
+      "AnchorCount": 20,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getStateData", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 109, "startColumn": 68, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getAttributes", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 10, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getChildAt", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 81, "startColumn": 10, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getAXChildCount", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 257, "startColumn": 43, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getExtraInfo", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 131, "startColumn": 50, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getId", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 36, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "hitTest", "parameterIndex": 1, "parameterName": "touch", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 207, "startColumn": 48, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getData", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 58, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getExtraInfo", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 131, "startColumn": 10, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getSnapshot", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 163, "startColumn": 52, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getChildAt", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 81, "startColumn": 41, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getName", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 71, "startColumn": 38, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setValue", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 115, "startColumn": 20, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setHighlighted", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 144, "startColumn": 43, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "matches", "parameterIndex": 1, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 251, "startColumn": 53, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getPropData", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 80, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 71, "startColumn": 10, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "matches", "parameterIndex": 0, "parameterName": "query", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 251, "startColumn": 33, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getDecoration", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 245, "startColumn": 44, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getChildCount", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 41, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getId", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 10, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "highlightChildView", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 169, "startColumn": 40, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getAttributes", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 57, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getData", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 10, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "init", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 33, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setValue", "parameterIndex": 3, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 22, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setValue", "parameterIndex": 1, "parameterName": "path", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 16, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "invalidate", "parameterIndex": 0, "parameterName": "debugSection", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 45, "startColumn": 45, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "hitTest", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 207, "startColumn": 36, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]}
-    ],
-    "Platform Argument Passed To Non-Null Kotlin Parameter": [
-      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "getPropData", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 34, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getPropData", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 103, "startColumn": 80, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getPropData", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getId", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getId", "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getName", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 71, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getName", "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "invalidate", "parameterIndex": 0, "parameterName": "debugSection", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 45, "startColumn": 45, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "invalidate", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getAttributes", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 57, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getAttributes", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getDecoration", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 245, "startColumn": 44, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getDecoration", "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "matches", "parameterIndex": 0, "parameterName": "query", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 251, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "matches", "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getChildCount", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 76, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getChildCount", "descriptor": "(Ljava/lang/Object;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getExtraInfo", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 131, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getExtraInfo", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getData", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 58, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getData", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getChildAt", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 81, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getChildAt", "descriptor": "(Ljava/lang/Object;I)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "matches", "parameterIndex": 1, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 251, "startColumn": 53, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "matches", "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getAXChildCount", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 257, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getAXChildCount", "descriptor": "(Ljava/lang/Object;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getName", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 71, "startColumn": 38, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getName", "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setValue", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 115, "startColumn": 20, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "setValue", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getStateData", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 109, "startColumn": 68, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getStateData", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getAttributes", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 124, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getAttributes", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getExtraInfo", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 131, "startColumn": 50, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getExtraInfo", "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setHighlighted", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 144, "startColumn": 43, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "setHighlighted", "descriptor": "(Ljava/lang/Object;ZZ)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getChildAt", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 81, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getChildAt", "descriptor": "(Ljava/lang/Object;I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getId", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 66, "startColumn": 36, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getId", "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "hitTest", "parameterIndex": 1, "parameterName": "touch", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 207, "startColumn": 48, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "hitTest", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getSnapshot", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 163, "startColumn": 52, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getSnapshot", "descriptor": "(Ljava/lang/Object;Z)Ljava/lang/Object;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "init", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "init", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "highlightChildView", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 169, "startColumn": 40, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "highlightChildView", "descriptor": "(Ljava/lang/Object;Z)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "getData", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 86, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "getData", "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setValue", "parameterIndex": 1, "parameterName": "path", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 116, "startColumn": 16, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "setValue", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "hitTest", "parameterIndex": 0, "parameterName": "node", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 207, "startColumn": 36, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "hitTest", "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "functionName": "setValue", "parameterIndex": 3, "parameterName": "value", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 118, "startColumn": 22, "anchor": {"language": "java", "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "kind": "method", "name": "setValue", "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]}
     ],
     "Provide Immutable Collection": [
-      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.facebook.litho.editor.flipper.DataUtils.getPropData", "useJavaClassFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 12, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DataUtils.kt", "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"]}
+      {"issueName": "Provide Immutable Collection", "severity": "possible bug", "isFunction": true, "isProperty": false, "providerKtElementFqName": "com.facebook.litho.editor.flipper.DataUtils.getPropData", "useJavaClassFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 12, "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DataUtils.kt", "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"], "content": "DataUtils.getPropData(section)"}
+    ],
+    "Platform Argument Passed To Non-Null Kotlin Parameter": [
+      {"issueName": "Platform Argument Passed To Non-Null Kotlin Parameter", "severity": "code smell", "kotlinFunctionName": "getPropData", "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 106, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "com.facebook.litho.editor.flipper.DataUtils", "kind": "method", "name": "getPropData", "descriptor": "(Any):List<Named<FlipperObject>>"}, "anchorRole": "parameter", "affectedFiles": ["/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"], "content": "section"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getAXChildCount",
+        "descriptor": "(Ljava/lang/Object;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getAXChildCount",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 257,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getAXChildCount",
+            "descriptor": "(Ljava/lang/Object;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getAttributes",
+        "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getAttributes",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 124,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getAttributes",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getAttributes",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 124,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getAttributes",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getChildAt",
+        "descriptor": "(Ljava/lang/Object;I)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getChildAt",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 81,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(Ljava/lang/Object;I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getChildAt",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 81,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getChildAt",
+            "descriptor": "(Ljava/lang/Object;I)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getChildCount",
+        "descriptor": "(Ljava/lang/Object;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getChildCount",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 76,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getChildCount",
+            "descriptor": "(Ljava/lang/Object;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getData",
+        "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getData",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 86,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getData",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getData",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 86,
+          "startColumn": 58,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getData",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getDecoration",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getDecoration",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 245,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getDecoration",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getExtraInfo",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getExtraInfo",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 131,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getExtraInfo",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getExtraInfo",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 131,
+          "startColumn": 50,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getExtraInfo",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getId",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getId",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 66,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getId",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getId",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 66,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getId",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getName",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getName",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 71,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getName",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getName",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 71,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getName",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/String;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getPropData",
+        "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getPropData",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 103,
+          "startColumn": 80,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getPropData",
+            "descriptor": "(Ljava/lang/Object;)Ljava/util/List;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getSnapshot",
+        "descriptor": "(Ljava/lang/Object;Z)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getSnapshot",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 163,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getSnapshot",
+            "descriptor": "(Ljava/lang/Object;Z)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "getStateData",
+        "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "getStateData",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 109,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "getStateData",
+            "descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "highlightChildView",
+        "descriptor": "(Ljava/lang/Object;Z)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "highlightChildView",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 169,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "highlightChildView",
+            "descriptor": "(Ljava/lang/Object;Z)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "hitTest",
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "hitTest",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 207,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "hitTest",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "hitTest",
+          "parameterIndex": 1,
+          "parameterName": "touch",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 207,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "hitTest",
+            "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "init",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "init",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 63,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "init",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "invalidate",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "invalidate",
+          "parameterIndex": 0,
+          "parameterName": "debugSection",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 45,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "invalidate",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "matches",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Z"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "matches",
+          "parameterIndex": 0,
+          "parameterName": "query",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 251,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "matches",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "matches",
+          "parameterIndex": 1,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 251,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "matches",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "setHighlighted",
+        "descriptor": "(Ljava/lang/Object;ZZ)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "setHighlighted",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 144,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "setHighlighted",
+            "descriptor": "(Ljava/lang/Object;ZZ)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+        "kind": "method",
+        "name": "setValue",
+        "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "setValue",
+          "parameterIndex": 0,
+          "parameterName": "node",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 115,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "setValue",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "setValue",
+          "parameterIndex": 1,
+          "parameterName": "path",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 116,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "setValue",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+          "functionName": "setValue",
+          "parameterIndex": 3,
+          "parameterName": "value",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 118,
+          "startColumn": 22,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.editor.flipper.DebugSectionDescriptor",
+            "kind": "method",
+            "name": "setValue",
+            "descriptor": "(Ljava/lang/Object;[Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.facebook.litho.editor.flipper.DataUtils",
+        "kind": "method",
+        "name": "getPropData",
+        "descriptor": "(Any):List<Named<FlipperObject>>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Platform Argument Passed To Non-Null Kotlin Parameter",
+          "severity": "code smell",
+          "kotlinFunctionName": "getPropData",
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 106,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.facebook.litho.editor.flipper.DataUtils",
+            "kind": "method",
+            "name": "getPropData",
+            "descriptor": "(Any):List<Named<FlipperObject>>"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-editor-flipper/src/main/java/com/facebook/litho/editor/flipper/DebugSectionDescriptor.java"
+          ],
+          "content": "section"
+        }
+      ]
+    }
+  ]
 }

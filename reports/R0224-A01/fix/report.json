@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:59:47.415988918+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ea5dyvew/R0224-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:57:17.560848463+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0224-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,21 +21,342 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 11
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 11,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByIds", "parameterIndex": 0, "parameterName": "ids", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 73, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarMemo", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 24, "startColumn": 3, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "parameterIndex": 0, "parameterName": "accountId", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 30, "startColumn": 43, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByIds", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 3, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountId", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 3, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarMemo", "parameterIndex": 0, "parameterName": "stellarMemo", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 24, "startColumn": 55, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStatusCount", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 27, "startColumn": 3, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 29, "startColumn": 3, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStatusCount", "parameterIndex": 0, "parameterName": "status", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 27, "startColumn": 53, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "parameterIndex": 2, "parameterName": "status", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 32, "startColumn": 31, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "parameterIndex": 1, "parameterName": "memo", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 31, "startColumn": 37, "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountId", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 22, "startColumn": 3, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarAccountId", "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "return", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStatusCount", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 27, "startColumn": 3, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStatusCount", "descriptor": "(Ljava/lang/String;)Ljava/lang/Integer;"}, "anchorRole": "return", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarMemo", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 24, "startColumn": 3, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarMemo", "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "return", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 29, "startColumn": 3, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarAccountIdAndStellarMemoAndStatus", "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "return", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarMemo", "parameterIndex": 0, "parameterName": "stellarMemo", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 24, "startColumn": 55, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarMemo", "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "parameter", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "parameterIndex": 0, "parameterName": "accountId", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 30, "startColumn": 43, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarAccountIdAndStellarMemoAndStatus", "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "parameter", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByIds", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 3, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByIds", "descriptor": "(Ljava/util/Collection;)Ljava/util/List;"}, "anchorRole": "return", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByIds", "parameterIndex": 0, "parameterName": "ids", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 20, "startColumn": 73, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByIds", "descriptor": "(Ljava/util/Collection;)Ljava/util/List;"}, "anchorRole": "parameter", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "parameterIndex": 2, "parameterName": "status", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 32, "startColumn": 31, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarAccountIdAndStellarMemoAndStatus", "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "parameter", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStellarAccountIdAndStellarMemoAndStatus", "parameterIndex": 1, "parameterName": "memo", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 31, "startColumn": 37, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStellarAccountIdAndStellarMemoAndStatus", "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"}, "anchorRole": "parameter", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "functionName": "findByStatusCount", "parameterIndex": 0, "parameterName": "status", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 27, "startColumn": 53, "anchor": {"language": "java", "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo", "kind": "method", "name": "findByStatusCount", "descriptor": "(Ljava/lang/String;)Ljava/lang/Integer;"}, "anchorRole": "parameter", "affectedFiles": ["/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+        "kind": "method",
+        "name": "findByIds",
+        "descriptor": "(Ljava/util/Collection;)Ljava/util/List;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByIds",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 20,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByIds",
+            "descriptor": "(Ljava/util/Collection;)Ljava/util/List;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByIds",
+          "parameterIndex": 0,
+          "parameterName": "ids",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 20,
+          "startColumn": 73,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByIds",
+            "descriptor": "(Ljava/util/Collection;)Ljava/util/List;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+        "kind": "method",
+        "name": "findByStatusCount",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Integer;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStatusCount",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 27,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStatusCount",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Integer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStatusCount",
+          "parameterIndex": 0,
+          "parameterName": "status",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 27,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStatusCount",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Integer;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+        "kind": "method",
+        "name": "findByStellarAccountIdAndStellarMemoAndStatus",
+        "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"
+      },
+      "issueCount": 4,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarAccountIdAndStellarMemoAndStatus",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 29,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarAccountIdAndStellarMemoAndStatus",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarAccountIdAndStellarMemoAndStatus",
+          "parameterIndex": 0,
+          "parameterName": "accountId",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 30,
+          "startColumn": 43,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarAccountIdAndStellarMemoAndStatus",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarAccountIdAndStellarMemoAndStatus",
+          "parameterIndex": 1,
+          "parameterName": "memo",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 31,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarAccountIdAndStellarMemoAndStatus",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarAccountIdAndStellarMemoAndStatus",
+          "parameterIndex": 2,
+          "parameterName": "status",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 32,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarAccountIdAndStellarMemoAndStatus",
+            "descriptor": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+        "kind": "method",
+        "name": "findByStellarAccountId",
+        "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarAccountId",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 22,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarAccountId",
+            "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+        "kind": "method",
+        "name": "findByStellarMemo",
+        "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarMemo",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 24,
+          "startColumn": 3,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarMemo",
+            "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+          "functionName": "findByStellarMemo",
+          "parameterIndex": 0,
+          "parameterName": "stellarMemo",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 24,
+          "startColumn": 55,
+          "anchor": {
+            "language": "java",
+            "owner": "org.stellar.anchor.platform.data.JdbcSep31TransactionRepo",
+            "kind": "method",
+            "name": "findByStellarMemo",
+            "descriptor": "(Ljava/lang/String;)Ljava/util/Optional;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/platform/src/main/java/org/stellar/anchor/platform/data/JdbcSep31TransactionRepo.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

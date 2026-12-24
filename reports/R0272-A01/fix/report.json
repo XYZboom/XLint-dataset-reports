@@ -1,17 +1,17 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T16:18:17.556896021+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ut0mns0r/R0272-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:28:22.095526228+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-y1s0_ow_/R0272-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
       "classNumber": "0",
-      "fileNumber": "2",
-      "functionNumber": "4",
-      "lineNumber": "182",
-      "propertyNumber": "24"
+      "fileNumber": "1",
+      "functionNumber": "1",
+      "lineNumber": "42",
+      "propertyNumber": "7"
     },
     "JavaStatistics": {
       "classNumber": "0",
@@ -20,54 +20,199 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Type In Property": 6,
-      "Complex Kotlin Function": 1,
-      "Uncertain Nullable Platform Caller": 7,
-      "Uncertain Nullable Platform Expression Usage": 3,
-      "Unused Import": 5,
-      "Implicit Single Expression Function": 2,
+      "Uncertain Nullable Platform Type In Property": 2,
+      "Uncertain Nullable Platform Caller": 2,
+      "Unused Import": 3,
       "Nullable Passed To Platform Parameter": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 5,
+      "AnchorCount": 4,
+      "UnanchoredIssueCount": 3
     }
   },
   "Issues": {
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/data/Property.StringProperty", "propertyName": "TAGS", "upperBound": "com/todoroo/andlib/data/Property.StringProperty?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 20, "startColumn": 5, "anchor": {"language": "java", "owner": "com.todoroo.andlib.data.Property.StringProperty", "kind": "method", "name": "as", "descriptor": "(Ljava/lang/String;)Lcom/todoroo/andlib/data/Property$StringProperty;"}, "anchorRole": "property", "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "content": "private val TAGS =\n            StringProperty(\n                    null,\n                    \"group_concat(distinct(${TaskListFragment.TAGS_METADATA_JOIN}.tag_uid))\")\n            .`as`(\"tags\")", "propertyType": "member"},
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/Criterion", "propertyName": "JOIN_TAGS", "upperBound": "com/todoroo/andlib/sql/Criterion?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 15, "startColumn": 5, "anchor": {"language": "java", "owner": "com.todoroo.andlib.sql.Field", "kind": "method", "name": "eq", "descriptor": "(Ljava/lang/Object;)Lcom/todoroo/andlib/sql/Criterion;"}, "anchorRole": "property", "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "content": "private val JOIN_TAGS = Task.ID.eq(Field.field(\"${TaskListFragment.TAGS_METADATA_JOIN}.task\"))", "propertyType": "member"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "query", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 32, "anchor": {"language": "java", "owner": "com.todoroo.astrid.core.SortHelper", "kind": "method", "name": "adjustQueryForFlagsAndSort", "descriptor": "(Lorg/tasks/preferences/Preferences;Ljava/lang/String;I)Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "content": "query"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "query", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 31, "startColumn": 13, "anchor": {"language": "java", "owner": "com.todoroo.astrid.core.SortHelper", "kind": "method", "name": "adjustQueryForFlagsAndSort", "descriptor": "(Lorg/tasks/preferences/Preferences;Ljava/lang/String;I)Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "content": "query"}
+    ],
     "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.todoroo.andlib.data.Table"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.todoroo.astrid.activity.TaskListFragment"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 7, "startColumn": 1, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.todoroo.astrid.data.Task"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 15, "startColumn": 1, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.todoroo.andlib.data.Property.StringProperty"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 3, "startColumn": 1, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["com.todoroo.astrid.data.Task"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"]}
     ],
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "field(\"(${Query.select(field(\"group_concat(distinct(tag_uid))\")).from(Tag.TABLE).where(Task.ID.eq(Tag.TASK))} GROUP BY ${Tag.TASK})\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 23, "startColumn": 21, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "query", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 30, "startColumn": 32, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Query.select(field(\"group_concat(distinct(tag_uid))\"))", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 23, "startColumn": 31, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Query.select(field(\"group_concat(distinct(tag_uid))\")).from(Tag.TABLE)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 23, "startColumn": 31, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "query", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 31, "startColumn": 13, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "field(\"primary_sort\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 26, "startColumn": 21, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "field(\"secondary_sort\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 27, "startColumn": 21, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/Criterion", "propertyName": "JOIN_TAGS", "upperBound": "com/todoroo/andlib/sql/Criterion?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 15, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/QueryTemplate", "propertyName": "GOOGLE_AND_CALDAV_SUBTASKS", "upperBound": "com/todoroo/andlib/sql/QueryTemplate?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 43, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/Field", "propertyName": "RECURSIVE_TASK", "upperBound": "com/todoroo/andlib/sql/Field?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 20, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/QueryTemplate", "propertyName": "GOOGLE_SUBTASKS", "upperBound": "com/todoroo/andlib/sql/QueryTemplate?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 33, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/data/Property.StringProperty", "propertyName": "TAGS", "upperBound": "com/todoroo/andlib/data/Property.StringProperty?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 20, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "propertyType": "member"},
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "com/todoroo/andlib/sql/QueryTemplate", "propertyName": "CALDAV_SUBTASKS", "upperBound": "com/todoroo/andlib/sql/QueryTemplate?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 38, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"], "propertyType": "member"}
-    ],
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.data.TaskListQueryRecursive.newCaldavQuery(filter)", "layer": "MEMBER", "valueParamList": ["filter"], "startLine": 117, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.data.TaskListQueryRecursive.newGoogleTaskQuery(filter)", "layer": "MEMBER", "valueParamList": ["filter"], "startLine": 128, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 108, "startColumn": 17, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 65, "startColumn": 31, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 86, "startColumn": 29, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]}
-    ],
-    "Complex Kotlin Function": [
-      {"issueName": "Complex Kotlin Function", "severity": "code smell", "circleComplexity": 10, "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "org.tasks.data.TaskListQueryRecursive.getRecursiveQuery(filter,preferences,subtasks)", "layer": "MEMBER", "valueParamList": ["filter", "preferences", "subtasks"], "startLine": 50, "startColumn": 5, "affectedFiles": ["/org/tasks/data/TaskListQueryRecursive.kt"]}
-    ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-ut0mns0r/R0272-A01/fix/checkout/app/src/main/java/com/todoroo/andlib/data/Property.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 106, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 21, "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-y1s0_ow_/R0272-A01/fix/checkout/app/src/main/java/com/todoroo/andlib/data/Property.java", "calledFunctionName": "unknown method", "calledFunctionStartLine": 106, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 22, "startColumn": 21, "anchor": {"language": "java", "owner": "com.todoroo.andlib.data.Property.StringProperty", "kind": "constructor", "name": "StringProperty", "descriptor": "(Lcom/todoroo/andlib/data/Table;Ljava/lang/String;)V"}, "anchorRole": "parameter", "affectedFiles": ["/org/tasks/data/TaskListQueryNonRecursive.kt"], "content": "StringProperty(\n                    null,\n                    \"group_concat(distinct(${TaskListFragment.TAGS_METADATA_JOIN}.tag_uid))\")"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.todoroo.andlib.data.Property.StringProperty",
+        "kind": "constructor",
+        "name": "StringProperty",
+        "descriptor": "(Lcom/todoroo/andlib/data/Table;Ljava/lang/String;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-y1s0_ow_/R0272-A01/fix/checkout/app/src/main/java/com/todoroo/andlib/data/Property.java",
+          "calledFunctionName": "unknown method",
+          "calledFunctionStartLine": 106,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 22,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "com.todoroo.andlib.data.Property.StringProperty",
+            "kind": "constructor",
+            "name": "StringProperty",
+            "descriptor": "(Lcom/todoroo/andlib/data/Table;Ljava/lang/String;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/org/tasks/data/TaskListQueryNonRecursive.kt"
+          ],
+          "content": "StringProperty(\n                    null,\n                    \"group_concat(distinct(${TaskListFragment.TAGS_METADATA_JOIN}.tag_uid))\")"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.todoroo.andlib.data.Property.StringProperty",
+        "kind": "method",
+        "name": "as",
+        "descriptor": "(Ljava/lang/String;)Lcom/todoroo/andlib/data/Property$StringProperty;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/todoroo/andlib/data/Property.StringProperty",
+          "propertyName": "TAGS",
+          "upperBound": "com/todoroo/andlib/data/Property.StringProperty?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 20,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.todoroo.andlib.data.Property.StringProperty",
+            "kind": "method",
+            "name": "as",
+            "descriptor": "(Ljava/lang/String;)Lcom/todoroo/andlib/data/Property$StringProperty;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/tasks/data/TaskListQueryNonRecursive.kt"
+          ],
+          "content": "private val TAGS =\n            StringProperty(\n                    null,\n                    \"group_concat(distinct(${TaskListFragment.TAGS_METADATA_JOIN}.tag_uid))\")\n            .`as`(\"tags\")",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.todoroo.andlib.sql.Field",
+        "kind": "method",
+        "name": "eq",
+        "descriptor": "(Ljava/lang/Object;)Lcom/todoroo/andlib/sql/Criterion;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "com/todoroo/andlib/sql/Criterion",
+          "propertyName": "JOIN_TAGS",
+          "upperBound": "com/todoroo/andlib/sql/Criterion?",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 15,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "com.todoroo.andlib.sql.Field",
+            "kind": "method",
+            "name": "eq",
+            "descriptor": "(Ljava/lang/Object;)Lcom/todoroo/andlib/sql/Criterion;"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/tasks/data/TaskListQueryNonRecursive.kt"
+          ],
+          "content": "private val JOIN_TAGS = Task.ID.eq(Field.field(\"${TaskListFragment.TAGS_METADATA_JOIN}.task\"))",
+          "propertyType": "member"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.todoroo.astrid.core.SortHelper",
+        "kind": "method",
+        "name": "adjustQueryForFlagsAndSort",
+        "descriptor": "(Lorg/tasks/preferences/Preferences;Ljava/lang/String;I)Ljava/lang/String;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "query",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 30,
+          "startColumn": 32,
+          "anchor": {
+            "language": "java",
+            "owner": "com.todoroo.astrid.core.SortHelper",
+            "kind": "method",
+            "name": "adjustQueryForFlagsAndSort",
+            "descriptor": "(Lorg/tasks/preferences/Preferences;Ljava/lang/String;I)Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/data/TaskListQueryNonRecursive.kt"
+          ],
+          "content": "query"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "query",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 31,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "com.todoroo.astrid.core.SortHelper",
+            "kind": "method",
+            "name": "adjustQueryForFlagsAndSort",
+            "descriptor": "(Lorg/tasks/preferences/Preferences;Ljava/lang/String;I)Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/tasks/data/TaskListQueryNonRecursive.kt"
+          ],
+          "content": "query"
+        }
+      ]
+    }
+  ]
 }

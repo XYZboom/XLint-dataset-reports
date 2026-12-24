@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T19:31:41.616403561+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-mn9y2j0h/R0040-A01/fix/checkout/compose/lint/common/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T12:51:15.356908391+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-kvqbulcu/R0040-A01/fix/checkout/compose/lint/common/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -24,6 +24,11 @@
       "Implicit Single Expression Function": 1,
       "Non-Null Assertion On Nullable Type": 1,
       "Incomprehensible Java Facade Name": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 2,
+      "UnanchoredIssueCount": 2
     }
   },
   "Issues": {
@@ -31,14 +36,99 @@
       {"issueName": "Incomprehensible Java Facade Name", "severity": "suggestion", "hasTopLevelFunction": true, "hasTopLevelProperty": true, "javaFacadeName": "ComposableUtilsKt", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
     ],
     "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.compose.lint.ComposableBodyVisitor.parentUElements()", "layer": "MEMBER", "valueParamList": [], "startLine": 203, "startColumn": 5, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "androidx.compose.lint.ComposableBodyVisitor.parentUElements()", "layer": "MEMBER", "valueParamList": [], "startLine": 203, "startColumn": 5, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"], "content": "/**\n     * Returns all parent [UElement]s until and including the boundary lambda / method.\n     */\n    fun parentUElements() = parentUElements"}
     ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 31, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 281, "startColumn": 10, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 281, "startColumn": 10, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 107, "startColumn": 31, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"], "content": "it"}
     ],
     "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 151, "startColumn": 30, "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"]}
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 151, "startColumn": 30, "anchor": {"language": "kotlin", "owner": "org.jetbrains.kotlin.psi.psiUtil", "kind": "method", "name": "getParentOfType"}, "anchorRole": "base", "affectedFiles": ["/androidx/compose/lint/ComposableUtils.kt"], "content": "containingMethod!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 107,
+          "startColumn": 31,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/compose/lint/ComposableUtils.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 281,
+          "startColumn": 10,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/androidx/compose/lint/ComposableUtils.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.jetbrains.kotlin.psi.psiUtil",
+        "kind": "method",
+        "name": "getParentOfType"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 151,
+          "startColumn": 30,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.jetbrains.kotlin.psi.psiUtil",
+            "kind": "method",
+            "name": "getParentOfType"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/androidx/compose/lint/ComposableUtils.kt"
+          ],
+          "content": "containingMethod!!"
+        }
+      ]
+    }
+  ]
 }

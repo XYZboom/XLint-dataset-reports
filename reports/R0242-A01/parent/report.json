@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T21:34:17.880782215+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-1w6mfgq9/R0242-A01/parent/checkout/src/main"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T19:11:52.325525547+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-8l32toed/R0242-A01/parent/checkout/src/main"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -23,34 +23,521 @@
       "Uncertain Nullable Platform Caller": 17,
       "Uncertain Nullable Platform Expression Usage": 2,
       "Unused Import": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 19,
+      "AnchorCount": 5,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "matcher.group(2)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 28, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mc.window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 35, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n                    tickDelta\n                )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 199, "startColumn": 17, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mc.window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 63, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 27, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n            it.tickDelta\n        )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 26, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "matcher.group(4)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 59, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 227, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 199, "startColumn": 18, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "matcher.group(1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 28, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 227, "startColumn": 21, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/client/render/GameRenderer!", "expectType": "net/ccbluex/liquidbounce/interfaces/IMixinGameRenderer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 27, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/client/render/GameRenderer!", "expectType": "net/ccbluex/liquidbounce/interfaces/IMixinGameRenderer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 199, "startColumn": 18, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 199, "startColumn": 18, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getInstance", "descriptor": "()Lnet/minecraft/client/MinecraftClient;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getInstance", "descriptor": "()Lnet/minecraft/client/MinecraftClient;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 27, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getInstance", "descriptor": "()Lnet/minecraft/client/MinecraftClient;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getWindow", "descriptor": "()Lnet/minecraft/client/util/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance().window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getWindow", "descriptor": "()Lnet/minecraft/client/util/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance().window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 227, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getInstance", "descriptor": "()Lnet/minecraft/client/MinecraftClient;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "matcher.group(1)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 135, "startColumn": 28, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "matcher.group(1)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 226, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getWindow", "descriptor": "()Lnet/minecraft/client/util/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance().window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance().window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 227, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getWindow", "descriptor": "()Lnet/minecraft/client/util/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance().window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 215, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getInstance", "descriptor": "()Lnet/minecraft/client/MinecraftClient;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "MinecraftClient.getInstance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 216, "startColumn": 21, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getInstance", "descriptor": "()Lnet/minecraft/client/MinecraftClient;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n                    tickDelta\n                )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 199, "startColumn": 17, "anchor": {"language": "java", "owner": "net.ccbluex.liquidbounce.interfaces.IMixinGameRenderer", "kind": "method", "name": "getCameraMVPMatrix", "descriptor": "(F)Lnet/minecraft/util/math/Matrix4f;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n                    tickDelta\n                )"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mc.window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 35, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getWindow", "descriptor": "()Lnet/minecraft/client/util/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "mc.window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n            it.tickDelta\n        )", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 26, "anchor": {"language": "java", "owner": "net.ccbluex.liquidbounce.interfaces.IMixinGameRenderer", "kind": "method", "name": "getCameraMVPMatrix", "descriptor": "(F)Lnet/minecraft/util/math/Matrix4f;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n            it.tickDelta\n        )"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "matcher.group(4)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 137, "startColumn": 59, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "matcher.group(4)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mc.window", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 204, "startColumn": 63, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "method", "name": "getWindow", "descriptor": "()Lnet/minecraft/client/util/Window;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "mc.window"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "matcher.group(2)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 28, "anchor": {"language": "java", "owner": "java.util.regex.Matcher", "kind": "method", "name": "group", "descriptor": "(I)Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "matcher.group(2)"}
     ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.renderer.engine.font.GlyphPage"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 25, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/client/render/GameRenderer!", "expectType": "net/ccbluex/liquidbounce/interfaces/IMixinGameRenderer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 95, "startColumn": 27, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "field", "name": "gameRenderer", "descriptor": "Lnet/minecraft/client/render/GameRenderer;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance().gameRenderer"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/client/render/GameRenderer!", "expectType": "net/ccbluex/liquidbounce/interfaces/IMixinGameRenderer", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 199, "startColumn": 18, "anchor": {"language": "java", "owner": "net.minecraft.client.MinecraftClient", "kind": "field", "name": "gameRenderer", "descriptor": "Lnet/minecraft/client/render/GameRenderer;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"], "content": "MinecraftClient.getInstance().gameRenderer"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.regex.Matcher",
+        "kind": "method",
+        "name": "group",
+        "descriptor": "(I)Ljava/lang/String;"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "matcher.group(1)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 135,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "matcher.group(1)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "matcher.group(2)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 136,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "matcher.group(2)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "matcher.group(4)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 137,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.regex.Matcher",
+            "kind": "method",
+            "name": "group",
+            "descriptor": "(I)Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "matcher.group(4)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.ccbluex.liquidbounce.interfaces.IMixinGameRenderer",
+        "kind": "method",
+        "name": "getCameraMVPMatrix",
+        "descriptor": "(F)Lnet/minecraft/util/math/Matrix4f;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n            it.tickDelta\n        )",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 26,
+          "anchor": {
+            "language": "java",
+            "owner": "net.ccbluex.liquidbounce.interfaces.IMixinGameRenderer",
+            "kind": "method",
+            "name": "getCameraMVPMatrix",
+            "descriptor": "(F)Lnet/minecraft/util/math/Matrix4f;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n            it.tickDelta\n        )"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n                    tickDelta\n                )",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 199,
+          "startColumn": 17,
+          "anchor": {
+            "language": "java",
+            "owner": "net.ccbluex.liquidbounce.interfaces.IMixinGameRenderer",
+            "kind": "method",
+            "name": "getCameraMVPMatrix",
+            "descriptor": "(F)Lnet/minecraft/util/math/Matrix4f;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "(MinecraftClient.getInstance().gameRenderer as IMixinGameRenderer).getCameraMVPMatrix(\n                    tickDelta\n                )"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.MinecraftClient",
+        "kind": "field",
+        "name": "gameRenderer",
+        "descriptor": "Lnet/minecraft/client/render/GameRenderer;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/client/render/GameRenderer!",
+          "expectType": "net/ccbluex/liquidbounce/interfaces/IMixinGameRenderer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "field",
+            "name": "gameRenderer",
+            "descriptor": "Lnet/minecraft/client/render/GameRenderer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance().gameRenderer"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/client/render/GameRenderer!",
+          "expectType": "net/ccbluex/liquidbounce/interfaces/IMixinGameRenderer",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 199,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "field",
+            "name": "gameRenderer",
+            "descriptor": "Lnet/minecraft/client/render/GameRenderer;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance().gameRenderer"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.MinecraftClient",
+        "kind": "method",
+        "name": "getInstance",
+        "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+      },
+      "issueCount": 6,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 95,
+          "startColumn": 27,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 199,
+          "startColumn": 18,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 215,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 216,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 226,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance()"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 227,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getInstance",
+            "descriptor": "()Lnet/minecraft/client/MinecraftClient;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.client.MinecraftClient",
+        "kind": "method",
+        "name": "getWindow",
+        "descriptor": "()Lnet/minecraft/client/util/Window;"
+      },
+      "issueCount": 6,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mc.window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 204,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Lnet/minecraft/client/util/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "mc.window"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mc.window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 204,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Lnet/minecraft/client/util/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "mc.window"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance().window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 215,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Lnet/minecraft/client/util/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance().window"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance().window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 216,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Lnet/minecraft/client/util/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance().window"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance().window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 226,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Lnet/minecraft/client/util/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance().window"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "MinecraftClient.getInstance().window",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 227,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.client.MinecraftClient",
+            "kind": "method",
+            "name": "getWindow",
+            "descriptor": "()Lnet/minecraft/client/util/Window;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/renderer/engine/RenderEngine.kt"
+          ],
+          "content": "MinecraftClient.getInstance().window"
+        }
+      ]
+    }
+  ]
 }

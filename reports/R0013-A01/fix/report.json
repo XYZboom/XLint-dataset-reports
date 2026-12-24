@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T13:25:27.383672185+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-ki7lt5wx/R0013-A01/fix/checkout/app/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:38:24.565401953+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-s0ycjvyq/R0013-A01/fix/checkout/app/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,48 +21,507 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 14,
+      "Uncertain Nullable Platform Caller": 30,
       "Uncertain Nullable Platform Expression Usage": 4,
       "Unused Import": 4,
       "Non JVM Field Companion Value": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 15,
+      "AnchorCount": 9,
+      "UnanchoredIssueCount": 27
     }
   },
   "Issues": {
-    "Unused Import": [
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ConcurrentHashMap"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.appcompat.view.ContextThemeWrapper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicBoolean"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DatabaseFactory.getMmsSmsDatabase(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 14, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log.internal()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServiceUtil.getNotificationManager(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 45, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log.internal()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 303, "startColumn": 84, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "activeNotifications", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 94, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 34, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "activeNotifications", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 303, "startColumn": 20, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServiceUtil.getNotificationManager(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 303, "startColumn": 49, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]}
-    ],
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "kotlin/String!", "expectType": "kotlin/String", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 23, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/app/PendingIntent!", "expectType": "android/app/PendingIntent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 250, "startColumn": 40, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/MessageDatabase!", "expectType": "org/thoughtcrime/securesms/database/MessageDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 113, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/MessageDatabase!", "expectType": "org/thoughtcrime/securesms/database/MessageDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 68, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "kotlin/String", "propertyName": "TAG", "upperBound": "kotlin/String?", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 380, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "propertyType": "member"}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 34, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 366, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 280, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 94, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 267, "startColumn": 23, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "activeNotifications", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 303, "startColumn": 20, "anchor": {"language": "java", "owner": "android.app.NotificationManager", "kind": "method", "name": "getActiveNotifications", "descriptor": "()[Landroid/service/notification/StatusBarNotification;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "activeNotifications"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 370, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 148, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 305, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 320, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServiceUtil.getNotificationManager(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 136, "startColumn": 45, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.util.ServiceUtil", "kind": "method", "name": "getNotificationManager", "descriptor": "(Landroid/content/Context;)Landroid/app/NotificationManager;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "ServiceUtil.getNotificationManager(context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 197, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 317, "startColumn": 14, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "activeNotifications", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 316, "startColumn": 5, "anchor": {"language": "java", "owner": "android.app.NotificationManager", "kind": "method", "name": "getActiveNotifications", "descriptor": "()[Landroid/service/notification/StatusBarNotification;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "activeNotifications"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log.internal()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log.internal()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "DatabaseFactory.getMmsSmsDatabase(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 195, "startColumn": 5, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.DatabaseFactory", "kind": "method", "name": "getMmsSmsDatabase", "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MmsSmsDatabase;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "DatabaseFactory.getMmsSmsDatabase(context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 303, "startColumn": 84, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "it"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Util", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 363, "startColumn": 9, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Util"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log.internal()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 134, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log.internal()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 361, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "ServiceUtil.getNotificationManager(context)", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 183, "startColumn": 5, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.util.ServiceUtil", "kind": "method", "name": "getNotificationManager", "descriptor": "(Landroid/content/Context;)Landroid/app/NotificationManager;"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "ServiceUtil.getNotificationManager(context)"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 132, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.style", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 167, "startColumn": 46, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "R.style"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 92, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 157, "startColumn": 7, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 326, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Log", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 380, "startColumn": 25, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Log"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "it", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 303, "startColumn": 49, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "it"}
     ],
     "Non JVM Field Companion Value": [
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "org.thoughtcrime.securesms.notifications.v2.MessageNotifierV2.Companion.DESKTOP_ACTIVITY_PERIOD", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 271, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "org.thoughtcrime.securesms.notifications.v2.MessageNotifierV2.Companion.MIN_AUDIBLE_PERIOD_MILLIS", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 270, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
-      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "org.thoughtcrime.securesms.notifications.v2.MessageNotifierV2.Companion.TAG", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 267, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]}
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "org.thoughtcrime.securesms.notifications.v2.MessageNotifierV2.Companion.TAG", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 267, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "val TAG: String = Log.tag(MessageNotifierV2::class.java)"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "org.thoughtcrime.securesms.notifications.v2.MessageNotifierV2.Companion.MIN_AUDIBLE_PERIOD_MILLIS", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 270, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "val MIN_AUDIBLE_PERIOD_MILLIS = TimeUnit.SECONDS.toMillis(2)"},
+      {"issueName": "Non JVM Field Companion Value", "severity": "suggestion", "propertyName": "org.thoughtcrime.securesms.notifications.v2.MessageNotifierV2.Companion.DESKTOP_ACTIVITY_PERIOD", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 271, "startColumn": 5, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "val DESKTOP_ACTIVITY_PERIOD = TimeUnit.MINUTES.toMillis(1)"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/MessageDatabase!", "expectType": "org/thoughtcrime/securesms/database/MessageDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 68, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.DatabaseFactory", "kind": "method", "name": "getMmsDatabase", "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MessageDatabase;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "DatabaseFactory.getMmsDatabase(context)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/util/concurrent/ExecutorService!", "expectType": "java/util/concurrent/Executor", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 331, "startColumn": 36, "anchor": {"language": "java", "owner": "java.util.concurrent.Executors", "kind": "method", "name": "newSingleThreadExecutor", "descriptor": "()Ljava/util/concurrent/ExecutorService;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "Executors.newSingleThreadExecutor()"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/app/PendingIntent!", "expectType": "android/app/PendingIntent", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 250, "startColumn": 40, "anchor": {"language": "java", "owner": "android.app.PendingIntent", "kind": "method", "name": "getBroadcast", "descriptor": "(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "PendingIntent.getBroadcast(context, 0, Intent(context, ReminderReceiver::class.java), PendingIntent.FLAG_UPDATE_CURRENT)"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "org/thoughtcrime/securesms/database/MessageDatabase!", "expectType": "org/thoughtcrime/securesms/database/MessageDatabase", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 143, "startColumn": 113, "anchor": {"language": "java", "owner": "org.thoughtcrime.securesms.database.DatabaseFactory", "kind": "method", "name": "getSmsDatabase", "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MessageDatabase;"}, "anchorRole": "return", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "DatabaseFactory.getSmsDatabase(context)"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Unresolved name: tag", "propertyName": "TAG", "upperBound": "ERROR CLASS: Unresolved name: tag", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 380, "startColumn": 7, "anchor": {"language": "kotlin", "owner": "org.thoughtcrime.securesms.notifications.v2.CancelableExecutor.DelayedNotification.Companion", "kind": "property", "name": "TAG"}, "anchorRole": "property", "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"], "content": "private val TAG = Log.tag(DelayedNotification::class.java)", "propertyType": "member"}
+    ],
+    "Unused Import": [
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 8, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["androidx.appcompat.view.ContextThemeWrapper"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 11, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.ConcurrentHashMap"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 32, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["java.util.concurrent.atomic.AtomicBoolean"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 36, "startColumn": 1, "affectedFiles": ["/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.NotificationManager",
+        "kind": "method",
+        "name": "getActiveNotifications",
+        "descriptor": "()[Landroid/service/notification/StatusBarNotification;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "activeNotifications",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 303,
+          "startColumn": 20,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.NotificationManager",
+            "kind": "method",
+            "name": "getActiveNotifications",
+            "descriptor": "()[Landroid/service/notification/StatusBarNotification;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "activeNotifications"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "activeNotifications",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.NotificationManager",
+            "kind": "method",
+            "name": "getActiveNotifications",
+            "descriptor": "()[Landroid/service/notification/StatusBarNotification;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "activeNotifications"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.app.PendingIntent",
+        "kind": "method",
+        "name": "getBroadcast",
+        "descriptor": "(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/app/PendingIntent!",
+          "expectType": "android/app/PendingIntent",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 250,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "android.app.PendingIntent",
+            "kind": "method",
+            "name": "getBroadcast",
+            "descriptor": "(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "PendingIntent.getBroadcast(context, 0, Intent(context, ReminderReceiver::class.java), PendingIntent.FLAG_UPDATE_CURRENT)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.util.concurrent.Executors",
+        "kind": "method",
+        "name": "newSingleThreadExecutor",
+        "descriptor": "()Ljava/util/concurrent/ExecutorService;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/util/concurrent/ExecutorService!",
+          "expectType": "java/util/concurrent/Executor",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 331,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "java.util.concurrent.Executors",
+            "kind": "method",
+            "name": "newSingleThreadExecutor",
+            "descriptor": "()Ljava/util/concurrent/ExecutorService;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "Executors.newSingleThreadExecutor()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.DatabaseFactory",
+        "kind": "method",
+        "name": "getMmsDatabase",
+        "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MessageDatabase;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/database/MessageDatabase!",
+          "expectType": "org/thoughtcrime/securesms/database/MessageDatabase",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 143,
+          "startColumn": 68,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.DatabaseFactory",
+            "kind": "method",
+            "name": "getMmsDatabase",
+            "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MessageDatabase;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "DatabaseFactory.getMmsDatabase(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.DatabaseFactory",
+        "kind": "method",
+        "name": "getMmsSmsDatabase",
+        "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MmsSmsDatabase;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "DatabaseFactory.getMmsSmsDatabase(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 195,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.DatabaseFactory",
+            "kind": "method",
+            "name": "getMmsSmsDatabase",
+            "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MmsSmsDatabase;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "DatabaseFactory.getMmsSmsDatabase(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.database.DatabaseFactory",
+        "kind": "method",
+        "name": "getSmsDatabase",
+        "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MessageDatabase;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "org/thoughtcrime/securesms/database/MessageDatabase!",
+          "expectType": "org/thoughtcrime/securesms/database/MessageDatabase",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 143,
+          "startColumn": 113,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.database.DatabaseFactory",
+            "kind": "method",
+            "name": "getSmsDatabase",
+            "descriptor": "(Landroid/content/Context;)Lorg/thoughtcrime/securesms/database/MessageDatabase;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "DatabaseFactory.getSmsDatabase(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+        "kind": "method",
+        "name": "getNotificationManager",
+        "descriptor": "(Landroid/content/Context;)Landroid/app/NotificationManager;"
+      },
+      "issueCount": 2,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ServiceUtil.getNotificationManager(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 136,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+            "kind": "method",
+            "name": "getNotificationManager",
+            "descriptor": "(Landroid/content/Context;)Landroid/app/NotificationManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "ServiceUtil.getNotificationManager(context)"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "ServiceUtil.getNotificationManager(context)",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 183,
+          "startColumn": 5,
+          "anchor": {
+            "language": "java",
+            "owner": "org.thoughtcrime.securesms.util.ServiceUtil",
+            "kind": "method",
+            "name": "getNotificationManager",
+            "descriptor": "(Landroid/content/Context;)Landroid/app/NotificationManager;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "ServiceUtil.getNotificationManager(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 5,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 303,
+          "startColumn": 49,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 303,
+          "startColumn": 84,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 34,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 316,
+          "startColumn": 94,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "it"
+        },
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "it",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 317,
+          "startColumn": 14,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "it"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "org.thoughtcrime.securesms.notifications.v2.CancelableExecutor.DelayedNotification.Companion",
+        "kind": "property",
+        "name": "TAG"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Unresolved name: tag",
+          "propertyName": "TAG",
+          "upperBound": "ERROR CLASS: Unresolved name: tag",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 380,
+          "startColumn": 7,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "org.thoughtcrime.securesms.notifications.v2.CancelableExecutor.DelayedNotification.Companion",
+            "kind": "property",
+            "name": "TAG"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/org/thoughtcrime/securesms/notifications/v2/MessageNotifierV2.kt"
+          ],
+          "content": "private val TAG = Log.tag(DelayedNotification::class.java)",
+          "propertyType": "member"
+        }
+      ]
+    }
+  ]
 }

@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:37:30.562430931+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0196-A01/fix/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:51:30.692971149+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0196-A01/fix/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,52 +21,1543 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 42
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 42,
+      "AnchorCount": 40,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setMeasureFunction", "parameterIndex": 0, "parameterName": "measureFunction", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 666, "startColumn": 54, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getLayoutBorder", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 349, "startColumn": 39, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addChildAt", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 39, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setNestedTree", "parameterIndex": 0, "parameterName": "nestedTree", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 380, "startColumn": 42, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "isPaddingPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 625, "startColumn": 44, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "child", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 115, "startColumn": 60, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "marginPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 821, "startColumn": 38, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "marginAuto", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 824, "startColumn": 35, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "markIsNestedTreeHolder", "parameterIndex": 0, "parameterName": "currentTreeProps", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 635, "startColumn": 48, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "child", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 52, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "copyInto", "parameterIndex": 0, "parameterName": "target", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 37, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "layoutDirection", "parameterIndex": 0, "parameterName": "direction", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 779, "startColumn": 45, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "flexDirection", "parameterIndex": 0, "parameterName": "direction", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 65, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "marginPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 818, "startColumn": 33, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "appendComponent", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 41, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 0, "parameterName": "width", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 101, "startColumn": 28, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setRootComponent", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 426, "startColumn": 42, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 1, "parameterName": "colors", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 101, "startColumn": 41, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getBorderRadius", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 186, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "alignItems", "parameterIndex": 0, "parameterName": "alignItems", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 54, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getBorderColors", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 175, "startColumn": 10, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "registerDebugComponent", "parameterIndex": 0, "parameterName": "debugComponent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 649, "startColumn": 53, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "paddingPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 815, "startColumn": 39, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 0, "parameterName": "border", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 96, "startColumn": 47, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "justifyContent", "parameterIndex": 0, "parameterName": "justifyContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 630, "startColumn": 60, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setNodeInfo", "parameterIndex": 0, "parameterName": "nodeInfo", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 395, "startColumn": 36, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "positionPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 809, "startColumn": 40, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addTransition", "parameterIndex": 0, "parameterName": "transition", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 40, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setBorderWidth", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 660, "startColumn": 39, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "paddingPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 812, "startColumn": 34, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "alignSelf", "parameterIndex": 0, "parameterName": "alignSelf", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 782, "startColumn": 35, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "wrap", "parameterIndex": 0, "parameterName": "wrap", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 833, "startColumn": 47, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "child", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 110, "startColumn": 49, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "touchExpansionPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 695, "startColumn": 59, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "positionPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 806, "startColumn": 35, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getChildIndex", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 202, "startColumn": 41, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "alignContent", "parameterIndex": 0, "parameterName": "alignContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 58, "startColumn": 56, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "padding", "parameterIndex": 0, "parameterName": "padding", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 641, "startColumn": 29, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 2, "parameterName": "radii", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 101, "startColumn": 57, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "applyAttributes", "parameterIndex": 0, "parameterName": "a", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 843, "startColumn": 42, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addComponentNeedingPreviousRenderData", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 49, "startColumn": 63, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addWorkingRanges", "parameterIndex": 0, "parameterName": "registrations", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 73, "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addComponentNeedingPreviousRenderData", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 49, "startColumn": 63, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "addComponentNeedingPreviousRenderData", "descriptor": "(Lcom/facebook/litho/Component;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "alignContent", "parameterIndex": 0, "parameterName": "alignContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 58, "startColumn": 56, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "alignContent", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "marginPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 818, "startColumn": 33, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "marginPx", "descriptor": "(Ljava/lang/Object;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addWorkingRanges", "parameterIndex": 0, "parameterName": "registrations", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 55, "startColumn": 73, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "addWorkingRanges", "descriptor": "(Ljava/util/List;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "appendComponent", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 68, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "appendComponent", "descriptor": "(Lcom/facebook/litho/Component;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "markIsNestedTreeHolder", "parameterIndex": 0, "parameterName": "currentTreeProps", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 635, "startColumn": 48, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "markIsNestedTreeHolder", "descriptor": "(Lcom/facebook/litho/TreeProps;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addChildAt", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 46, "startColumn": 39, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "addChildAt", "descriptor": "(Lcom/facebook/litho/InternalNode;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setNestedTree", "parameterIndex": 0, "parameterName": "nestedTree", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 380, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "setNestedTree", "descriptor": "(Lcom/facebook/litho/InternalNode;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setNodeInfo", "parameterIndex": 0, "parameterName": "nodeInfo", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 395, "startColumn": 36, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "setNodeInfo", "descriptor": "(Lcom/facebook/litho/NodeInfo;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "marginPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 821, "startColumn": 38, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "marginPercent", "descriptor": "(Ljava/lang/Object;F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "registerDebugComponent", "parameterIndex": 0, "parameterName": "debugComponent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 649, "startColumn": 53, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "registerDebugComponent", "descriptor": "(Lcom/facebook/litho/DebugComponent;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "paddingPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 815, "startColumn": 39, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "paddingPercent", "descriptor": "(Ljava/lang/Object;F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "child", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 115, "startColumn": 60, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "child", "descriptor": "(Lcom/facebook/litho/Component$Builder;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getBorderColors", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 175, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "getBorderColors", "descriptor": "()[I"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 1, "parameterName": "colors", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 101, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "border", "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "positionPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 809, "startColumn": 40, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "positionPercent", "descriptor": "(Ljava/lang/Object;F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "marginAuto", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 824, "startColumn": 35, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "marginAuto", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 0, "parameterName": "width", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 101, "startColumn": 28, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "border", "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "child", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 110, "startColumn": 49, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "child", "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getBorderRadius", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 186, "startColumn": 10, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "getBorderRadius", "descriptor": "()[F"}, "anchorRole": "return", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "alignSelf", "parameterIndex": 0, "parameterName": "alignSelf", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 782, "startColumn": 35, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "alignSelf", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 2, "parameterName": "radii", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 101, "startColumn": 57, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "border", "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "alignItems", "parameterIndex": 0, "parameterName": "alignItems", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 63, "startColumn": 54, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "alignItems", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "flexDirection", "parameterIndex": 0, "parameterName": "direction", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 138, "startColumn": 65, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "flexDirection", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "copyInto", "parameterIndex": 0, "parameterName": "target", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 125, "startColumn": 37, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "copyInto", "descriptor": "(Lcom/facebook/litho/InternalNode;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "paddingPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 812, "startColumn": 34, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "paddingPx", "descriptor": "(Ljava/lang/Object;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "wrap", "parameterIndex": 0, "parameterName": "wrap", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 833, "startColumn": 47, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "wrap", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getChildIndex", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 202, "startColumn": 41, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "getChildIndex", "descriptor": "(Lcom/facebook/litho/InternalNode;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setRootComponent", "parameterIndex": 0, "parameterName": "component", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 426, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "setRootComponent", "descriptor": "(Lcom/facebook/litho/Component;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "justifyContent", "parameterIndex": 0, "parameterName": "justifyContent", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 630, "startColumn": 60, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "justifyContent", "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "touchExpansionPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 695, "startColumn": 59, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "touchExpansionPx", "descriptor": "(Ljava/lang/Object;I)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "addTransition", "parameterIndex": 0, "parameterName": "transition", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 52, "startColumn": 40, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "addTransition", "descriptor": "(Lcom/facebook/litho/Transition;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "border", "parameterIndex": 0, "parameterName": "border", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 96, "startColumn": 47, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "border", "descriptor": "(Lcom/facebook/litho/Border;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "isPaddingPercent", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 625, "startColumn": 44, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "isPaddingPercent", "descriptor": "(Ljava/lang/Object;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "getLayoutBorder", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 349, "startColumn": 39, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "getLayoutBorder", "descriptor": "(Ljava/lang/Object;)I"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "child", "parameterIndex": 0, "parameterName": "child", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 120, "startColumn": 52, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "child", "descriptor": "(Lcom/facebook/litho/InternalNode;)Lcom/facebook/litho/InternalNode;"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setBorderWidth", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 660, "startColumn": 39, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "setBorderWidth", "descriptor": "(Ljava/lang/Object;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "setMeasureFunction", "parameterIndex": 0, "parameterName": "measureFunction", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 666, "startColumn": 54, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "setMeasureFunction", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "applyAttributes", "parameterIndex": 0, "parameterName": "a", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 843, "startColumn": 42, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "applyAttributes", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "layoutDirection", "parameterIndex": 0, "parameterName": "direction", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 779, "startColumn": 45, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "layoutDirection", "descriptor": "(Ljava/lang/Object;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "positionPx", "parameterIndex": 0, "parameterName": "edge", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 806, "startColumn": 35, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "positionPx", "descriptor": "(Ljava/lang/Object;I)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "com.facebook.litho.NoOpInternalNode", "functionName": "padding", "parameterIndex": 0, "parameterName": "padding", "target": "parameter", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 641, "startColumn": 29, "anchor": {"language": "java", "owner": "com.facebook.litho.NoOpInternalNode", "kind": "method", "name": "padding", "descriptor": "(Lcom/facebook/litho/Edges;Lcom/facebook/litho/InternalNode;)V"}, "anchorRole": "parameter", "affectedFiles": ["/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "addChildAt",
+        "descriptor": "(Lcom/facebook/litho/InternalNode;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "addChildAt",
+          "parameterIndex": 0,
+          "parameterName": "child",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 46,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "addChildAt",
+            "descriptor": "(Lcom/facebook/litho/InternalNode;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "addComponentNeedingPreviousRenderData",
+        "descriptor": "(Lcom/facebook/litho/Component;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "addComponentNeedingPreviousRenderData",
+          "parameterIndex": 0,
+          "parameterName": "component",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 49,
+          "startColumn": 63,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "addComponentNeedingPreviousRenderData",
+            "descriptor": "(Lcom/facebook/litho/Component;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "addTransition",
+        "descriptor": "(Lcom/facebook/litho/Transition;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "addTransition",
+          "parameterIndex": 0,
+          "parameterName": "transition",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 52,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "addTransition",
+            "descriptor": "(Lcom/facebook/litho/Transition;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "addWorkingRanges",
+        "descriptor": "(Ljava/util/List;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "addWorkingRanges",
+          "parameterIndex": 0,
+          "parameterName": "registrations",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 55,
+          "startColumn": 73,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "addWorkingRanges",
+            "descriptor": "(Ljava/util/List;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "alignContent",
+        "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "alignContent",
+          "parameterIndex": 0,
+          "parameterName": "alignContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 58,
+          "startColumn": 56,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "alignContent",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "alignItems",
+        "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "alignItems",
+          "parameterIndex": 0,
+          "parameterName": "alignItems",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 63,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "alignItems",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "alignSelf",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "alignSelf",
+          "parameterIndex": 0,
+          "parameterName": "alignSelf",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 782,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "alignSelf",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "appendComponent",
+        "descriptor": "(Lcom/facebook/litho/Component;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "appendComponent",
+          "parameterIndex": 0,
+          "parameterName": "component",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 68,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "appendComponent",
+            "descriptor": "(Lcom/facebook/litho/Component;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "applyAttributes",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "applyAttributes",
+          "parameterIndex": 0,
+          "parameterName": "a",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 843,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "applyAttributes",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "border",
+        "descriptor": "(Lcom/facebook/litho/Border;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "border",
+          "parameterIndex": 0,
+          "parameterName": "border",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 96,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "border",
+            "descriptor": "(Lcom/facebook/litho/Border;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "border",
+        "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"
+      },
+      "issueCount": 3,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "border",
+          "parameterIndex": 0,
+          "parameterName": "width",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 101,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "border",
+            "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "border",
+          "parameterIndex": 1,
+          "parameterName": "colors",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 101,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "border",
+            "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        },
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "border",
+          "parameterIndex": 2,
+          "parameterName": "radii",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 101,
+          "startColumn": 57,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "border",
+            "descriptor": "(Lcom/facebook/litho/Edges;[I[F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "child",
+        "descriptor": "(Lcom/facebook/litho/Component$Builder;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "child",
+          "parameterIndex": 0,
+          "parameterName": "child",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 115,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "child",
+            "descriptor": "(Lcom/facebook/litho/Component$Builder;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "child",
+        "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "child",
+          "parameterIndex": 0,
+          "parameterName": "child",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 110,
+          "startColumn": 49,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "child",
+            "descriptor": "(Lcom/facebook/litho/Component;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "child",
+        "descriptor": "(Lcom/facebook/litho/InternalNode;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "child",
+          "parameterIndex": 0,
+          "parameterName": "child",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 120,
+          "startColumn": 52,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "child",
+            "descriptor": "(Lcom/facebook/litho/InternalNode;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "copyInto",
+        "descriptor": "(Lcom/facebook/litho/InternalNode;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "copyInto",
+          "parameterIndex": 0,
+          "parameterName": "target",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 125,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "copyInto",
+            "descriptor": "(Lcom/facebook/litho/InternalNode;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "flexDirection",
+        "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "flexDirection",
+          "parameterIndex": 0,
+          "parameterName": "direction",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 138,
+          "startColumn": 65,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "flexDirection",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "getBorderColors",
+        "descriptor": "()[I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "getBorderColors",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 175,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "getBorderColors",
+            "descriptor": "()[I"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "getBorderRadius",
+        "descriptor": "()[F"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "getBorderRadius",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 186,
+          "startColumn": 10,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "getBorderRadius",
+            "descriptor": "()[F"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "getChildIndex",
+        "descriptor": "(Lcom/facebook/litho/InternalNode;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "getChildIndex",
+          "parameterIndex": 0,
+          "parameterName": "child",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 202,
+          "startColumn": 41,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "getChildIndex",
+            "descriptor": "(Lcom/facebook/litho/InternalNode;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "getLayoutBorder",
+        "descriptor": "(Ljava/lang/Object;)I"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "getLayoutBorder",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 349,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "getLayoutBorder",
+            "descriptor": "(Ljava/lang/Object;)I"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "isPaddingPercent",
+        "descriptor": "(Ljava/lang/Object;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "isPaddingPercent",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 625,
+          "startColumn": 44,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "isPaddingPercent",
+            "descriptor": "(Ljava/lang/Object;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "justifyContent",
+        "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "justifyContent",
+          "parameterIndex": 0,
+          "parameterName": "justifyContent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 630,
+          "startColumn": 60,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "justifyContent",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "layoutDirection",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "layoutDirection",
+          "parameterIndex": 0,
+          "parameterName": "direction",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 779,
+          "startColumn": 45,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "layoutDirection",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "marginAuto",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "marginAuto",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 824,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "marginAuto",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "marginPercent",
+        "descriptor": "(Ljava/lang/Object;F)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "marginPercent",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 821,
+          "startColumn": 38,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "marginPercent",
+            "descriptor": "(Ljava/lang/Object;F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "marginPx",
+        "descriptor": "(Ljava/lang/Object;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "marginPx",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 818,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "marginPx",
+            "descriptor": "(Ljava/lang/Object;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "markIsNestedTreeHolder",
+        "descriptor": "(Lcom/facebook/litho/TreeProps;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "markIsNestedTreeHolder",
+          "parameterIndex": 0,
+          "parameterName": "currentTreeProps",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 635,
+          "startColumn": 48,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "markIsNestedTreeHolder",
+            "descriptor": "(Lcom/facebook/litho/TreeProps;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "paddingPercent",
+        "descriptor": "(Ljava/lang/Object;F)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "paddingPercent",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 815,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "paddingPercent",
+            "descriptor": "(Ljava/lang/Object;F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "paddingPx",
+        "descriptor": "(Ljava/lang/Object;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "paddingPx",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 812,
+          "startColumn": 34,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "paddingPx",
+            "descriptor": "(Ljava/lang/Object;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "padding",
+        "descriptor": "(Lcom/facebook/litho/Edges;Lcom/facebook/litho/InternalNode;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "padding",
+          "parameterIndex": 0,
+          "parameterName": "padding",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 641,
+          "startColumn": 29,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "padding",
+            "descriptor": "(Lcom/facebook/litho/Edges;Lcom/facebook/litho/InternalNode;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "positionPercent",
+        "descriptor": "(Ljava/lang/Object;F)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "positionPercent",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 809,
+          "startColumn": 40,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "positionPercent",
+            "descriptor": "(Ljava/lang/Object;F)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "positionPx",
+        "descriptor": "(Ljava/lang/Object;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "positionPx",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 806,
+          "startColumn": 35,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "positionPx",
+            "descriptor": "(Ljava/lang/Object;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "registerDebugComponent",
+        "descriptor": "(Lcom/facebook/litho/DebugComponent;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "registerDebugComponent",
+          "parameterIndex": 0,
+          "parameterName": "debugComponent",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 649,
+          "startColumn": 53,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "registerDebugComponent",
+            "descriptor": "(Lcom/facebook/litho/DebugComponent;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "setBorderWidth",
+        "descriptor": "(Ljava/lang/Object;I)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "setBorderWidth",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 660,
+          "startColumn": 39,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "setBorderWidth",
+            "descriptor": "(Ljava/lang/Object;I)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "setMeasureFunction",
+        "descriptor": "(Ljava/lang/Object;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "setMeasureFunction",
+          "parameterIndex": 0,
+          "parameterName": "measureFunction",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 666,
+          "startColumn": 54,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "setMeasureFunction",
+            "descriptor": "(Ljava/lang/Object;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "setNestedTree",
+        "descriptor": "(Lcom/facebook/litho/InternalNode;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "setNestedTree",
+          "parameterIndex": 0,
+          "parameterName": "nestedTree",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 380,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "setNestedTree",
+            "descriptor": "(Lcom/facebook/litho/InternalNode;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "setNodeInfo",
+        "descriptor": "(Lcom/facebook/litho/NodeInfo;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "setNodeInfo",
+          "parameterIndex": 0,
+          "parameterName": "nodeInfo",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 395,
+          "startColumn": 36,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "setNodeInfo",
+            "descriptor": "(Lcom/facebook/litho/NodeInfo;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "setRootComponent",
+        "descriptor": "(Lcom/facebook/litho/Component;)V"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "setRootComponent",
+          "parameterIndex": 0,
+          "parameterName": "component",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 426,
+          "startColumn": 42,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "setRootComponent",
+            "descriptor": "(Lcom/facebook/litho/Component;)V"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "touchExpansionPx",
+        "descriptor": "(Ljava/lang/Object;I)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "touchExpansionPx",
+          "parameterIndex": 0,
+          "parameterName": "edge",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 695,
+          "startColumn": 59,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "touchExpansionPx",
+            "descriptor": "(Ljava/lang/Object;I)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.facebook.litho.NoOpInternalNode",
+        "kind": "method",
+        "name": "wrap",
+        "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "com.facebook.litho.NoOpInternalNode",
+          "functionName": "wrap",
+          "parameterIndex": 0,
+          "parameterName": "wrap",
+          "target": "parameter",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 833,
+          "startColumn": 47,
+          "anchor": {
+            "language": "java",
+            "owner": "com.facebook.litho.NoOpInternalNode",
+            "kind": "method",
+            "name": "wrap",
+            "descriptor": "(Ljava/lang/Object;)Lcom/facebook/litho/InternalNode;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/litho-core/src/main/java/com/facebook/litho/NoOpInternalNode.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

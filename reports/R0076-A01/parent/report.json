@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T14:04:05.789726202+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-vpdbbn2e/R0076-A01/parent/analysis-src"
+    "XLintBuildTime": "2026-12-24T10:07:21.377942577+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T13:56:07.971573532+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0076-A01/parent/analysis-src"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,13 +21,122 @@
     },
     "IssueStatistics": {
       "Missing Nullability Annotation On Java": 3
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 0
     }
   },
   "Issues": {
     "Missing Nullability Annotation On Java": [
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.preference.PreferenceViewHolder", "functionName": "mCachedViews", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 37, "affectedFiles": ["/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.preference.PreferenceViewHolder", "functionName": "findViewById", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 12, "affectedFiles": ["/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"]},
-      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.preference.PreferenceViewHolder", "functionName": "mTitleTextColors", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 28, "affectedFiles": ["/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"]}
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.preference.PreferenceViewHolder", "functionName": "findViewById", "target": "return", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 77, "startColumn": 12, "anchor": {"language": "java", "owner": "androidx.preference.PreferenceViewHolder", "kind": "method", "name": "findViewById", "descriptor": "(I)Ljava/lang/Object;"}, "anchorRole": "return", "affectedFiles": ["/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.preference.PreferenceViewHolder", "functionName": "mCachedViews", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 40, "startColumn": 37, "anchor": {"language": "java", "owner": "androidx.preference.PreferenceViewHolder", "kind": "field", "name": "mCachedViews", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"]},
+      {"issueName": "Missing Nullability Annotation On Java", "severity": "suggestion", "classFqName": "androidx.preference.PreferenceViewHolder", "functionName": "mTitleTextColors", "target": "field", "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 39, "startColumn": 28, "anchor": {"language": "java", "owner": "androidx.preference.PreferenceViewHolder", "kind": "field", "name": "mTitleTextColors", "descriptor": "Ljava/lang/Object;"}, "anchorRole": "field", "affectedFiles": ["/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"]}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.preference.PreferenceViewHolder",
+        "kind": "field",
+        "name": "mCachedViews",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.preference.PreferenceViewHolder",
+          "functionName": "mCachedViews",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 40,
+          "startColumn": 37,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.preference.PreferenceViewHolder",
+            "kind": "field",
+            "name": "mCachedViews",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.preference.PreferenceViewHolder",
+        "kind": "field",
+        "name": "mTitleTextColors",
+        "descriptor": "Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.preference.PreferenceViewHolder",
+          "functionName": "mTitleTextColors",
+          "target": "field",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 39,
+          "startColumn": 28,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.preference.PreferenceViewHolder",
+            "kind": "field",
+            "name": "mTitleTextColors",
+            "descriptor": "Ljava/lang/Object;"
+          },
+          "anchorRole": "field",
+          "affectedFiles": [
+            "/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "androidx.preference.PreferenceViewHolder",
+        "kind": "method",
+        "name": "findViewById",
+        "descriptor": "(I)Ljava/lang/Object;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Missing Nullability Annotation On Java",
+          "severity": "suggestion",
+          "classFqName": "androidx.preference.PreferenceViewHolder",
+          "functionName": "findViewById",
+          "target": "return",
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 77,
+          "startColumn": 12,
+          "anchor": {
+            "language": "java",
+            "owner": "androidx.preference.PreferenceViewHolder",
+            "kind": "method",
+            "name": "findViewById",
+            "descriptor": "(I)Ljava/lang/Object;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/preference/preference/src/main/java/androidx/preference/PreferenceViewHolder.java"
+          ]
+        }
+      ]
+    }
+  ]
 }

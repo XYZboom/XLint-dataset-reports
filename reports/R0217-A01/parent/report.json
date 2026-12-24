@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T18:15:19.459074242+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-v9bla55n/R0217-A01/parent/checkout/main/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T14:55:45.863552365+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0217-A01/parent/checkout/main/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -21,45 +21,260 @@
     },
     "IssueStatistics": {
       "Uncertain Nullable Platform Type In Property": 1,
-      "Uncertain Nullable Platform Caller": 7,
       "Uncertain Nullable Platform Expression Usage": 1,
+      "Uncertain Nullable Platform Caller": 7,
       "Unused Import": 1,
       "Non-Null Assertion On Nullable Type": 1,
       "Nullable Passed To Platform Parameter": 1,
       "Kotlin Inherit Java Nullability Inconsistency": 1,
       "Non JVM Static Companion Function": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 8
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sharedPreferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 21, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
-    ],
-    "Non-Null Assertion On Nullable Type": [
-      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 44, "startColumn": 61, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
-    ],
-    "Uncertain Nullable Platform Type In Property": [
-      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer type for parameter isChecked", "propertyName": "isChecked", "upperBound": "ERROR CLASS: Cannot infer type for parameter isChecked", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 65, "startColumn": 27, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "propertyType": "local"}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["android.content.Intent"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 20, "startColumn": 1, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
     ],
     "Kotlin Inherit Java Nullability Inconsistency": [
-      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment", "functionName": "onCreateDialog", "parameterIndices": [0], "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 33, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
+      {"issueName": "Kotlin Inherit Java Nullability Inconsistency", "severity": "code smell", "classFqName": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment", "functionName": "onCreateDialog", "parameterIndex": 0, "returnTypeInconsistent": false, "confidenceLevel": "LOW", "layer": "MEMBER", "startLine": 56, "startColumn": 33, "anchor": {"language": "java", "owner": "android.support.v4.app.DialogFragment", "kind": "method", "name": "onCreateDialog", "descriptor": "(Landroid/os/Bundle;)Landroid/app/Dialog;"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
     ],
     "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 25, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
-    ],
-    "Non JVM Static Companion Function": [
-      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment.Companion.showSettings(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 34, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "android/content/SharedPreferences.Editor!", "expectType": "kotlin/Unit", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 67, "startColumn": 25, "anchor": {"language": "java", "owner": "android.content.SharedPreferences.Editor", "kind": "method", "name": "putBoolean", "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"}, "anchorRole": "return", "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "putBoolean(NewWallpaperNotificationReceiver.PREF_ENABLED, isChecked)"}
     ],
     "Nullable Passed To Platform Parameter": [
-      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-v9bla55n/R0217-A01/parent/checkout/main/src/main/java/com/google/android/apps/muzei/notifications/NewWallpaperNotificationReceiver.java", "calledFunctionName": "createNotificationChannel", "calledFunctionStartLine": 396, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 76, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"]}
+      {"issueName": "Nullable Passed To Platform Parameter", "severity": "possible bug", "calledFunctionFile": "/tmp/xlint-dataset-eval-be_krbd7/R0217-A01/parent/checkout/main/src/main/java/com/google/android/apps/muzei/notifications/NewWallpaperNotificationReceiver.java", "calledFunctionName": "createNotificationChannel", "calledFunctionStartLine": 396, "parameterIndex": 0, "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 42, "startColumn": 76, "anchor": {"language": "java", "owner": "com.google.android.apps.muzei.notifications.NewWallpaperNotificationReceiver", "kind": "method", "name": "createNotificationChannel", "descriptor": "(Landroid/content/Context;)Z"}, "anchorRole": "parameter", "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "createNotificationChannel(context)"}
+    ],
+    "Uncertain Nullable Platform Caller": [
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "sharedPreferences", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 21, "anchor": {"language": "java", "owner": "android.preference.PreferenceManager", "kind": "method", "name": "getDefaultSharedPreferences", "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"}, "anchorRole": "receiver", "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "sharedPreferences"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 36, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "R"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R.string", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 63, "startColumn": 27, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "R.string"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "R", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 58, "startColumn": 45, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "R"}
+    ],
+    "Non JVM Static Companion Function": [
+      {"issueName": "Non JVM Static Companion Function", "severity": "suggestion", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment.Companion.showSettings(unknown parameter name)", "layer": "MEMBER", "valueParamList": ["unknown parameter name"], "startLine": 34, "startColumn": 9, "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "/**\n         * Show the notification settings. This may come in the form of this dialog or the\n         * system notification settings on O+ devices.\n         */\n        fun showSettings(fragment: Fragment) {\n            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {\n                val context = fragment.context\n                // Ensure the notification channel exists\n                NewWallpaperNotificationReceiver.createNotificationChannel(context)\n                val intent = Intent(Settings.ACTION_CHANNEL_NOTIFICATION_SETTINGS)\n                intent.putExtra(Settings.EXTRA_APP_PACKAGE, context!!.packageName)\n                // Open the specific channel since we only have one notification channel\n                intent.putExtra(Settings.EXTRA_CHANNEL_ID,\n                        NewWallpaperNotificationReceiver.NOTIFICATION_CHANNEL)\n                context.startActivity(intent)\n            } else {\n                NotificationSettingsDialogFragment().show(\n                        fragment.childFragmentManager, \"notifications\")\n            }\n        }"}
+    ],
+    "Uncertain Nullable Platform Type In Property": [
+      {"issueName": "Uncertain Nullable Platform Type In Property", "severity": "code smell", "lowerBound": "ERROR CLASS: Cannot infer type for parameter isChecked", "propertyName": "isChecked", "upperBound": "ERROR CLASS: Cannot infer type for parameter isChecked", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "MEMBER", "startLine": 65, "startColumn": 27, "anchor": {"language": "kotlin", "owner": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment", "kind": "method", "name": "onCreateDialog", "descriptor": "(Bundle):Dialog"}, "anchorRole": "property", "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "isChecked", "propertyType": "local"}
+    ],
+    "Non-Null Assertion On Nullable Type": [
+      {"issueName": "Non-Null Assertion On Nullable Type", "severity": "possible bug", "confidenceLevel": "EXTREMELY_LOW", "layer": "EXPRESSION", "startLine": 44, "startColumn": 61, "anchor": {"language": "java", "owner": "android.support.v4.app.Fragment", "kind": "method", "name": "getContext", "descriptor": "()Landroid/content/Context;"}, "anchorRole": "base", "affectedFiles": ["/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"], "content": "context!!"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.content.SharedPreferences.Editor",
+        "kind": "method",
+        "name": "putBoolean",
+        "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "android/content/SharedPreferences.Editor!",
+          "expectType": "kotlin/Unit",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 67,
+          "startColumn": 25,
+          "anchor": {
+            "language": "java",
+            "owner": "android.content.SharedPreferences.Editor",
+            "kind": "method",
+            "name": "putBoolean",
+            "descriptor": "(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"
+          ],
+          "content": "putBoolean(NewWallpaperNotificationReceiver.PREF_ENABLED, isChecked)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.preference.PreferenceManager",
+        "kind": "method",
+        "name": "getDefaultSharedPreferences",
+        "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "sharedPreferences",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 66,
+          "startColumn": 21,
+          "anchor": {
+            "language": "java",
+            "owner": "android.preference.PreferenceManager",
+            "kind": "method",
+            "name": "getDefaultSharedPreferences",
+            "descriptor": "(Landroid/content/Context;)Landroid/content/SharedPreferences;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"
+          ],
+          "content": "sharedPreferences"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.app.DialogFragment",
+        "kind": "method",
+        "name": "onCreateDialog",
+        "descriptor": "(Landroid/os/Bundle;)Landroid/app/Dialog;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Kotlin Inherit Java Nullability Inconsistency",
+          "severity": "code smell",
+          "classFqName": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment",
+          "functionName": "onCreateDialog",
+          "parameterIndex": 0,
+          "returnTypeInconsistent": false,
+          "confidenceLevel": "LOW",
+          "layer": "MEMBER",
+          "startLine": 56,
+          "startColumn": 33,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.DialogFragment",
+            "kind": "method",
+            "name": "onCreateDialog",
+            "descriptor": "(Landroid/os/Bundle;)Landroid/app/Dialog;"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "android.support.v4.app.Fragment",
+        "kind": "method",
+        "name": "getContext",
+        "descriptor": "()Landroid/content/Context;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Non-Null Assertion On Nullable Type",
+          "severity": "possible bug",
+          "confidenceLevel": "EXTREMELY_LOW",
+          "layer": "EXPRESSION",
+          "startLine": 44,
+          "startColumn": 61,
+          "anchor": {
+            "language": "java",
+            "owner": "android.support.v4.app.Fragment",
+            "kind": "method",
+            "name": "getContext",
+            "descriptor": "()Landroid/content/Context;"
+          },
+          "anchorRole": "base",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"
+          ],
+          "content": "context!!"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "com.google.android.apps.muzei.notifications.NewWallpaperNotificationReceiver",
+        "kind": "method",
+        "name": "createNotificationChannel",
+        "descriptor": "(Landroid/content/Context;)Z"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Nullable Passed To Platform Parameter",
+          "severity": "possible bug",
+          "calledFunctionFile": "/tmp/xlint-dataset-eval-be_krbd7/R0217-A01/parent/checkout/main/src/main/java/com/google/android/apps/muzei/notifications/NewWallpaperNotificationReceiver.java",
+          "calledFunctionName": "createNotificationChannel",
+          "calledFunctionStartLine": 396,
+          "parameterIndex": 0,
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 42,
+          "startColumn": 76,
+          "anchor": {
+            "language": "java",
+            "owner": "com.google.android.apps.muzei.notifications.NewWallpaperNotificationReceiver",
+            "kind": "method",
+            "name": "createNotificationChannel",
+            "descriptor": "(Landroid/content/Context;)Z"
+          },
+          "anchorRole": "parameter",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"
+          ],
+          "content": "createNotificationChannel(context)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment",
+        "kind": "method",
+        "name": "onCreateDialog",
+        "descriptor": "(Bundle):Dialog"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Type In Property",
+          "severity": "code smell",
+          "lowerBound": "ERROR CLASS: Cannot infer type for parameter isChecked",
+          "propertyName": "isChecked",
+          "upperBound": "ERROR CLASS: Cannot infer type for parameter isChecked",
+          "confidenceLevel": "COMPLETELY_TRUSTWORTHY",
+          "layer": "MEMBER",
+          "startLine": 65,
+          "startColumn": 27,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "com.google.android.apps.muzei.notifications.NotificationSettingsDialogFragment",
+            "kind": "method",
+            "name": "onCreateDialog",
+            "descriptor": "(Bundle):Dialog"
+          },
+          "anchorRole": "property",
+          "affectedFiles": [
+            "/com/google/android/apps/muzei/notifications/NotificationSettingsDialogFragment.kt"
+          ],
+          "content": "isChecked",
+          "propertyType": "local"
+        }
+      ]
+    }
+  ]
 }

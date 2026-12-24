@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T15:59:55.661718257+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-t3yy6lp8/R0259-A01/parent/checkout/src/main/java"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:10:04.974133051+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-0usvmzwk/R0259-A01/parent/checkout/src/main/java"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -20,19 +20,234 @@
       "methodNumber": "0"
     },
     "IssueStatistics": {
-      "Uncertain Nullable Platform Caller": 4,
+      "Uncertain Nullable Platform Caller": 5,
+      "Uncertain Nullable Platform Expression Usage": 1,
       "Implicit Single Expression Function": 1
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 6,
+      "AnchorCount": 6,
+      "UnanchoredIssueCount": 1
     }
   },
   "Issues": {
-    "Implicit Single Expression Function": [
-      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.utils.ReflectionUtils.dynamic(root,child)", "layer": "MEMBER", "valueParamList": ["root", "child"], "startLine": 34, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"]}
-    ],
     "Uncertain Nullable Platform Caller": [
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Loader.instance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 9, "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mod.ownedPackages", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 31, "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mod", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 31, "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"]},
-      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "canonicalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 77, "startColumn": 13, "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"]}
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mod", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 31, "anchor": {"language": "kotlin", "owner": "<unknown>", "kind": "field", "name": "<anonymous>"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "mod"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "mod.ownedPackages", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 71, "startColumn": 31, "anchor": {"language": "java", "owner": "net.minecraftforge.fml.common.ModContainer", "kind": "method", "name": "getOwnedPackages", "descriptor": "()Ljava/util/List;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "mod.ownedPackages"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "javaClass.getDeclaredField(\"modifiers\")", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 61, "startColumn": 9, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getDeclaredField", "descriptor": "(Ljava/lang/String;)Ljava/lang/reflect/Field;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "javaClass.getDeclaredField(\"modifiers\")"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "Loader.instance()", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 70, "startColumn": 9, "anchor": {"language": "java", "owner": "net.minecraftforge.fml.common.Loader", "kind": "method", "name": "instance", "descriptor": "()Lnet/minecraftforge/fml/common/Loader;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "Loader.instance()"},
+      {"issueName": "Uncertain Nullable Platform Caller", "severity": "possible bug", "caller": "canonicalName", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 77, "startColumn": 13, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "getCanonicalName", "descriptor": "()Ljava/lang/String;"}, "anchorRole": "receiver", "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "canonicalName"}
+    ],
+    "Implicit Single Expression Function": [
+      {"issueName": "Implicit Single Expression Function", "severity": "code smell", "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "functionSignature": "at.hannibal2.skyhanni.utils.ReflectionUtils.dynamic(root,child)", "layer": "MEMBER", "valueParamList": ["root", "child"], "startLine": 34, "startColumn": 5, "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "fun <T, R> dynamic(root: KProperty0<R?>, child: KMutableProperty1<R, T>) =\n        object : ReadWriteProperty<Any?, T?> {\n            override fun getValue(thisRef: Any?, property: KProperty<*>): T? {\n                val rootObj = root.get() ?: return null\n                return child.get(rootObj)\n            }\n\n            override fun setValue(thisRef: Any?, property: KProperty<*>, value: T?) {\n                if (value == null) return\n                val rootObj = root.get() ?: return\n                child.set(rootObj, value)\n            }\n        }"}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "java/lang/Class<*>!", "expectType": "java/lang/Class<*>", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 66, "startColumn": 16, "anchor": {"language": "java", "owner": "java.lang.Class", "kind": "method", "name": "forName", "descriptor": "(Ljava/lang/String;)Ljava/lang/Class;"}, "anchorRole": "return", "affectedFiles": ["/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"], "content": "Class.forName(this.className)"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "forName",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/Class;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "java/lang/Class<*>!",
+          "expectType": "java/lang/Class<*>",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 66,
+          "startColumn": 16,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "forName",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/Class;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"
+          ],
+          "content": "Class.forName(this.className)"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getCanonicalName",
+        "descriptor": "()Ljava/lang/String;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "canonicalName",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 77,
+          "startColumn": 13,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getCanonicalName",
+            "descriptor": "()Ljava/lang/String;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"
+          ],
+          "content": "canonicalName"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "java.lang.Class",
+        "kind": "method",
+        "name": "getDeclaredField",
+        "descriptor": "(Ljava/lang/String;)Ljava/lang/reflect/Field;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "javaClass.getDeclaredField(\"modifiers\")",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 61,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "java.lang.Class",
+            "kind": "method",
+            "name": "getDeclaredField",
+            "descriptor": "(Ljava/lang/String;)Ljava/lang/reflect/Field;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"
+          ],
+          "content": "javaClass.getDeclaredField(\"modifiers\")"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraftforge.fml.common.Loader",
+        "kind": "method",
+        "name": "instance",
+        "descriptor": "()Lnet/minecraftforge/fml/common/Loader;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "Loader.instance()",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 70,
+          "startColumn": 9,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.fml.common.Loader",
+            "kind": "method",
+            "name": "instance",
+            "descriptor": "()Lnet/minecraftforge/fml/common/Loader;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"
+          ],
+          "content": "Loader.instance()"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraftforge.fml.common.ModContainer",
+        "kind": "method",
+        "name": "getOwnedPackages",
+        "descriptor": "()Ljava/util/List;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mod.ownedPackages",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 31,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraftforge.fml.common.ModContainer",
+            "kind": "method",
+            "name": "getOwnedPackages",
+            "descriptor": "()Ljava/util/List;"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"
+          ],
+          "content": "mod.ownedPackages"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "kotlin",
+        "owner": "<unknown>",
+        "kind": "field",
+        "name": "<anonymous>"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Caller",
+          "severity": "possible bug",
+          "caller": "mod",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 71,
+          "startColumn": 31,
+          "anchor": {
+            "language": "kotlin",
+            "owner": "<unknown>",
+            "kind": "field",
+            "name": "<anonymous>"
+          },
+          "anchorRole": "receiver",
+          "affectedFiles": [
+            "/at/hannibal2/skyhanni/utils/ReflectionUtils.kt"
+          ],
+          "content": "mod"
+        }
+      ]
+    }
+  ]
 }

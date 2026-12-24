@@ -1,9 +1,9 @@
 {
   "MetaInfo": {
     "XLintVersion": "1.0-SNAPSHOT",
-    "XLintBuildTime": "2026-12-18T20:08:27.669484499+08:00[Asia/Shanghai]",
-    "Report Time": "2026-12-19T21:00:23.092513175+08:00[Asia/Shanghai]",
-    "Source Base Path": "/tmp/xlint-dataset-eval-mn9y2j0h/R0241-A01/fix/checkout/src/main"
+    "XLintBuildTime": "2026-12-24T10:16:18.488372939+08:00[Asia/Shanghai]",
+    "Report Time": "2026-12-24T15:13:30.156133644+08:00[Asia/Shanghai]",
+    "Source Base Path": "/tmp/xlint-dataset-eval-be_krbd7/R0241-A01/fix/checkout/src/main"
   },
   "Statistics": {
     "KotlinStatistics": {
@@ -22,20 +22,132 @@
     "IssueStatistics": {
       "Uncertain Nullable Platform Expression Usage": 3,
       "Unused Import": 5
+    },
+    "AnchorStatistics": {
+      "AnchoredIssueCount": 3,
+      "AnchorCount": 3,
+      "UnanchoredIssueCount": 5
     }
   },
   "Issues": {
-    "Uncertain Nullable Platform Expression Usage": [
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/block/Block!", "expectType": "net/minecraft/block/Block", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 116, "startColumn": 71, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/block/Block!", "expectType": "net/minecraft/block/Block", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 70, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
-      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/block/Block!", "expectType": "net/minecraft/block/Block", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 89, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]}
-    ],
     "Unused Import": [
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.minecraft.util.math.Box"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 40, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.render.engine.Vec3"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 29, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.render.engine.Color4b"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.features.module.Module"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 26, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
       {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.config.Choice"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 21, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
-      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.features.module.Module"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 26, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]}
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.render.engine.Vec3"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 29, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]},
+      {"issueName": "Unused Import", "severity": "code smell", "unusedImports": ["net.ccbluex.liquidbounce.render.engine.Color4b"], "confidenceLevel": "COMPLETELY_TRUSTWORTHY", "layer": "FILE", "startLine": 28, "startColumn": 1, "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"]}
+    ],
+    "Uncertain Nullable Platform Expression Usage": [
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/block/Block!", "expectType": "net/minecraft/block/Block", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 89, "anchor": {"language": "java", "owner": "net.minecraft.block.Blocks", "kind": "field", "name": "RED_BED", "descriptor": "Lnet/minecraft/block/Block;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"], "content": "Blocks.RED_BED"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/block/Block!", "expectType": "net/minecraft/block/Block", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 116, "startColumn": 71, "anchor": {"language": "java", "owner": "net.minecraft.block.AbstractBlock.AbstractBlockState", "kind": "method", "name": "getBlock", "descriptor": "()Lnet/minecraft/block/Block;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"], "content": "state.block"},
+      {"issueName": "Uncertain Nullable Platform Expression Usage", "severity": "possible bug", "actualType": "net/minecraft/block/Block!", "expectType": "net/minecraft/block/Block", "smartCastedActualType": "no smart cast", "confidenceLevel": "MEDIUM", "layer": "EXPRESSION", "startLine": 52, "startColumn": 70, "anchor": {"language": "java", "owner": "net.minecraft.block.Blocks", "kind": "field", "name": "DRAGON_EGG", "descriptor": "Lnet/minecraft/block/Block;"}, "anchorRole": "return", "affectedFiles": ["/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"], "content": "Blocks.DRAGON_EGG"}
     ]
-  }
+  },
+  "AnchorGroups": [
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.block.AbstractBlock.AbstractBlockState",
+        "kind": "method",
+        "name": "getBlock",
+        "descriptor": "()Lnet/minecraft/block/Block;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/block/Block!",
+          "expectType": "net/minecraft/block/Block",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 116,
+          "startColumn": 71,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.block.AbstractBlock.AbstractBlockState",
+            "kind": "method",
+            "name": "getBlock",
+            "descriptor": "()Lnet/minecraft/block/Block;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"
+          ],
+          "content": "state.block"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.block.Blocks",
+        "kind": "field",
+        "name": "DRAGON_EGG",
+        "descriptor": "Lnet/minecraft/block/Block;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/block/Block!",
+          "expectType": "net/minecraft/block/Block",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 70,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.block.Blocks",
+            "kind": "field",
+            "name": "DRAGON_EGG",
+            "descriptor": "Lnet/minecraft/block/Block;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"
+          ],
+          "content": "Blocks.DRAGON_EGG"
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "language": "java",
+        "owner": "net.minecraft.block.Blocks",
+        "kind": "field",
+        "name": "RED_BED",
+        "descriptor": "Lnet/minecraft/block/Block;"
+      },
+      "issueCount": 1,
+      "issues": [
+        {
+          "issueName": "Uncertain Nullable Platform Expression Usage",
+          "severity": "possible bug",
+          "actualType": "net/minecraft/block/Block!",
+          "expectType": "net/minecraft/block/Block",
+          "smartCastedActualType": "no smart cast",
+          "confidenceLevel": "MEDIUM",
+          "layer": "EXPRESSION",
+          "startLine": 52,
+          "startColumn": 89,
+          "anchor": {
+            "language": "java",
+            "owner": "net.minecraft.block.Blocks",
+            "kind": "field",
+            "name": "RED_BED",
+            "descriptor": "Lnet/minecraft/block/Block;"
+          },
+          "anchorRole": "return",
+          "affectedFiles": [
+            "/kotlin/net/ccbluex/liquidbounce/features/module/modules/render/ModuleBlockESP.kt"
+          ],
+          "content": "Blocks.RED_BED"
+        }
+      ]
+    }
+  ]
 }
